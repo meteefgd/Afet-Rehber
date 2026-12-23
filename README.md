@@ -9,4 +9,4 @@ Gönüllülük Çalışmaları dersi projesi.
 - [Yol haritası](yol%20haritas%C4%B1/roadmap.md)
 - [Dosya dağılımı](DOSYA_DAGILIMI.md)
 
-Durum: Hafta 2, geliştirme aşamasında.
+Durum: Hafta 3, geliştirme aşamasında.
