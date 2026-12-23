@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AFET-REHBER</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #ffffff;
+      color: #111827;
+      max-width: 480px;
+      margin: 0 auto;
+      min-height: 100vh;
+      padding-bottom: 68px;
+      border-left: 1px solid #e5e7eb;
+      border-right: 1px solid #e5e7eb;
+    }
+    header {
+      background: #111827;
+      color: #ffffff;
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 { font-size: 1rem; font-weight: 700; }
+    .call-btn {
+      background: #dc2626;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+    main { padding: 16px; }
+    .screen { display: none; }
+    .screen.active { display: block; }
+    h2 { font-size: 1.1rem; margin-bottom: 12px; }
+    .filter-row { margin-bottom: 12px; }
+    select, input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #d1d5db;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      background: #ffffff;
+    }
+    .card {
+      border: 1px solid #d1d5db;
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 10px;
+      background: #fafafa;
+    }
+    .card-title { font-weight: 700; margin-bottom: 4px; }
+    .meta { font-size: 0.85rem; color: #4b5563; margin-bottom: 8px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+    .tag { font-size: 0.75rem; background: #e5e7eb; padding: 3px 7px; border-radius: 4px; }
+    .btn {
+      display: inline-block;
+      width: 100%;
+      padding: 10px;
+      border: 0;
+      border-radius: 6px;
+      background: #111827;
+      color: #ffffff;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-align: center;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .detail-box {
+      border: 2px solid #dc2626;
+      border-radius: 8px;
+      padding: 12px;
+      margin-top: 10px;
+      display: none;
+      background: #ffffff;
+    }
+    .detail-box.open { display: block; }
+    .check-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 0;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    .check-item input { width: auto; }
+    .field { margin-bottom: 10px; }
+    .field label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 4px; }
+    nav {
+      position: fixed;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 480px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: #ffffff;
+      border-top: 1px solid #d1d5db;
+    }
+    nav button {
+      border: 0;
+      background: none;
+      padding: 14px 4px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #4b5563;
+      cursor: pointer;
+    }
+    nav button.active { color: #dc2626; border-top: 3px solid #dc2626; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AFET-REHBER</h1>
+    <a class="call-btn" href="tel:112">112 ACİL</a>
+  </header>
+
+  <main>
+    <!-- 1. EKRAN: ALANLAR (En fazla 2 tik) -->
+    <section id="scr-areas" class="screen active">
+      <h2>Toplanma Alanları</h2>
+      <div class="filter-row">
+        <select id="districtFilter" aria-label="Bölge seçin">
+          <option value="all">Tüm Bölgeler (Faz 2 Örnek)</option>
+          <option value="Ağdacı">Ağdacı</option>
+          <option value="Kutlubeyyazıcılar">Kutlubeyyazıcılar</option>
+        </select>
+      </div>
+      <div id="areaList"></div>
+    </section>
+
+    <!-- 2. EKRAN: ÇANTA -->
+    <section id="scr-bag" class="screen">
+      <h2>Afet Çantası</h2>
+      <div class="check-item"><input type="checkbox" id="c1"><label for="c1">İçme suyu (kişi başı 4 L)</label></div>
+      <div class="check-item"><input type="checkbox" id="c2"><label for="c2">İlk yardım çantası ve düzenli ilaçlar</label></div>
+      <div class="check-item"><input type="checkbox" id="c3"><label for="c3">Düdük, el feneri ve yedek pil</label></div>
+      <div class="check-item"><input type="checkbox" id="c4"><label for="c4">Kimlik fotokopileri ve nakit para</label></div>
+    </section>
+
+    <!-- 3. EKRAN: İLK YARDIM -->
+    <section id="scr-aid" class="screen">
+      <h2>İlk Yardım Rehberi</h2>
+      <div class="card">
+        <div class="card-title">Deprem Anında: Çök - Kapan - Tutun</div>
+        <div class="meta">Sağlam bir nesnenin yanında baş ve boynu koruyun. Sarsıntı bitince güvenli çıkış yapın.</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Sel ve Su Baskını</div>
+        <div class="meta">Yüksek noktalara çıkın, sel suyuna girmeyin, elektrik ve doğalgazı kapatın.</div>
+      </div>
+      <div class="card">
+        <div class="card-title">Temel Kanama Müdahalesi</div>
+        <div class="meta">Temiz bezle doğrudan baskı uygulayın, 112'ye konum bildirin.</div>
+      </div>
+    </section>
+
+    <!-- 4. EKRAN: ACİL KART -->
+    <section id="scr-card" class="screen">
+      <h2>Aile Acil Durum Kartı</h2>
+      <div class="field"><label for="fullName">Ad Soyad</label><input id="fullName" placeholder="Örn: Hamza Uludağ"></div>
+      <div class="field"><label for="blood">Kan Grubu</label><input id="blood" placeholder="Örn: A Rh+"></div>
+      <div class="field"><label for="meeting">Toplanma Alanı</label><input id="meeting" placeholder="Örn: Ağdacı Kampüsü Spor Alanı"></div>
+      <div class="field"><label for="contact">Şehir Dışı İrtibat</label><input id="contact" placeholder="Ad / Telefon"></div>
+      <button class="btn" type="button" onclick="window.print()">Kartı Yazdır / PDF</button>
+    </section>
+  </main>
+
+  <nav aria-label="Ana gezinme">
+    <button class="active" type="button" data-target="scr-areas">Alanlar</button>
+    <button type="button" data-target="scr-bag">Çanta</button>
+    <button type="button" data-target="scr-aid">İlk Yardım</button>
+    <button type="button" data-target="scr-card">Acil Kart</button>
+  </nav>
+
+  <script>
+    const EXAMPLE_AREAS = [
+      {
+        area_id: 1,
+        neighborhood: "Ağdacı",
+        name: "Ağdacı Kampüsü Açık Spor Alanı",
+        address: "Bartın Üniversitesi Ağdacı Yerleşkesi, Merkez/Bartın",
+        latitude: 41.6012,
+        longitude: 32.3398,
+        capacity: 2500,
+        area_m2: 8400,
+        has_water: true,
+        is_accessible: true,
+        is_open_area: true,
+        has_lighting: true,
+        has_generator: true
+      },
+      {
+        area_id: 2,
+        neighborhood: "Kutlubeyyazıcılar",
+        name: "Kutlubey Kampüsü Merkezi Meydan",
+        address: "Bartın Üniversitesi Kutlubey Yerleşkesi, Merkez/Bartın",
+        latitude: 41.5819,
+        longitude: 32.3624,
+        capacity: 4000,
+        area_m2: 12500,
+        has_water: true,
+        is_accessible: true,
+        is_open_area: true,
+        has_lighting: true,
+        has_generator: false
+      }
+    ];
+
+    function renderAreas(filterVal) {
+      const container = document.getElementById("areaList");
+      const items = filterVal === "all"
+        ? EXAMPLE_AREAS
+        : EXAMPLE_AREAS.filter(a => a.neighborhood === filterVal);
+
+      container.innerHTML = items.map(a => `
+        <div class="card">
+          <div class="card-title">${a.name}</div>
+          <div class="meta">${a.neighborhood} · ${a.capacity} Kişi · ${a.area_m2} m²</div>
+          <div class="tags">
+            ${a.is_open_area ? '<span class="tag">Açık Alan</span>' : ''}
+            ${a.has_water ? '<span class="tag">Su</span>' : ''}
+            ${a.is_accessible ? '<span class="tag">Engelli Erişimi</span>' : ''}
+            ${a.has_lighting ? '<span class="tag">Aydınlatma</span>' : ''}
+            ${a.has_generator ? '<span class="tag">Jeneratör</span>' : ''}
+          </div>
+          <button class="btn" type="button" onclick="toggleDetail(${a.area_id})">Alan Detayını Aç</button>
+          <div id="detail-${a.area_id}" class="detail-box">
+            <div class="meta"><strong>Adres:</strong> ${a.address}</div>
+            <div class="meta"><strong>GPS:</strong> ${a.latitude}, ${a.longitude}</div>
+            <a class="btn" href="https://www.google.com/maps?q=${a.latitude},${a.longitude}" target="_blank" rel="noopener">Haritada Aç</a>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function toggleDetail(id) {
+      document.getElementById("detail-" + id).classList.toggle("open");
+    }
+
+    document.getElementById("districtFilter").addEventListener("change", (e) => renderAreas(e.target.value));
+    document.querySelectorAll("nav button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll("nav button").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.dataset.target).classList.add("active");
+      });
+    });
+
+    renderAreas("all");
+  </script>
+</body>
+</html>
