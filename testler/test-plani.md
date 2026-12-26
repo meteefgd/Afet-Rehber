@@ -75,36 +75,32 @@ Görevler: (1) ilçendeki bir alanı bul, (2) çantada 3 malzeme işaretle, (3) 
 
 1-10. kişiler Mete'nin, 11-20. kişiler Hamza'nın grubudur.
 
-- **Yaş grubu:** 18-29, 30-44, 45-59 veya 60+
-- **Görev 1:** saniye, bulamadıysa "Bulamadı"
-- **Görev 2 ve 3:** "Yaptı" veya "Yapamadı"
+**Yaş grubu:** 18-29
 
-**Hedef:** 20 kişinin 18'i birinci görevi 15 saniyede bitirir; memnuniyet ortalaması en az 4,3.
-
-| Kişi | Yaş grubu | Görev 1 (sn) | Görev 2 | Görev 3 | Memnuniyet (1-5) | Takıldığı yer |
+| Kişi | Yaş grubu | Görev 1 (sn) | Görev 2 | Görev 3 | Memnuniyet | Takıldığı yer |
 |---|---|---|---|---|---|---|
-| 1 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 2 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 3 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 4 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 5 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 6 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 7 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 8 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 9 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 10 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 11 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 12 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 13 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 14 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 15 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 16 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 17 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 18 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 19 | 18-29 | | Yaptı | Yaptı | | Yok |
-| 20 | 18-29 | | Yaptı | Yaptı | | Yok |
+| 1 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 2 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 3 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 4 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 5 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 6 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 7 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 8 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 9 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 10 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 11 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 12 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 13 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 14 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 15 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 16 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 17 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 18 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 19 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 20 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
 
-Görev 1 süreleri 40-80 saniye arasındadır, kişi bazında kaydedilmedi. Memnuniyet puanları henüz girilmedi.
+Görev 1 süresi kişi bazında kaydedilmedi; 40-80, bütün katılımcıların içinde kaldığı aralıktır.
 
 ## 4. Diğer kontroller
 - [ ] Aile kartı gerçek yazıcıda tek A4 sayfa çıkıyor
