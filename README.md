@@ -1,5 +1,7 @@
 # AFET-REHBER İstanbul
 
+[![Kontrol](https://github.com/meteefgd/Afet-Rehber/actions/workflows/kontrol.yml/badge.svg)](https://github.com/meteefgd/Afet-Rehber/actions/workflows/kontrol.yml) [![Lisans: MIT](https://img.shields.io/badge/lisans-MIT-04724d.svg)](LICENSE)
+
 **Afet öncesi hazırlık için internetsiz de çalışan toplanma alanı rehberi**
 
 Hamza Uludağ, Mete Gündoğdu · Bartın Üniversitesi, Gönüllülük Çalışmaları dersi · Aralık 2026
@@ -20,8 +22,9 @@ Hamza Uludağ, Mete Gündoğdu · Bartın Üniversitesi, Gönüllülük Çalış
 9. [Geliştiriciler için kurulum](#geliştiriciler-için-kurulum)
 10. [Depo yapısı](#depo-yapısı)
 11. [Çalışma düzeni ve yol haritası](#çalışma-düzeni-ve-yol-haritası)
-12. [Lisans](#lisans)
-13. [Kaynakça](#kaynakça)
+12. [Katkı ve atıf](#katkı-ve-atıf)
+13. [Lisans](#lisans)
+14. [Kaynakça](#kaynakça)
 
 ## Özet
 AFET-REHBER, İstanbul'daki afet toplanma alanlarını, afet çantası listesini, temel ilk yardım bilgilerini ve yazdırılabilir bir aile kartını tek sitede toplar. Site ilk açılıştan sonra internet olmadan da çalışır, üyelik istemez ve kişisel veri kaydetmez. Pilot bölge olan İstanbul'un 39 ilçesinde 5.599 alan listelenir. Koordinat denetiminde alanların %96,2'si adında geçen mahallenin içinde veya sınırına 300 metreden yakın çıkmıştır. 20 kişilik kullanıcı testinde bütün katılımcılar görevleri tamamlamış, ancak alan bulma süresi (40-80 saniye) hedeflenen 15 saniyenin üzerinde kalmıştır.
@@ -156,6 +159,14 @@ python -m http.server 8000
 
 Komut çalışırken tarayıcının adres çubuğuna `localhost:8000` yazın. Bu adres yalnızca komutu çalıştırdığınız bilgisayarda ve komut açıkken çalışır; herkese açık adres yukarıdaki sitedir. `index.html` dosyasına çift tıklamak yetmez, çünkü tarayıcı bu durumda veri dosyalarını okuyamaz.
 
+Otomatik testleri çalıştırmak için depo ana klasöründe (ek paket gerekmez):
+
+```bash
+python -m unittest discover testler
+```
+
+Bu testler her değişiklikte GitHub üzerinde de kendiliğinden çalışır.
+
 Koordinat denetimini yeniden çalıştırmak için:
 
 ```bash
@@ -171,7 +182,7 @@ Afet-Rehber/
 │   └── veri/istanbul/   39 ilçe dosyası, ilçe listesi ve harita noktaları
 ├── rapor/               Proje raporu (PDF)
 ├── roadmap/             Yol haritası ve 6 fazın ayrı dosyaları
-├── testler/             Test planı, sonuçlar ve ilk yardım kaynakları
+├── testler/             Test planı, sonuçlar ve otomatik testler
 ├── veritabani/          Sürüm 2 şeması, ER diyagramı ve API belgesi
 ├── araclar/             Koordinat denetim betiği
 └── gorseller/           README ekran görüntüleri
@@ -196,6 +207,11 @@ Afet-Rehber/
 | `surum-2-api` | Saha bildirimi, API ve veritabanı çalışmaları |
 
 Değişiklikler ilgili branch'te yapılır, kontrol edildikten sonra pull request ile `main`'e alınır. Hata veya öneri için [Issues](https://github.com/meteefgd/Afet-Rehber/issues) sayfasını kullanabilirsiniz; oraya kişisel bilgi yazmayın.
+
+## Katkı ve atıf
+Katkı yapmadan önce [katkı rehberini](CONTRIBUTING.md) okuyun. Projeyi kullanırsanız şöyle gösterebilirsiniz:
+
+> Uludağ, H. ve Gündoğdu, M. (2026). *AFET-REHBER: Afet Hazırlık ve Çevrimdışı Toplanma Alanı Rehberi* [Yazılım]. Bartın Üniversitesi. https://github.com/meteefgd/Afet-Rehber
 
 ## Lisans
 Kod [MIT lisansı](LICENSE) ile açıktır. `docs/veri` altındaki alan verisi bu lisansın kapsamında değildir; hakları kaynağına aittir.
