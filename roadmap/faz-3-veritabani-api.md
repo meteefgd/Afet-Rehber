@@ -1,53 +1,45 @@
-# Faz 3: Veritabanı ve API
+# Faz 3: Veri Hazırlama ve Veritabanı Tasarımı
 
-**Hafta:** H2 | **Süre:** 12 saat (Mete 6, Hamza 6)
+**Hafta:** H2 | **Ortalama süre:** 6 saat (Mete 3, Hamza 3) | **Durum:** Tamamlandı
 
 ## Amaç
-Doğrulanmış veriyi düzgün saklamak, bildirim almak ve onaylamak. Backend: FastAPI (rapordaki iki seçenekten biri), geliştirmede SQLite, canlıda PostgreSQL.
+Alan verisini siteye hazır hale getirmek, denetlemek ve Sürüm 2 veritabanını tasarlamak.
 
 ## Ön koşul
-Faz 2 şeması ve sözleşmesi.
+Faz 2 veri biçimi.
 
-## Mete görevleri (6 saat)
+## Mete görevleri (3 saat)
 
-### 3.1 Tabloları kurma (2 saat, H2)
-- [ ] schema.sql ile tabloları oluştur, yabancı anahtarları test et.
-- **Bitti sayılır:** Hatalı district_id reddediliyor
+### 3.1 İlçe dosyaları (1,5 saat, H2)
+- [x] 5.599 alanı 39 ilçe dosyasına ayır.
+- **Bitti sayılır:** Her dosya geçerli JSON
 
-### 3.2 Alan ve bildirim uç noktaları (3 saat, H2)
-- [ ] GET /api/areas, POST /api/reports; girdi uzunluk ve tür kontrolü.
-- **Bitti sayılır:** Geçersiz istek 4xx dönüyor
+### 3.2 Veritabanı şeması (1,5 saat, H2)
+- [x] 4 tabloyu, anahtarları ve kısıtları yaz.
+- **Bitti sayılır:** `veritabani/schema.sql` raporla aynı
 
-### 3.3 Yönetici girişi (1 saat, H2)
-- [ ] bcrypt ile parola, oturum süresi, deneme sınırı. Parola ve anahtarlar depoya girmez.
-- **Bitti sayılır:** Girişsiz onay isteği reddediliyor
+## Hamza görevleri (3 saat)
 
-## Hamza görevleri (6 saat)
+### 3.3 Konum denetimi (2 saat, H2)
+- [x] Noktaları mahalle sınırlarıyla karşılaştır.
+- **Bitti sayılır:** En az %95 uyum (sonuç: %96,2)
 
-### 3.4 Veri girişi ve çapraz kontrol (2 saat, H2)
-- [ ] CSV’yi veritabanına aktar; koordinatları haritada tek tek aç.
-- **Bitti sayılır:** Tüm noktalar doğru yerde
-
-### 3.5 JSON dışa aktarım betiği (1 saat, H2)
-- [ ] Veritabanından veri/areas.json üret, last_verified_at dahil.
-- **Bitti sayılır:** Tek komutla üretiliyor
-
-### 3.6 Yönetici onay ekranı (3 saat, H2)
-- [ ] Giriş, bekleyenler listesi, onayla / reddet. Metinler HTML olarak yorumlanmasın.
-- **Bitti sayılır:** Bildirim PENDING → APPROVED oluyor
+### 3.4 ER diyagramı (1 saat, H2)
+- [x] Tablolar arası ilişkileri çiz.
+- **Bitti sayılır:** Diyagram raporda ve depoda
 
 ## Teslimatlar
-- backend/ (API)
-- Yönetici sayfası
-- veri/areas.json
+- `docs/veri/istanbul/`
+- `veritabani/`
+- `araclar/konum_kontrol.py`
 
 ## Riskler
 | Risk | Önlem |
 |---|---|
-| Render ücretsiz web servisi 15 dk boşta uyur | Ziyaretçi sayfası API’ye değil areas.json dosyasına bağlansın. |
-| Render ücretsiz Postgres 30 günde sona erer | Kalıcı ücretsiz seçeneği bu fazın başında seç ve limitlerini oku. |
+| Yanlış koordinat | Mahalle sınırı ve OpenStreetMap ile karşılaştır. |
+| Sunucu işi takvimi aşar | API ve yönetici panelini Sürüm 2’ye bırak. |
 
 ## Fazdan çıkış kriteri
-Bildirim gönderilip onaylanabiliyor; areas.json üretiliyor.
+Veri denetlendi, şema hazır.
 
 [Ana yol haritasına dön](roadmap.md)

@@ -1,64 +1,51 @@
-# Faz 4: Ön Yüz ve PWA
+# Faz 4: Ön Yüz ve Çevrimdışı Çalışma
 
-**Hafta:** H2-H3 | **Süre:** 16 saat (Mete 8, Hamza 8)
+**Hafta:** H2-H3 | **Ortalama süre:** 8 saat (Mete 4, Hamza 4) | **Durum:** Tamamlandı
 
 ## Amaç
-Vatandaşın kullandığı her şeyi internet kesikken de çalışır hale getirmek. Projenin asıl değeri bu fazda.
+Vatandaşın kullandığı her şeyi internet kesikken de çalışır hale getirmek.
 
 ## Ön koşul
-areas.example.json (H2’de gerçek veri beklemeden başlanır).
+Faz 3 ilçe dosyaları.
 
-## Mete görevleri (8 saat)
+## Mete görevleri (4 saat)
 
-### 4.1 Veri yükleme ve filtreleme (2 saat, H2)
-- [ ] areas.json oku; mahalle, engelli erişimi, su, açık alan filtreleri.
-- **Bitti sayılır:** Sonuç 1 saniyenin altında
+### 4.1 Arama ve en yakın alan (1,5 saat, H2)
+- [x] İlçe, mahalle, ad araması ve kuş uçuşu uzaklık hesabı.
+- **Bitti sayılır:** En yakın 5 alan listeleniyor
 
-### 4.3 Afet çantası (2 saat, H3)
-- [ ] 18 madde, yüzde göstergesi, localStorage (try/catch ile).
-- **Bitti sayılır:** Sayfa yenilenince işaretler duruyor
+### 4.2 Nokta haritası (1 saat, H2)
+- [x] Alanları harita sunucusu olmadan çiz.
+- **Bitti sayılır:** İnternetsiz açılıyor
 
-### 4.4 Service Worker ve manifest (3 saat, H3)
-- [ ] Uygulama dosyaları ve areas.json önbellekte; sürüm numarasıyla güncelleme.
-- **Bitti sayılır:** Uçak modunda açılıyor
+### 4.3 Service Worker (1,5 saat, H3)
+- [x] Site dosyalarını ve açılan ilçeleri sakla.
+- **Bitti sayılır:** Tarayıcıda bağlantı kesikken açılıyor
 
-### 4.5 Bildirim formunu API’ye bağlama (1 saat, H3)
-- [ ] Çevrimdışıyken kullanıcıya gönderilemediğini söyle.
-- **Bitti sayılır:** Kayıt veritabanına düşüyor
+## Hamza görevleri (4 saat)
 
-## Hamza görevleri (8 saat)
+### 4.4 Çanta ve ilk yardım (1 saat, H3)
+- [x] 18 madde, yüzde göstergesi, 6 kart.
+- **Bitti sayılır:** Yenileyince işaretler duruyor
 
-### 4.2 Liste arayüzü (2 saat, H2)
-- [ ] Alan kartları ve filtre düğmeleri, son doğrulama tarihi görünür.
-- **Bitti sayılır:** Telefonda taşma yok
+### 4.5 Aile kartı (1 saat, H3)
+- [x] 3 alan, değiştirme paneli, yazdırma düzeni.
+- **Bitti sayılır:** PDF çıktısı tek A4
 
-### 4.6 İlk yardım kartları (2 saat, H3)
-- [ ] Faz 1’de doğrulanan metinler; uyarı notu ve kaynak.
-- **Bitti sayılır:** Çevrimdışı okunuyor
-
-### 4.7 Yazdırılabilir acil kart (2 saat, H3)
-- [ ] Bilgiler yalnızca tarayıcıda; yazdırma CSS’i ile tek A4.
-- **Bitti sayılır:** Gerçek yazıcıda tek sayfa
-
-### 4.8 Büyük yazı ve kontrast (1 saat, H3)
-- [ ] %125 yazı modu, en az 4.5:1 kontrast.
-- **Bitti sayılır:** Büyük modda bozulma yok
-
-### 4.9 Harita bağlantısı ve mobil düzen (1 saat, H3)
-- [ ] Her alana “Haritada aç” bağlantısı ve yazılı koordinat.
-- **Bitti sayılır:** İki farklı telefonda çalışıyor
+### 4.6 Dil ve görünüm (2 saat, H3)
+- [x] İngilizce, gece modu, büyük yazı, kontrast, yasal bölüm.
+- **Bitti sayılır:** 360 piksel ekranda taşma yok
 
 ## Teslimatlar
-- frontend/
-- Service Worker, manifest
+- `docs/` (Sürüm 1)
 
 ## Riskler
 | Risk | Önlem |
 |---|---|
-| Eski veri önbellekte kalır | Sürüm numarası kullan, veri tarihini ekranda göster. |
-| İlk yükleme 500 KB’ı aşar | Harici kütüphane ve büyük görsel ekleme. |
+| Eski dosya önbellekte kalır | `sw.js` içindeki sürüm numarasını artır. |
+| Site ağırlaşır | Dış kütüphane ekleme; ilk açılış ve bir ilçe 500 KB altında kalsın (ölçülen: yaklaşık 311 KB). |
 
 ## Fazdan çıkış kriteri
-Uçak modunda liste, çanta, ilk yardım ve acil kart çalışıyor.
+Dört bölüm tarayıcıda internetsiz çalışıyor.
 
 [Ana yol haritasına dön](roadmap.md)

@@ -1,60 +1,53 @@
-# Faz 6: Yayın, Ölçüm ve Sunum
+# Faz 6: Yayın ve Sunum
 
-**Hafta:** H4 | **Süre:** 8 saat (Mete 4, Hamza 4)
+**Hafta:** H4 | **Ortalama süre:** 4 saat (Mete 2, Hamza 2) | **Durum:** Sırada
 
 ## Amaç
-Projeyi teslim etmek ve ölçülen sonucu dürüstçe göstermek.
+Siteyi yayımlamak ve ölçülen sonucu olduğu gibi sunmak.
 
 ## Ön koşul
-Faz 5 çıkış kriteri.
+Faz 5 çıkış kriteri ve veri izni.
 
-## Mete görevleri (4 saat)
+## Mete görevleri (2 saat)
 
-### 6.1 Canlı yayın (1 saat, H4)
-- [ ] Son sürümü yayınla, yedek al.
+### 6.1 Veri izni (0,5 saat, H4)
+- [ ] Liste sahibinden kullanım izni iste.
+- **Bitti sayılır:** Yanıt kaydedildi
+
+### 6.2 Yayın (0,5 saat, H4)
+- [ ] GitHub Pages’i `docs` klasöründen aç.
 - **Bitti sayılır:** Başka cihazdan açılıyor
 
-### 6.2 README ve kurulum (1 saat, H4)
-- [ ] Kurulum, veri ekleme, klasör yapısı.
-- **Bitti sayılır:** Sıfırdan kurulabiliyor
-
-### 6.3 KPI toplama (1 saat, H4)
-- [ ] Çerezsiz toplu sayaç; “Yazdır” tıklaması sayılır (PDF kaydedildiğini kanıtlamaz).
-- **Bitti sayılır:** Rakamlar tabloda
-
-### 6.4 Backend sunumu (1 saat, H4)
-- [ ] Mimari, veri kaynağı, güvenlik slaytları.
+### 6.3 Sunum: veri ve mimari (1 saat, H4)
+- [ ] Veri kaynağı, denetim, veritabanı tasarımı.
 - **Bitti sayılır:** Prova yapıldı
 
-## Hamza görevleri (4 saat)
+## Hamza görevleri (2 saat)
 
-### 6.5 Lisans ve devir notu (1 saat, H4)
-- [ ] MIT lisansı, kulübe devir için kısa not.
-- **Bitti sayılır:** Depoda
+### 6.4 Kapsam onayı (0,5 saat, H4)
+- [ ] Sürüm 1 ve Sürüm 2 ayrımını hocaya onaylat.
+- **Bitti sayılır:** Yanıt kaydedildi
 
-### 6.6 QR afiş (1 saat, H4)
-- [ ] Kampüs ve muhtarlık için afiş; izin al.
-- **Bitti sayılır:** Asıldı
+### 6.5 Rapor son hali (0,5 saat, H4)
+- [ ] Test sonuçlarını rapora işle.
+- **Bitti sayılır:** “Yapılacak” yazan ölçütler güncel
 
-### 6.7 Demo videosu (1 saat, H4)
-- [ ] 2 dakika, uçak modu dahil (canlı demo patlarsa yedek).
-- **Bitti sayılır:** Video hazır
-
-### 6.8 Arayüz sunumu (1 saat, H4)
-- [ ] Problem, ekranlar, kullanıcı testi slaytları.
+### 6.6 Sunum: arayüz (1 saat, H4)
+- [ ] Problem, ekranlar, test sonuçları, uçak modu gösterimi.
 - **Bitti sayılır:** Prova yapıldı
 
 ## Teslimatlar
 - Canlı bağlantı
-- README, LICENSE
-- Sunum ve video
+- Rapor
+- Sunum
 
 ## Riskler
 | Risk | Önlem |
 |---|---|
-| 100 ziyaretçi hedefi tutmaz | Gerçek sayıyı yaz; afişi ve paylaşımı H4 başında yap. Sayı şişirme. |
+| Canlı gösterim aksar | Uçak modu gösterimini önceden videoya al. |
+| Veri izni çıkmaz | Veriyi kaldır, resmî kaynaktan alınan küçük bir bölgeyle yayımla. |
 
 ## Fazdan çıkış kriteri
-Bağlantı, depo, KPI tablosu ve sunum teslime hazır.
+Bağlantı, rapor ve sunum teslime hazır.
 
 [Ana yol haritasına dön](roadmap.md)

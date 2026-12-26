@@ -1,59 +1,40 @@
 # Faz 2: Tasarım ve Mimari
 
-**Hafta:** H1 | **Süre:** 6 saat (Mete 3, Hamza 3)
+**Hafta:** H1 | **Ortalama süre:** 3 saat (Mete 1,5, Hamza 1,5) | **Durum:** Tamamlandı
 
 ## Amaç
-Kod yazmadan önce veri yapısını ve ekranları dondurmak. Sonradan değişen şema iki kişinin işini birden bozar.
+Kod yazmadan önce veri biçimini ve ekranları belirlemek.
 
 ## Ön koşul
-Faz 1 listesi.
+Faz 1 kapsam listesi.
 
-## Mete görevleri (3 saat)
+## Mete görevleri (1,5 saat)
 
-### 2.1 Veri modeli (2 saat, H1)
-- [ ] Rapordaki 4 tabloya aşağıdaki ek sütunları ekle, SQL dosyası yaz.
-- **Bitti sayılır:** schema.sql hatasız çalışıyor
+### 2.1 Veri biçimi (1,5 saat, H1)
+- [x] İlçe dosyası, ilçe listesi ve nokta dosyasının JSON yapısını belirle.
+- **Bitti sayılır:** Örnek dosya sitede açılıyor
 
-### 2.2 JSON ve API sözleşmesi (1 saat, H1)
-- [ ] areas.json örneğini ve uç noktaları yaz; Hamza ile birlikte kontrol et.
-- **Bitti sayılır:** İkiniz de onayladınız
+## Hamza görevleri (1,5 saat)
 
-## Hamza görevleri (3 saat)
+### 2.2 Ekran akışı (1 saat, H1)
+- [x] Alanlar, çanta, ilk yardım ve kart ekranlarını önce telefon için tasarla.
+- **Bitti sayılır:** Alana en fazla 2 dokunuşta ulaşılıyor
 
-### 2.3 Ekran akışı (2 saat, H1)
-- [ ] Dört ekran: alanlar, çanta, ilk yardım, acil kart. Önce telefon genişliği.
-- **Bitti sayılır:** Ana sayfadan alana en fazla 2 tık
-
-### 2.4 Depo ve ilk yayın (1 saat, H1)
-- [ ] GitHub deposu, frontend/, backend/, veri/ klasörleri; boş sayfayı yayınla.
-- **Bitti sayılır:** Canlı bağlantı açılıyor
-
-## Ek sütunlar
-- `assembly_areas`: `is_open_area`, `has_lighting`, `has_generator`, `area_m2`
-- `field_reports`: `created_at`; `reviewed_by` boş olabilir (`photo_url` Sürüm 2)
-- `volunteers_admins`: `district_id`
-
-## API sözleşmesi
-| Metot | Yol | Kim | İş |
-|---|---|---|---|
-| GET | /api/areas | Herkes | Alan listesi |
-| POST | /api/reports | Herkes | Saha bildirimi (PENDING) |
-| POST | /api/login | Yönetici | Giriş |
-| GET | /api/reports | Yönetici | Bekleyen bildirimler |
-| PATCH | /api/reports/{id} | Yönetici | Onay / ret |
+### 2.3 Renk ve erişilebilirlik (0,5 saat, H1)
+- [x] Yeşil güvenli alan, kırmızı acil durum olacak şekilde renkleri seç.
+- **Bitti sayılır:** Kontrast en az 4,5:1
 
 ## Teslimatlar
-- backend/schema.sql
-- veri/areas.example.json
-- Ekran taslakları
-- Canlı boş site
+- Ekran akışı
+- Veri biçimi
+- İlk prototip (`Afet-Rehber-Faz2/`)
 
 ## Riskler
 | Risk | Önlem |
 |---|---|
-| Tasarım uzar | Dört ekranla sınırlı kal; animasyon yok. |
+| Tasarım uzar | Dört ekranla sınırlı kal. |
 
 ## Fazdan çıkış kriteri
-Veri yapısı donduruldu, boş site canlıda.
+Veri biçimi ve ekranlar kararlaştırıldı.
 
 [Ana yol haritasına dön](roadmap.md)

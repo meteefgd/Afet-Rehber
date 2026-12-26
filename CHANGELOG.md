@@ -1,7 +1,7 @@
 # Değişiklikler
 
 ## Yayımlanmadı
-Faz 5 ve 6'da yapılacaklar: kullanıcı testleri, telefon testleri, ilk yardım metinlerinin kaynakla karşılaştırılması, GitHub Pages yayını.
+Faz 5 ve 6'da yapılacaklar: kullanıcı testleri, telefon testleri, ilk yardım metinlerinin kaynakla karşılaştırılması, canlı sitenin telefonlarda kontrolü.
 
 ## 1.0.0-beta (26 Aralık 2026)
 ### Eklendi
