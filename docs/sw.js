@@ -1,5 +1,5 @@
 // Çevrimdışı çalışma. Dosyalar değişince SURUM'u artırın.
-const SURUM = 'v7';
+const SURUM = 'v8';
 const KABUK = 'kabuk-' + SURUM;
 const VERI = 'veri-' + SURUM;
 const DOSYALAR = ['./', 'index.html', 'stil.css', 'metin.js', 'app.js', 'manifest.json', 'icon.svg', 'icon-192.png',
