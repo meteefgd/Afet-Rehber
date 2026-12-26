@@ -40,3 +40,5 @@ erDiagram
 ```
 
 Bütün sütunlar ve kısıtlar: [schema.sql](schema.sql)
+
+Bu tabloları kullanacak servis: [API sözleşmesi](api-sozlesmesi.md)

@@ -1,6 +1,6 @@
 # API Sözleşmesi (Sürüm 2 tasarımı)
 
-> Bu API henüz çalışmıyor. Tablolar için bkz. [veritabani/schema.sql](../../veritabani/schema.sql).
+> Bu API henüz çalışmıyor. Tablolar için bkz. [schema.sql](schema.sql).
 
 | Metot | Yol | Kim | İş |
 |---|---|---|---|
@@ -13,7 +13,7 @@
 Bilinmeyen kapasite ve erişim bilgisi `null` döner; 0 veya `false` yazılmaz. Bildirim yapandan ad istenmez.
 
 ## GET /api/areas
-Yanıt `200 OK`. Biçim: [areas.example.json](../veri/areas.example.json)
+Yanıt `200 OK`. Biçim: [ilçe dosyalarıyla](../docs/veri/istanbul/adalar.json) aynı
 
 ## POST /api/reports
 İstek:

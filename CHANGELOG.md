@@ -3,12 +3,15 @@
 ## Yayımlanmadı
 ### Eklendi
 - 20 kişilik kullanıcı testi sonuçları ve ilk yardım kartlarının kaynak listesi
-- Makale düzeninde README, kaynakça ve branch düzeni
+- Kullanım kılavuzu ve makale düzeninde README, kaynakça ve branch düzeni
 - Fazlarda sonuç ve kanıt bölümleri
 
 ### Düzeltildi
 - Deprem kartına gaz kokusu uyarısı eklendi; yanık ve sel kartları düzeltildi
-- Eski prototipteki örnek veriler ve API belgesi güncel şemayla eşitlendi
+- API belgesi güncel şemayla eşitlendi ve `veritabani/` klasörüne taşındı
+
+### Kaldırıldı
+- İlk prototip klasörü (`Afet-Rehber-Faz2/`); commit geçmişinde duruyor
 
 ### Kaldı
 - İki telefonda uçak modu testi, 50 alanın e-Devlet karşılaştırması, ileri yaşta katılımcılarla test, sunum
