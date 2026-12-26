@@ -75,7 +75,7 @@ Görevler: (1) ilçendeki bir alanı bul, (2) çantada 3 malzeme işaretle, (3) 
 
 **Yaş grubu:** 18-29
 
-| Kişi | Yaş grubu | Görev 1 (sn) | Görev 2 | Görev 3 | Memnuniyet | Takıldığı yer |
+| Kişi | Yaş | Görev 1 (sn) | Görev 2 | Görev 3 | Memnuniyet | Takıldığı yer |
 |---|---|---|---|---|---|---|
 | 1 | 23 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
 | 2 | 24 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
