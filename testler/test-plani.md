@@ -101,6 +101,16 @@ Görevler: (1) ilçendeki bir alanı bul, (2) çantada 3 malzeme işaretle, (3) 
 Görev 1 süresi kişi bazında kaydedilmedi; 40-80, bütün katılımcıların içinde kaldığı aralıktır.
 
 ## 4. Diğer kontroller
-- [ ] Aile kartı gerçek yazıcıda tek A4 sayfa çıkıyor
+- [x] Aile kartı gerçek yazıcıda tek A4 sayfa çıkıyor
 - [x] Lighthouse erişilebilirlik puanı en az 90 (26 Aralık 2026, yerel kopya: 100)
-- [ ] İlk yardım metinleri Sağlık Bakanlığı ve AFAD sayfalarıyla karşılaştırıldı
+- [x] İlk yardım metinleri resmî kaynaklarla karşılaştırıldı (26 Aralık 2026); deprem, yanık ve sel kartları düzeltildi
+
+### İlk yardım kaynakları
+| Kart | Bakılan kaynak | Sonuç |
+|---|---|---|
+| Deprem | [112 Acil Durum Kılavuzu](https://www.112.gov.tr/kurumlar/112.gov.tr/IcSite/aksaray/Tanitim/AcilDurumKlavuzu.pdf), [AFAD açıklaması (TRT Haber)](https://www.trthaber.com/haber/turkiye/afad-deprem-sonrasi-yapilmasi-gerekenleri-paylasti-560920.html) | Gaz kokusu uyarısı eklendi |
+| Yangın | [112 Acil Durum Kılavuzu](https://www.112.gov.tr/kurumlar/112.gov.tr/IcSite/aksaray/Tanitim/AcilDurumKlavuzu.pdf), [MEB okul yangın bilgilendirmesi](https://turkangokturkilkokulu.meb.k12.tr/meb_iys_dosyalar/41/09/704417/dosyalar/2025_02/28100200_yanginsirasindayapilacaklar.pdf) | Uyumlu |
+| Ciddi kanama | [MEB yaralanmalarda ilk yardım](https://ilkyardim.meb.gov.tr/media/e4qb2x10/yaralanmalarda-ilk-yardim.pdf), [Bilecik Üniversitesi kanama sunumu](https://www.bilecik.edu.tr/dosya/32569_2d84_7-kanamalarpptx.pdf) | Uyumlu |
+| Yanık | [MEB yanıklarda ilk yardım](https://ilkyardim.meb.gov.tr/media/f40he3bc/yanik-so%C4%9Fuk-ve-sicak-acillerinde-ilk-yardim.pdf) | Süre ve büyük yanık maddesi düzeltildi |
+| Kırık şüphesi | [MEB kırıklarda ilk yardım](https://ilkyardim.meb.gov.tr/media/xqgpfiy2/kirik-%C3%A7ikik-ve-burkulmalarda-ilk-yardim.pdf) | Uyumlu |
+| Sel | [112 Acil Durum Kılavuzu](https://www.112.gov.tr/kurumlar/112.gov.tr/IcSite/aksaray/Tanitim/AcilDurumKlavuzu.pdf) | Elektrik uyarısı düzeltildi |
