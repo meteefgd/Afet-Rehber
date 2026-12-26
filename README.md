@@ -16,11 +16,12 @@ Hamza Uludağ, Mete Gündoğdu · Bartın Üniversitesi, Gönüllülük Çalış
 5. [Sistem mimarisi](#sistem-mimarisi)
 6. [Bulgular](#bulgular)
 7. [Sınırlılıklar](#sınırlılıklar)
-8. [Kurulum ve kullanım](#kurulum-ve-kullanım)
-9. [Depo yapısı](#depo-yapısı)
-10. [Çalışma düzeni ve yol haritası](#çalışma-düzeni-ve-yol-haritası)
-11. [Lisans](#lisans)
-12. [Kaynakça](#kaynakça)
+8. [Kullanım kılavuzu](#kullanım-kılavuzu)
+9. [Geliştiriciler için kurulum](#geliştiriciler-için-kurulum)
+10. [Depo yapısı](#depo-yapısı)
+11. [Çalışma düzeni ve yol haritası](#çalışma-düzeni-ve-yol-haritası)
+12. [Lisans](#lisans)
+13. [Kaynakça](#kaynakça)
 
 ## Özet
 AFET-REHBER, İstanbul'daki afet toplanma alanlarını, afet çantası listesini, temel ilk yardım bilgilerini ve yazdırılabilir bir aile kartını tek sitede toplar. Site ilk açılıştan sonra internet olmadan da çalışır, üyelik istemez ve kişisel veri kaydetmez. Pilot bölge olan İstanbul'un 39 ilçesinde 5.599 alan listelenir. Koordinat denetiminde alanların %96,2'si adında geçen mahallenin içinde veya sınırına 300 metreden yakın çıkmıştır. 20 kişilik kullanıcı testinde bütün katılımcılar görevleri tamamlamış, ancak alan bulma süresi (40-80 saniye) hedeflenen 15 saniyenin üzerinde kalmıştır.
@@ -99,12 +100,53 @@ Katılımcılar 18-28 yaşındadır ve hepsi memnun olduğunu belirtmiştir. Ala
 - Kullanıcı testinde ileri yaşta katılımcı yoktur ve süreler kişi bazında kaydedilmemiştir.
 - İlk yardım kartları genel bilgidir; eğitim veya tıbbi yardım yerine geçmez.
 
-## Kurulum ve kullanım
-**Kullanmak için kurulum gerekmez:** [meteefgd.github.io/Afet-Rehber](https://meteefgd.github.io/Afet-Rehber/)
+## Kullanım kılavuzu
+Teknik bilgi, kurulum veya üyelik gerekmez. Telefonda ve bilgisayarda aynı adres çalışır:
 
-Telefonda çevrimdışı kullanmak için siteyi bir kez internet varken açın, ilçenizi seçin ve tarayıcı menüsünden "Ana ekrana ekle" deyin.
+**https://meteefgd.github.io/Afet-Rehber/**
 
-**Geliştirmek için** Python kurulu bir bilgisayarda:
+### 1. Toplanma alanını bul
+1. Siteyi aç. **Alanlar** bölümü kendiliğinden gelir.
+2. **İlçe** listesinden ilçeni seç. İstersen mahalleni de seç.
+3. Ya da **Konumuma en yakın** düğmesine bas ve konum iznini ver. Sana en yakın 5 alan listelenir.
+4. Yol tarifi için alanın altındaki **Haritada aç** düğmesine bas.
+
+### 2. Aile kartını hazırla
+1. Bulduğun alanda **Karta ekle** düğmesine bas. En çok 3 alan ekleyebilirsin.
+2. **Acil kart** bölümüne geç, aile bilgilerini yaz.
+3. **Yazdır / PDF kaydet** düğmesine bas. Kartı cüzdanına ve kapının yanına koy.
+
+Yazdıkların kaydedilmez, sayfayı kapatınca silinir. Bu yüzden kartı kapatmadan önce yazdır.
+
+### 3. Afet çantanı tamamla
+**Çanta** bölümünde hazırladığın malzemeleri işaretle. Yüzde kaçının hazır olduğu üstte görünür, işaretlerin cihazında kalır.
+
+### 4. İnternetsiz kullanmak için hazırla
+1. İnternet varken siteyi aç ve ilçeni seç. O ilçe cihazına kaydedilir.
+2. Bütün ilçeler için **Bütün İstanbul'u kaydet** düğmesine bas (yaklaşık 2,3 MB).
+3. Siteyi ana ekrana ekle:
+   - **Android (Chrome):** sağ üstteki üç nokta, **Ana ekrana ekle**
+   - **iPhone (Safari):** paylaş düğmesi, **Ana Ekrana Ekle**
+   - **Bilgisayar (Chrome, Edge):** adres çubuğundaki yükle simgesi
+4. Denemek için uçak modunu açıp siteye yeniden gir.
+
+### Üstteki düğmeler
+
+| Düğme | Ne yapar? |
+|---|---|
+| **A+** | Yazıları büyütür |
+| **Gece / Gündüz** | Karanlık veya aydınlık görünüme geçer |
+| **Renk** | Site rengini ve kontrastı değiştirir |
+| **EN / TR** | Dili değiştirir |
+| **112 Ara** | Telefonda 112'yi aramak için arama ekranını açar |
+
+### Sık sorulanlar
+- **Konum çalışmıyor:** Tarayıcıda konum iznini aç ya da ilçeni listeden seç.
+- **Alan listesi gelmiyor:** O ilçe cihazında kayıtlı değildir. İnternete bağlanıp sayfayı yenile.
+- **Evim İstanbul dışında:** Bu sürüm yalnızca İstanbul'u kapsar. [e-Devlet](https://www.turkiye.gov.tr/afet-ve-acil-durum-yonetimi-acil-toplanma-alani-sorgulama) sorgusunu kullan.
+
+## Geliştiriciler için kurulum
+Bu bölüm yalnızca kodu değiştirmek isteyenler içindir. Python kurulu bir bilgisayarda:
 
 ```bash
 git clone https://github.com/meteefgd/Afet-Rehber.git
@@ -129,10 +171,9 @@ Afet-Rehber/
 │   └── veri/istanbul/   39 ilçe dosyası, ilçe listesi ve harita noktaları
 ├── roadmap/             Yol haritası ve 6 fazın ayrı dosyaları
 ├── testler/             Test planı, sonuçlar ve ilk yardım kaynakları
-├── veritabani/          Sürüm 2 şeması ve ER diyagramı
+├── veritabani/          Sürüm 2 şeması, ER diyagramı ve API belgesi
 ├── araclar/             Koordinat denetim betiği
-├── gorseller/           README ekran görüntüleri
-└── Afet-Rehber-Faz2/    İlk prototip (arşiv)
+└── gorseller/           README ekran görüntüleri
 ```
 
 ## Çalışma düzeni ve yol haritası
