@@ -103,20 +103,20 @@ const CANTA_EN = {
 // Yayından önce Sağlık Bakanlığı ve AFAD sayfalarıyla karşılaştırın.
 const YARDIM = {
   tr: [
-    ['Deprem anında: çök, kapan, tutun', ['Sağlam bir eşyanın yanına çök.', 'Başını ve enseni kollarınla koru.', 'Sarsıntı bitene kadar eşyaya tutun.', 'Sarsıntı bitince gaz, elektrik ve suyu kapat, toplanma alanına git.'], 'Sarsıntı sırasında merdivene, asansöre ve balkona koşma.'],
+    ['Deprem anında: çök, kapan, tutun', ['Sağlam bir eşyanın yanına çök.', 'Başını ve enseni kollarınla koru.', 'Sarsıntı bitene kadar eşyaya tutun.', 'Sarsıntı bitince gazı ve suyu kapat. Gaz kokusu yoksa elektriği de kapat.', 'Gaz kokusu varsa elektrik düğmelerine ve şaltere dokunma, ateş yakma, hemen dışarı çık.', 'Toplanma alanına git.'], 'Sarsıntı sırasında merdivene, asansöre ve balkona koşma.'],
     ['Yangın', ['Hemen dışarı çık, herkesi uyar.', '112\'yi ara, açık adres ver.', 'Duman varsa yere yakın ilerle.', 'Kapı sıcaksa açma, başka çıkış ara.'], 'Asansör kullanma, eşya için geri dönme.'],
     ['Ciddi kanama', ['112\'yi ara ya da birine arat.', 'Temiz bezle yaranın üzerine doğrudan ve güçlü bastır.', 'Bez ıslanırsa kaldırma, üstüne yenisini koy.', 'Yardım gelene kadar basıyı bırakma.'], 'Yaraya saplanmış cismi çıkarma.'],
-    ['Yanık', ['Yanan yeri 20 dakika serin, akan suyun altında tut.', 'Yüzük, saat gibi takıları şişmeden çıkar.', 'Temiz ve kuru bir bezle gevşekçe ört.', 'Yanık büyükse, yüzde ya da eldeyse 112\'yi ara.'], 'Buz, yoğurt, diş macunu sürme; kabarcıkları patlatma.'],
+    ['Yanık', ['Yanan yeri en az 20 dakika serin, akan suyun altında tut.', 'Yüzük, saat gibi takıları şişmeden çıkar.', 'Temiz ve kuru bir bezle gevşekçe ört.', 'Yanık büyükse suyun altında tutma: soğuk suyla ıslatılmış temiz bezle ört, kişiyi sıcak tut, 112\'yi ara.', 'Yanık yüzde ya da eldeyse de 112\'yi ara.'], 'Buz, yoğurt, diş macunu sürme; kabarcıkları patlatma.'],
     ['Kırık şüphesi', ['Yaralıyı hareket ettirme.', 'Kırık yeri bulunduğu durumda sabit tut.', 'Üşümemesi için üstünü ört.', '112\'yi ara.'], 'Kemiği yerine oturtmaya çalışma.'],
-    ['Sel ve su baskını', ['Hemen yüksek bir yere çık.', 'Bodrum ve dere yatağından uzaklaş.', 'Güvenliyse elektriği ana şalterden kapat.', 'Yetkililerin duyurularını takip et.'], 'Akan suya yürüyerek ya da araçla girme.']
+    ['Sel ve su baskını', ['Hemen yüksek bir yere çık.', 'Bodrum ve dere yatağından uzaklaş.', 'Elektrik kaynaklarından uzak dur. Islaksan ya da su içindeysen şaltere dokunma.', 'Yetkililerin duyurularını takip et.'], 'Akan suya yürüyerek ya da araçla girme.']
   ],
   en: [
-    ['Earthquake: drop, cover, hold on', ['Drop down next to a sturdy piece of furniture.', 'Protect your head and neck with your arms.', 'Hold on to the furniture until the shaking stops.', 'When it stops, turn off gas, electricity and water, then go to your assembly area.'], 'Do not run to stairs, lifts or balconies during the shaking.'],
+    ['Earthquake: drop, cover, hold on', ['Drop down next to a sturdy piece of furniture.', 'Protect your head and neck with your arms.', 'Hold on to the furniture until the shaking stops.', 'When it stops, turn off gas and water. If you do not smell gas, turn off electricity too.', 'If you smell gas, do not touch switches or the breaker, do not light a flame, and get out at once.', 'Go to your assembly area.'], 'Do not run to stairs, lifts or balconies during the shaking.'],
     ['Fire', ['Get out at once and warn everyone.', 'Call 112 and give a clear address.', 'If there is smoke, stay close to the floor.', 'If a door is hot, do not open it. Look for another way out.'], 'Do not use the lift or go back for belongings.'],
     ['Severe bleeding', ['Call 112 or have someone call.', 'Press firmly and directly on the wound with a clean cloth.', 'If the cloth soaks through, leave it and add another on top.', 'Keep pressing until help arrives.'], 'Do not pull out an object stuck in the wound.'],
-    ['Burns', ['Hold the burn under cool running water for 20 minutes.', 'Take off rings and watches before swelling starts.', 'Cover loosely with a clean, dry cloth.', 'Call 112 if the burn is large, or on the face or hands.'], 'Do not apply ice, yoghurt or toothpaste, or pop blisters.'],
+    ['Burns', ['Hold the burn under cool running water for at least 20 minutes.', 'Take off rings and watches before swelling starts.', 'Cover loosely with a clean, dry cloth.', 'If the burn is large, do not hold it under water: cover it with a clean cloth soaked in cold water, keep the person warm and call 112.', 'Call 112 for burns on the face or hands too.'], 'Do not apply ice, yoghurt or toothpaste, or pop blisters.'],
     ['Possible broken bone', ['Do not move the injured person.', 'Keep the injured part still, as you found it.', 'Cover them to keep them warm.', 'Call 112.'], 'Do not try to push the bone back into place.'],
-    ['Flood', ['Move to high ground at once.', 'Stay away from basements and stream beds.', 'If it is safe, turn off electricity at the main switch.', 'Follow official announcements.'], 'Do not walk or drive into moving water.']
+    ['Flood', ['Move to high ground at once.', 'Stay away from basements and stream beds.', 'Stay away from electricity. Do not touch the breaker if you are wet or standing in water.', 'Follow official announcements.'], 'Do not walk or drive into moving water.']
   ]
 };
 
