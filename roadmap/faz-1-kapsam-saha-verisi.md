@@ -34,7 +34,7 @@ Yok.
 - İçerik taslağı
 
 ## Sonuç
-- **Karar:** Pilot bölge İstanbul. 39 ilçenin tamamı için koordinatlı bir açık liste bulundu; Bartın için böyle bir liste bulunamadı.
+- **Karar:** Pilot bölge İstanbul. 39 ilçenin tamamı için koordinatlı bir açık liste bulunması, deprem riski ve nüfus nedeniyle seçildi.
 - **Sınırlılık:** Liste asıl resmî kaynağı ve lisansı belirtmiyor, bu yüzden bütün alanlar "doğrulanmadı" durumunda.
 - **Kanıt:** [README, Yöntem ve Sınırlılıklar](../README.md#yöntem)
 
