@@ -1,6 +1,6 @@
 # Faz 6: Yayın ve Sunum
 
-**Hafta:** H4 | **Ortalama süre:** 4 saat (Mete 2, Hamza 2) | **Durum:** Sırada
+**Hafta:** H4 | **Ortalama süre:** 4 saat (Mete 2, Hamza 2) | **Durum:** Sürüyor
 
 ## Amaç
 Siteyi yayımlamak ve ölçülen sonucu olduğu gibi sunmak.
@@ -15,7 +15,8 @@ Faz 5 çıkış kriteri ve veri izni.
 - **Bitti sayılır:** Yanıt kaydedildi
 
 ### 6.2 Yayın (0,5 saat, H4)
-- [ ] GitHub Pages’i `docs` klasöründen aç.
+- [x] GitHub Pages’i `docs` klasöründen aç.
+- [ ] Telefonda kontrol et.
 - **Bitti sayılır:** Başka cihazdan açılıyor
 
 ### 6.3 Sunum: veri ve mimari (1 saat, H4)
@@ -40,6 +41,10 @@ Faz 5 çıkış kriteri ve veri izni.
 - Canlı bağlantı
 - Rapor
 - Sunum
+
+## Sonuç
+- Site yayımlandı: [meteefgd.github.io/Afet-Rehber](https://meteefgd.github.io/Afet-Rehber/)
+- Rapor test sonuçlarıyla güncellenecek, sunum hazırlanacak.
 
 ## Riskler
 | Risk | Önlem |
