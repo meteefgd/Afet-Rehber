@@ -33,6 +33,17 @@ Faz 2 veri biçimi.
 - `veritabani/`
 - `araclar/konum_kontrol.py`
 
+## Sonuç
+| Denetim sonucu | Alan | Oran |
+|---|---|---|
+| Mahallesinin içinde | 5.351 | %95,6 |
+| Sınıra 300 metreden yakın | 37 | %0,7 |
+| Karşılaştırılacak sınır yok | 144 | %2,6 |
+| Elle incelenecek | 67 | %1,2 |
+| **Toplam** | **5.599** | **%100** |
+
+- **Kanıt:** [Denetim betiği](../araclar/konum_kontrol.py), [şema ve ER diyagramı](../veritabani/README.md)
+
 ## Riskler
 | Risk | Önlem |
 |---|---|

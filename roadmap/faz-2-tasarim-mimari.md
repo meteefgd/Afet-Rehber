@@ -29,6 +29,11 @@ Faz 1 kapsam listesi.
 - Veri biçimi
 - İlk prototip (`Afet-Rehber-Faz2/`)
 
+## Sonuç
+- **Karar:** Dört ekran (alanlar, çanta, ilk yardım, aile kartı), alt menü ve ilçe başına ayrı JSON dosyası.
+- **Ölçüm:** Ana renk çiftlerinde en düşük kontrast 5,7:1 (hedef 4,5:1).
+- **Kanıt:** [İlk prototip](../Afet-Rehber-Faz2/README.md), [ekran görüntüleri](../gorseller)
+
 ## Riskler
 | Risk | Önlem |
 |---|---|

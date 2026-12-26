@@ -39,6 +39,12 @@ Faz 3 ilçe dosyaları.
 ## Teslimatlar
 - `docs/` (Sürüm 1)
 
+## Sonuç
+- Site [yayında](https://meteefgd.github.io/Afet-Rehber/) ve tarayıcıda bağlantı kesikken açılıyor.
+- İlk açılış ve en büyük ilçe toplam yaklaşık 311 KB (sınır 500 KB).
+- 360, 390 ve 720 piksel genişlikte yatay taşma yok.
+- **Kanıt:** [Site kaynak kodu](../docs)
+
 ## Riskler
 | Risk | Önlem |
 |---|---|

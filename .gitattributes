@@ -1,0 +1,4 @@
+# GitHub dil istatistiği: docs klasörü belge değil, sitenin kaynak kodudur.
+docs/** -linguist-documentation
+Afet-Rehber-Faz2/** linguist-vendored
+veritabani/*.sql linguist-detectable

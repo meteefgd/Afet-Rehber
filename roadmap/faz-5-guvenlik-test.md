@@ -1,6 +1,6 @@
 # Faz 5: Güvenlik ve Kullanıcı Testi
 
-**Hafta:** H3-H4 | **Ortalama süre:** 6 saat (Mete 3, Hamza 3) | **Durum:** Sırada
+**Hafta:** H3-H4 | **Ortalama süre:** 6 saat (Mete 3, Hamza 3) | **Durum:** Sürüyor
 
 ## Amaç
 Siteyi gerçek kişiler ve gerçek telefonlarla denemek.
@@ -15,26 +15,41 @@ Faz 4 tamam.
 - **Bitti sayılır:** En az 45’i bulundu
 
 ### 5.2 Kullanıcı testi (Mete grubu) (2 saat, H4)
-- [ ] En az 10 kişi, 2’si ileri yaşta.
+- [x] En az 10 kişi (iki grupta toplam 20 kişi test edildi).
+- [ ] 2’si ileri yaşta.
 - **Bitti sayılır:** 10 form dolu
 
 ## Hamza görevleri (3 saat)
 
 ### 5.3 İlk yardım kaynak kontrolü (0,5 saat, H4)
-- [ ] Metinleri Sağlık Bakanlığı ve AFAD sayfalarıyla karşılaştır.
+- [x] Metinleri resmî kılavuz ve eğitim belgeleriyle karşılaştır.
 - **Bitti sayılır:** Her kartın kaynağı yazıldı
 
 ### 5.4 Telefon ve yazıcı testi (0,5 saat, H4)
-- [ ] İki telefonda uçak modu, bir yazıcıda aile kartı.
+- [x] Bir yazıcıda aile kartı.
+- [ ] İki telefonda uçak modu.
 - **Bitti sayılır:** Tablo dolu
 
 ### 5.5 Kullanıcı testi (Hamza grubu) (2 saat, H4)
-- [ ] En az 10 kişi, 3’ü ileri yaşta.
+- [x] En az 10 kişi (iki grupta toplam 20 kişi test edildi).
+- [ ] 3’ü ileri yaşta.
 - **Bitti sayılır:** 10 form dolu
 
 ## Teslimatlar
 - [Test planı](../testler/test-plani.md) ve doldurulmuş tablolar
 - Hata listesi
+
+## Sonuç
+| Ölçüt | Hedef | Sonuç |
+|---|---|---|
+| Katılımcı | 20 kişi, 5'i ileri yaşta | 20 kişi, 18-28 yaş; ileri yaşta katılımcı yok |
+| Alan bulma süresi | 18 kişi en çok 15 saniye | 40-80 saniye, hedef sağlanmadı |
+| Çanta ve kart görevleri | - | 20 kişinin 20'si tamamladı |
+| İlk yardım metinleri | Kaynaklı ve doğru | Deprem, yanık ve sel kartları düzeltildi |
+| Lighthouse erişilebilirlik | En az 90 | 100 (yerel kopya) |
+
+- **Çıkarılan iş:** İlçe ve mahalle seçimini kısaltmak.
+- **Kanıt:** [Test planı ve sonuçları](../testler/test-plani.md)
 
 ## Riskler
 | Risk | Önlem |
