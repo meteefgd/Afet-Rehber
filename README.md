@@ -4,7 +4,7 @@
 
 Hamza Uludağ, Mete Gündoğdu · Bartın Üniversitesi, Gönüllülük Çalışmaları dersi · Aralık 2026
 
-**[Siteyi aç](https://meteefgd.github.io/Afet-Rehber/)** · [Yol haritası](roadmap/roadmap.md) · [Test sonuçları](testler/test-plani.md) · [Veritabanı tasarımı](veritabani/README.md) · [Değişiklikler](CHANGELOG.md)
+**[Siteyi aç](https://meteefgd.github.io/Afet-Rehber/)** · [Proje raporu (PDF)](rapor/AFET-REHBER_Proje_Raporu.pdf) · [Yol haritası](roadmap/roadmap.md) · [Test sonuçları](testler/test-plani.md) · [Veritabanı tasarımı](veritabani/README.md) · [Değişiklikler](CHANGELOG.md)
 
 > Bu bir öğrenci projesidir; AFAD'ın, belediyenin veya başka bir kurumun resmî sitesi değildir. Acil durumda 112'yi arayın. Güncel toplanma alanınızı [e-Devlet'ten](https://www.turkiye.gov.tr/afet-ve-acil-durum-yonetimi-acil-toplanma-alani-sorgulama) kontrol edin.
 
@@ -169,6 +169,7 @@ python araclar/konum_kontrol.py mahalle_sinirlari.geojson
 Afet-Rehber/
 ├── docs/                Çalışan site ve ilçe verileri (GitHub Pages buradan yayımlar)
 │   └── veri/istanbul/   39 ilçe dosyası, ilçe listesi ve harita noktaları
+├── rapor/               Proje raporu (PDF)
 ├── roadmap/             Yol haritası ve 6 fazın ayrı dosyaları
 ├── testler/             Test planı, sonuçlar ve ilk yardım kaynakları
 ├── veritabani/          Sürüm 2 şeması, ER diyagramı ve API belgesi
