@@ -73,32 +73,30 @@ En az 20 kişi, 5'i ileri yaşta. Katılım gönüllüdür, ad yazılmaz.
 
 Görevler: (1) ilçendeki bir alanı bul, (2) çantada 3 malzeme işaretle, (3) aile kartına alan ekle. Yardım etmeden izleyin, süreyi ölçün.
 
-1-10. kişiler Mete'nin, 11-20. kişiler Hamza'nın grubudur.
-
 **Yaş grubu:** 18-29
 
 | Kişi | Yaş grubu | Görev 1 (sn) | Görev 2 | Görev 3 | Memnuniyet | Takıldığı yer |
 |---|---|---|---|---|---|---|
-| 1 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 2 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 3 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 4 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 5 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 6 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 7 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 8 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 9 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 10 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 11 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 12 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 13 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 14 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 15 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 16 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 17 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 18 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 19 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
-| 20 | 18-29 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 1 | 23 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 2 | 24 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 3 | 25 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 4 | 28 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 5 | 22 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 6 | 22| 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 7 | 23 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 8 | 18 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 9 | 19 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 10 | 22 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 11 | 21 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 12 | 19 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 13 | 18 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 14 | 18 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 15 | 23 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 16 | 26 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 17 | 25 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 18 | 20 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 19 | 21 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
+| 20 | 23 | 40-80 | Yaptı | Yaptı | Memnun | Yok |
 
 Görev 1 süresi kişi bazında kaydedilmedi; 40-80, bütün katılımcıların içinde kaldığı aralıktır.
 
