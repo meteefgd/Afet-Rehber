@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Bu projeyi kullanırsanız lütfen aşağıdaki gibi atıf yapın."
+type: software
+title: "AFET-REHBER: Afet Hazırlık ve Çevrimdışı Toplanma Alanı Rehberi"
+authors:
+  - family-names: "Uludağ"
+    given-names: "Hamza"
+    affiliation: "Bartın Üniversitesi"
+  - family-names: "Gündoğdu"
+    given-names: "Mete"
+    affiliation: "Bartın Üniversitesi"
+date-released: "2026-12-26"
+version: "1.0.0-beta"
+license: MIT
+repository-code: "https://github.com/meteefgd/Afet-Rehber"
+url: "https://meteefgd.github.io/Afet-Rehber/"
+keywords:
+  - afet hazırlığı
+  - toplanma alanı
+  - çevrimdışı web uygulaması
+  - erişilebilirlik
