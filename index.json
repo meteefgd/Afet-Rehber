@@ -1,0 +1,285 @@
+{
+ "city_name": "İstanbul",
+ "total": 5599,
+ "source": {
+  "name": "kadocolak/istanbul-deprem-sonrasi-toplanma-alanlari (GitHub)",
+  "url": "https://github.com/kadocolak/istanbul-deprem-sonrasi-toplanma-alanlari",
+  "data_date": "2023-12-10",
+  "note": "Asıl resmî kaynak depoda belirtilmemiş. Yayından önce AFAD/İBB ile teyit edilmeli."
+ },
+ "counties": [
+  {
+   "county_name": "Adalar",
+   "file": "adalar.json",
+   "count": 25,
+   "neighborhoods": 5,
+   "kb": 10
+  },
+  {
+   "county_name": "Arnavutköy",
+   "file": "arnavutkoy.json",
+   "count": 142,
+   "neighborhoods": 38,
+   "kb": 57
+  },
+  {
+   "county_name": "Ataşehir",
+   "file": "atasehir.json",
+   "count": 152,
+   "neighborhoods": 17,
+   "kb": 61
+  },
+  {
+   "county_name": "Avcılar",
+   "file": "avcilar.json",
+   "count": 149,
+   "neighborhoods": 10,
+   "kb": 62
+  },
+  {
+   "county_name": "Bahçelievler",
+   "file": "bahcelievler.json",
+   "count": 175,
+   "neighborhoods": 11,
+   "kb": 73
+  },
+  {
+   "county_name": "Bakırköy",
+   "file": "bakirkoy.json",
+   "count": 104,
+   "neighborhoods": 14,
+   "kb": 42
+  },
+  {
+   "county_name": "Bayrampaşa",
+   "file": "bayrampasa.json",
+   "count": 52,
+   "neighborhoods": 11,
+   "kb": 21
+  },
+  {
+   "county_name": "Bağcılar",
+   "file": "bagcilar.json",
+   "count": 261,
+   "neighborhoods": 22,
+   "kb": 107
+  },
+  {
+   "county_name": "Başakşehir",
+   "file": "basaksehir.json",
+   "count": 45,
+   "neighborhoods": 9,
+   "kb": 19
+  },
+  {
+   "county_name": "Beykoz",
+   "file": "beykoz.json",
+   "count": 168,
+   "neighborhoods": 45,
+   "kb": 68
+  },
+  {
+   "county_name": "Beylikdüzü",
+   "file": "beylikduzu.json",
+   "count": 193,
+   "neighborhoods": 10,
+   "kb": 78
+  },
+  {
+   "county_name": "Beyoğlu",
+   "file": "beyoglu.json",
+   "count": 56,
+   "neighborhoods": 23,
+   "kb": 23
+  },
+  {
+   "county_name": "Beşiktaş",
+   "file": "besiktas.json",
+   "count": 59,
+   "neighborhoods": 21,
+   "kb": 24
+  },
+  {
+   "county_name": "Büyükçekmece",
+   "file": "buyukcekmece.json",
+   "count": 125,
+   "neighborhoods": 23,
+   "kb": 51
+  },
+  {
+   "county_name": "Esenler",
+   "file": "esenler.json",
+   "count": 96,
+   "neighborhoods": 17,
+   "kb": 39
+  },
+  {
+   "county_name": "Esenyurt",
+   "file": "esenyurt.json",
+   "count": 125,
+   "neighborhoods": 37,
+   "kb": 51
+  },
+  {
+   "county_name": "Eyüpsultan",
+   "file": "eyupsultan.json",
+   "count": 114,
+   "neighborhoods": 28,
+   "kb": 46
+  },
+  {
+   "county_name": "Fatih",
+   "file": "fatih.json",
+   "count": 190,
+   "neighborhoods": 44,
+   "kb": 76
+  },
+  {
+   "county_name": "Gaziosmanpaşa",
+   "file": "gaziosmanpasa.json",
+   "count": 120,
+   "neighborhoods": 16,
+   "kb": 50
+  },
+  {
+   "county_name": "Güngören",
+   "file": "gungoren.json",
+   "count": 116,
+   "neighborhoods": 11,
+   "kb": 48
+  },
+  {
+   "county_name": "Kadıköy",
+   "file": "kadikoy.json",
+   "count": 153,
+   "neighborhoods": 21,
+   "kb": 62
+  },
+  {
+   "county_name": "Kartal",
+   "file": "kartal.json",
+   "count": 224,
+   "neighborhoods": 20,
+   "kb": 91
+  },
+  {
+   "county_name": "Kağıthane",
+   "file": "kagithane.json",
+   "count": 173,
+   "neighborhoods": 19,
+   "kb": 70
+  },
+  {
+   "county_name": "Küçükçekmece",
+   "file": "kucukcekmece.json",
+   "count": 219,
+   "neighborhoods": 19,
+   "kb": 92
+  },
+  {
+   "county_name": "Maltepe",
+   "file": "maltepe.json",
+   "count": 206,
+   "neighborhoods": 18,
+   "kb": 83
+  },
+  {
+   "county_name": "Pendik",
+   "file": "pendik.json",
+   "count": 253,
+   "neighborhoods": 36,
+   "kb": 103
+  },
+  {
+   "county_name": "Sancaktepe",
+   "file": "sancaktepe.json",
+   "count": 162,
+   "neighborhoods": 20,
+   "kb": 66
+  },
+  {
+   "county_name": "Sarıyer",
+   "file": "sariyer.json",
+   "count": 184,
+   "neighborhoods": 38,
+   "kb": 74
+  },
+  {
+   "county_name": "Silivri",
+   "file": "silivri.json",
+   "count": 123,
+   "neighborhoods": 35,
+   "kb": 50
+  },
+  {
+   "county_name": "Sultanbeyli",
+   "file": "sultanbeyli.json",
+   "count": 142,
+   "neighborhoods": 17,
+   "kb": 59
+  },
+  {
+   "county_name": "Sultangazi",
+   "file": "sultangazi.json",
+   "count": 158,
+   "neighborhoods": 16,
+   "kb": 65
+  },
+  {
+   "county_name": "Tuzla",
+   "file": "tuzla.json",
+   "count": 116,
+   "neighborhoods": 18,
+   "kb": 46
+  },
+  {
+   "county_name": "Zeytinburnu",
+   "file": "zeytinburnu.json",
+   "count": 32,
+   "neighborhoods": 9,
+   "kb": 13
+  },
+  {
+   "county_name": "Çatalca",
+   "file": "catalca.json",
+   "count": 85,
+   "neighborhoods": 39,
+   "kb": 34
+  },
+  {
+   "county_name": "Çekmeköy",
+   "file": "cekmekoy.json",
+   "count": 163,
+   "neighborhoods": 22,
+   "kb": 66
+  },
+  {
+   "county_name": "Ümraniye",
+   "file": "umraniye.json",
+   "count": 278,
+   "neighborhoods": 36,
+   "kb": 111
+  },
+  {
+   "county_name": "Üsküdar",
+   "file": "uskudar.json",
+   "count": 259,
+   "neighborhoods": 33,
+   "kb": 104
+  },
+  {
+   "county_name": "Şile",
+   "file": "sile.json",
+   "count": 90,
+   "neighborhoods": 62,
+   "kb": 37
+  },
+  {
+   "county_name": "Şişli",
+   "file": "sisli.json",
+   "count": 112,
+   "neighborhoods": 23,
+   "kb": 45
+  }
+ ]
+}
