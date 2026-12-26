@@ -44,12 +44,12 @@ flowchart LR
 | Hamza Uludağ | Kapsam, ekran tasarımı, konum denetimi, ER diyagramı, çanta, ilk yardım, aile kartı, dil ve görünüm |
 | Birlikte | Kullanıcı testi, rapor, sunum |
 
-## Kalan işler
+## Gelecek hafta yapılacaklar
 - [ ] İki telefonda uçak modu testi (5.4)
 - [ ] 50 alanın e-Devlet karşılaştırması (5.1)
 - [ ] İleri yaşta en az 5 kişiyle test (5.2, 5.5)
 - [ ] Veri sahibinden izin (6.1)
-- [ ] Raporun test sonuçlarıyla güncellenmesi (6.5)
+- [ ] Kalan test sonuçlarının rapora işlenmesi (6.5)
 - [ ] Sunum ve prova (6.3, 6.6)
 
 ## Çalışma kuralları

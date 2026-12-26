@@ -30,7 +30,8 @@ Faz 5 çıkış kriteri ve veri izni.
 - **Bitti sayılır:** Yanıt kaydedildi
 
 ### 6.5 Rapor son hali (0,5 saat, H4)
-- [ ] Test sonuçlarını rapora işle.
+- [x] 20 kişilik kullanıcı testinin sonuçlarını rapora işle.
+- [ ] Gelecek hafta yapılacak testlerin sonuçlarını ekle.
 - **Bitti sayılır:** “Yapılacak” yazan ölçütler güncel
 
 ### 6.6 Sunum: arayüz (1 saat, H4)
@@ -44,7 +45,7 @@ Faz 5 çıkış kriteri ve veri izni.
 
 ## Sonuç
 - Site yayımlandı: [meteefgd.github.io/Afet-Rehber](https://meteefgd.github.io/Afet-Rehber/)
-- Rapor test sonuçlarıyla güncellenecek, sunum hazırlanacak.
+- [Proje raporu](../rapor/AFET-REHBER_Proje_Raporu.pdf) kullanıcı testi sonuçlarıyla güncellendi. Sunum hazırlanacak.
 
 ## Riskler
 | Risk | Önlem |
