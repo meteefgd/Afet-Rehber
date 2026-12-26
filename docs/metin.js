@@ -120,7 +120,6 @@ const YARDIM = {
   ]
 };
 
-// Taslaktır; yayından önce hocanıza veya bir hukukçuya okutun.
 const EDEVLET = 'https://www.turkiye.gov.tr/afet-ve-acil-durum-yonetimi-acil-toplanma-alani-sorgulama';
 const bag = (u, m) => `<a href="${u}" target="_blank" rel="noopener">${m}</a>`;
 const VERI_DEPO = 'https://github.com/kadocolak/istanbul-deprem-sonrasi-toplanma-alanlari';
