@@ -1,7 +1,17 @@
 # Değişiklikler
 
 ## Yayımlanmadı
-Faz 5 ve 6'da yapılacaklar: kullanıcı testleri, telefon testleri, ilk yardım metinlerinin kaynakla karşılaştırılması, canlı sitenin telefonlarda kontrolü.
+### Eklendi
+- 20 kişilik kullanıcı testi sonuçları ve ilk yardım kartlarının kaynak listesi
+- Makale düzeninde README, kaynakça ve branch düzeni
+- Fazlarda sonuç ve kanıt bölümleri
+
+### Düzeltildi
+- Deprem kartına gaz kokusu uyarısı eklendi; yanık ve sel kartları düzeltildi
+- Eski prototipteki örnek veriler ve API belgesi güncel şemayla eşitlendi
+
+### Kaldı
+- İki telefonda uçak modu testi, 50 alanın e-Devlet karşılaştırması, ileri yaşta katılımcılarla test, sunum
 
 ## 1.0.0-beta (26 Aralık 2026)
 ### Eklendi
