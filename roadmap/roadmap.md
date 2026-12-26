@@ -48,7 +48,7 @@ flowchart LR
 - [ ] İki telefonda uçak modu testi (5.4)
 - [ ] 50 alanın e-Devlet karşılaştırması (5.1)
 - [ ] İleri yaşta en az 5 kişiyle test (5.2, 5.5)
-- [ ] Veri sahibinden izin (6.1)
+- [ ] Canlı sitenin telefonda kontrolü (6.2)
 - [ ] Kalan test sonuçlarının rapora işlenmesi (6.5)
 - [ ] Sunum ve prova (6.3, 6.6)
 

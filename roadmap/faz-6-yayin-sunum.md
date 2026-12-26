@@ -6,17 +6,16 @@
 Siteyi yayımlamak ve ölçülen sonucu olduğu gibi sunmak.
 
 ## Ön koşul
-Faz 5 çıkış kriteri ve veri izni.
+Faz 5 çıkış kriteri.
 
 ## Mete görevleri (2 saat)
 
-### 6.1 Veri izni (0,5 saat, H4)
-- [ ] Liste sahibinden kullanım izni iste.
-- **Bitti sayılır:** Yanıt kaydedildi
-
-### 6.2 Yayın (0,5 saat, H4)
+### 6.1 Yayın (0,5 saat, H4)
 - [x] GitHub Pages’i `docs` klasöründen aç.
-- [ ] Telefonda kontrol et.
+- **Bitti sayılır:** Site herkese açık adreste açılıyor
+
+### 6.2 Canlı site kontrolü (0,5 saat, H4)
+- [ ] Canlı siteyi telefonda kontrol et.
 - **Bitti sayılır:** Başka cihazdan açılıyor
 
 ### 6.3 Sunum: veri ve mimari (1 saat, H4)
@@ -51,7 +50,6 @@ Faz 5 çıkış kriteri ve veri izni.
 | Risk | Önlem |
 |---|---|
 | Canlı gösterim aksar | Uçak modu gösterimini önceden videoya al. |
-| Veri izni çıkmaz | Veriyi kaldır, resmî kaynaktan alınan küçük bir bölgeyle yayımla. |
 
 ## Fazdan çıkış kriteri
 Bağlantı, rapor ve sunum teslime hazır.
