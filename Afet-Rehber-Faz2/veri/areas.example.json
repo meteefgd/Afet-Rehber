@@ -1,6 +1,7 @@
 {
+  "note": "Örnek veridir, gerçek toplanma alanı bilgisi değildir. null: bilinmiyor.",
   "schema_version": "1.0",
-  "updated_at": "2026-12-23T12:00:00Z",
+  "updated_at": "2026-12-26T12:00:00Z",
   "areas": [
     {
       "area_id": 1,
@@ -14,15 +15,15 @@
       "address": "Bartın Üniversitesi Ağdacı Yerleşkesi, Merkez/Bartın",
       "latitude": 41.6012,
       "longitude": 32.3398,
-      "capacity": 2500,
-      "area_m2": 8400,
-      "has_water": true,
-      "is_accessible": true,
-      "is_open_area": true,
-      "has_lighting": true,
-      "has_generator": true,
-      "verified_status": "VERIFIED",
-      "last_verified_at": "2026-12-20T14:30:00Z"
+      "capacity": null,
+      "area_m2": null,
+      "has_water": null,
+      "is_accessible": null,
+      "is_open_area": null,
+      "has_lighting": null,
+      "has_generator": null,
+      "verified_status": "UNVERIFIED",
+      "last_verified_at": null
     },
     {
       "area_id": 2,
@@ -36,13 +37,13 @@
       "address": "Bartın Üniversitesi Kutlubey Yerleşkesi, Merkez/Bartın",
       "latitude": 41.5819,
       "longitude": 32.3624,
-      "capacity": 4000,
-      "area_m2": 12500,
-      "has_water": true,
-      "is_accessible": true,
-      "is_open_area": true,
-      "has_lighting": true,
-      "has_generator": false,
+      "capacity": null,
+      "area_m2": null,
+      "has_water": null,
+      "is_accessible": null,
+      "is_open_area": null,
+      "has_lighting": null,
+      "has_generator": null,
       "verified_status": "UNVERIFIED",
       "last_verified_at": null
     }
