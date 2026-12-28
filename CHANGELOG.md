@@ -8,6 +8,7 @@
 - Otomatik testler, atıf dosyası, katkı rehberi ve hata bildirim formları
 
 ### Düzeltildi
+- Site güncellenince indirilen ilçeler artık silinmiyor
 - Deprem kartına gaz kokusu uyarısı eklendi; yanık ve sel kartları düzeltildi
 - API belgesi güncel şemayla eşitlendi ve `veritabani/` klasörüne taşındı
 
