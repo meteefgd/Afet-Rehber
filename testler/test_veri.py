@@ -52,6 +52,10 @@ class SiteTesti(unittest.TestCase):
         for ad in re.findall(r"'([^']+)'", re.search(r"DOSYALAR = \[(.*?)\]", sw, re.S)[1]):
             self.assertTrue((SITE / ad).exists(), ad)
 
+    def test_guncelleme_indirilen_ilceleri_silmiyor(self):
+        sw = (SITE / "sw.js").read_text(encoding="utf-8")
+        self.assertIn("const VERI = 'veri-v8';", sw)
+
     def test_belge_baglantilari_calisiyor(self):
         for md in KOK.rglob("*.md"):
             for ad in re.findall(r"\]\((?!https?:|#)([^)#]+)", md.read_text(encoding="utf-8")):
