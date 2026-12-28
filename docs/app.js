@@ -95,7 +95,7 @@ const kart = (a, m) => `<article class="alan${a.area_id === secili ? ' secili' :
 
 function listele() {
   const L = $('liste');
-  if (yakinlar) { L.innerHTML = `<h2>${t('enyakin', yakinlar.length)}</h2><div class="alanlar">${yakinlar.map(([m, a]) => kart(a, m)).join('')}</div>`; return; }
+  if (yakinlar) { L.innerHTML = `<h2>${t('enyakin', yakinlar.length)}</h2>${yakinlar[0][0] > 50000 ? `<p class="uzak">${t('konumdis', uzaklik(yakinlar[0][0]))} ${bag(EDEVLET, 'e-Devlet')}</p>` : ''}<div class="alanlar">${yakinlar.map(([m, a]) => kart(a, m)).join('')}</div>`; return; }
   if (!ilce) {
     L.innerHTML = `<div class="ilceler">${dizin.map(x => `<button type="button" data-ilce="${esc(x.county_name)}">${esc(x.county_name)} <span>${+x.count}</span></button>`).join('')}</div>`;
     return;
@@ -164,7 +164,6 @@ $('yakin').onclick = () => {
   navigator.geolocation.getCurrentPosition(async p => {
     const { latitude: a, longitude: b } = p.coords;
     const s = Object.entries(noktalar).flatMap(([i, L]) => L.map(n => [metre(a, b, n[1], n[2]), i, n[0]])).sort((x, y) => x[0] - y[0]).slice(0, 5);
-    if (s[0][0] > 50000) { $('mesaj').textContent = t('konumdis'); return; }
     try {
       const sonuc = [];
       for (const [m, i, id] of s) sonuc.push([m, (await ilceVerisi(i)).find(x => x.area_id === id)]);
@@ -172,6 +171,7 @@ $('yakin').onclick = () => {
       konum = [a, b]; yakinlar = sonuc; secili = s[0][2];
       $('mesaj').textContent = t('konumgizli');
       listele(); ciz();
+      document.querySelector('#liste h2').scrollIntoView({ behavior: 'smooth' });
     } catch { $('mesaj').textContent = t('konumveri'); }
   }, () => { $('mesaj').textContent = t('konumhata'); }, { timeout: 15000, maximumAge: 60000 });
 };

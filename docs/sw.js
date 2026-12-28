@@ -1,9 +1,9 @@
 // Çevrimdışı çalışma. Dosyalar değişince SURUM'u artırın.
-const SURUM = 'v9';
+const SURUM = 'v11';
 const KABUK = 'kabuk-' + SURUM;
 // Bu adı değiştirmeyin: değişirse kullanıcıların indirdiği ilçeler silinir.
 const VERI = 'veri-v8';
-const DOSYALAR = ['./', 'index.html', 'stil.css', 'metin.js', 'app.js', 'manifest.json', 'icon.svg', 'icon-192.png',
+const DOSYALAR = ['./', 'index.html', 'stil.css', 'metin.js', 'app.js', 'manifest.json', 'icon.svg', 'icon-192.png', 'apple-touch-icon.png',
   'veri/istanbul/index.json', 'veri/istanbul/noktalar.json'];
 
 self.addEventListener('install', e => {
