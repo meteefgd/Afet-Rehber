@@ -1,7 +1,8 @@
 // Çevrimdışı çalışma. Dosyalar değişince SURUM'u artırın.
-const SURUM = 'v8';
+const SURUM = 'v9';
 const KABUK = 'kabuk-' + SURUM;
-const VERI = 'veri-' + SURUM;
+// Bu adı değiştirmeyin: değişirse kullanıcıların indirdiği ilçeler silinir.
+const VERI = 'veri-v8';
 const DOSYALAR = ['./', 'index.html', 'stil.css', 'metin.js', 'app.js', 'manifest.json', 'icon.svg', 'icon-192.png',
   'veri/istanbul/index.json', 'veri/istanbul/noktalar.json'];
 
