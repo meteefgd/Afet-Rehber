@@ -131,7 +131,8 @@ Yazdıkların kaydedilmez, sayfayı kapatınca silinir. Bu yüzden kartı kapatm
    - **Android (Chrome):** sağ üstteki üç nokta, **Ana ekrana ekle**
    - **iPhone (Safari):** paylaş düğmesi, **Ana Ekrana Ekle**
    - **Bilgisayar (Chrome, Edge):** adres çubuğundaki yükle simgesi
-4. Denemek için uçak modunu açıp siteye yeniden gir.
+4. iPhone'da bu adımı atlama: Safari, uzun süre girilmeyen sitelerin kayıtlarını silebilir. Ana ekrana eklenen site bundan ayrı tutulur.
+5. Denemek için uçak modunu açıp siteye yeniden gir.
 
 ### Üstteki düğmeler
 
@@ -146,7 +147,7 @@ Yazdıkların kaydedilmez, sayfayı kapatınca silinir. Bu yüzden kartı kapatm
 ### Sık sorulanlar
 - **Konum çalışmıyor:** Tarayıcıda konum iznini aç ya da ilçeni listeden seç.
 - **Alan listesi gelmiyor:** O ilçe cihazında kayıtlı değildir. İnternete bağlanıp sayfayı yenile.
-- **Evim İstanbul dışında:** Bu sürüm yalnızca İstanbul'u kapsar. [e-Devlet](https://www.turkiye.gov.tr/afet-ve-acil-durum-yonetimi-acil-toplanma-alani-sorgulama) sorgusunu kullan.
+- **Evim İstanbul dışında:** **Konumuma en yakın** düğmesi İstanbul'daki en yakın alanı ve uzaklığını gösterir. Kendi ilindeki alan için [e-Devlet](https://www.turkiye.gov.tr/afet-ve-acil-durum-yonetimi-acil-toplanma-alani-sorgulama) sorgusunu kullan.
 
 ## Geliştiriciler için kurulum
 Bu bölüm yalnızca kodu değiştirmek isteyenler içindir. Python kurulu bir bilgisayarda:
