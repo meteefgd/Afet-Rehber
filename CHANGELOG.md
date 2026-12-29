@@ -2,13 +2,14 @@
 
 ## Yayımlanmadı
 ### Eklendi
-- iPhone ana ekran simgesi ve ana ekrana ekleme uyarısı
+- iPhone ana ekran simgesi; sayfanın üstünde iPhone ve Android için ana ekrana ekleme uyarısı
 - 20 kişilik kullanıcı testi sonuçları ve ilk yardım kartlarının kaynak listesi
 - Kullanım kılavuzu ve makale düzeninde README, kaynakça ve branch düzeni
 - Fazlarda sonuç ve kanıt bölümleri
 - Otomatik testler, atıf dosyası, katkı rehberi ve hata bildirim formları
 
 ### Düzeltildi
+- Yeni sürüm inince site kendini bir kez yeniliyor; kullanıcı işlem yapıyorsa önce soruyor
 - Konumla arama İstanbul dışında da çalışıyor; en yakın alan ve uzaklığı gösteriliyor
 - Site güncellenince indirilen ilçeler artık silinmiyor
 - Deprem kartına gaz kokusu uyarısı eklendi; yanık ve sel kartları düzeltildi
