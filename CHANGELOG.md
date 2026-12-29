@@ -3,6 +3,7 @@
 ## Yayımlanmadı
 ### Eklendi
 - iPhone ana ekran simgesi; sayfanın üstünde iPhone ve Android için ana ekrana ekleme uyarısı
+- İki telefonda uçak modu testi ve 50 alanın e-Devlet karşılaştırması
 - 20 kişilik kullanıcı testi sonuçları ve ilk yardım kartlarının kaynak listesi
 - Kullanım kılavuzu ve makale düzeninde README, kaynakça ve branch düzeni
 - Fazlarda sonuç ve kanıt bölümleri
@@ -19,7 +20,7 @@
 - İlk prototip klasörü (`Afet-Rehber-Faz2/`); commit geçmişinde duruyor
 
 ### Kaldı
-- İki telefonda uçak modu testi, 50 alanın e-Devlet karşılaştırması, ileri yaşta katılımcılarla test, sunum
+- İleri yaşta katılımcılarla test, sunum
 
 ## 1.0.0-beta (26 Aralık 2026)
 ### Eklendi

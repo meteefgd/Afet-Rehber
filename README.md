@@ -91,13 +91,14 @@ Bir ilçe ilk açıldığında verisi cihaza kaydedilir; "Bütün İstanbul'u ka
 | Lighthouse erişilebilirlik | En az 90 | 100 (yerel kopya) | Sağlandı |
 | Görevleri tamamlama | - | 20 kişinin 20'si | Tamamlandı |
 | Alan bulma süresi | 20 kişinin 18'i en çok 15 saniye | 40-80 saniye | **Sağlanmadı** |
-| İki telefonda uçak modu | Dört bölüm açılır | - | Test edilecek |
-| e-Devlet ile uyum | 50 alanın en az 45'i | - | Test edilecek |
+| İki telefonda uçak modu | Dört bölüm açılır | iPhone ve Android'de açıldı | Sağlandı |
+| e-Devlet ile uyum | 50 alanın en az 45'i | 39'u bulundu (%78) | **Sağlanmadı** |
 
 Katılımcılar 18-28 yaşındadır ve hepsi memnun olduğunu belirtmiştir. Alan bulma süresinin hedefi aşması, ilçe ve mahalle seçiminin kısaltılması gerektiğini gösterir; bu iş Sürüm 2 listesine eklenmiştir. Ayrıntılar: [test planı ve sonuçları](testler/test-plani.md).
 
 ## Sınırlılıklar
 - Kaynak liste, verinin alındığı resmî kurumu ve lisansı belirtmez. Bu nedenle bütün alanlar "doğrulanmadı" durumundadır.
+- Rastgele seçilen 50 alanın 11'i e-Devlet'te bulunamadı; listedeki bazı alanların adı veya yeri değişmiş olabilir. Kesin bilgi için e-Devlet kullanılmalıdır.
 - Koordinat denetimi yalnızca konumun tutarlı olduğunu gösterir; alanın bugün resmî toplanma alanı olduğunu kanıtlamaz.
 - 144 alan için karşılaştırılacak mahalle sınırı bulunamadı, 67 alan elle incelenmeyi bekliyor.
 - Kullanıcı testinde ileri yaşta katılımcı yoktur ve süreler kişi bazında kaydedilmemiştir.
