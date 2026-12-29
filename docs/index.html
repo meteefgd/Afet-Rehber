@@ -31,9 +31,18 @@
   <a href="#ilkyardim" data-t="ilkyardim">İlk yardım</a>
   <a href="#kart" data-t="kart">Acil kart</a>
 </nav>
+<div id="yeni" class="serit" role="status" hidden>
+  <p data-t="yenivar"></p>
+  <button id="yenile" type="button" class="ana" data-t="yenile"></button>
+</div>
 
 <main>
 <section id="s-alanlar">
+  <div id="kur" class="serit" hidden>
+    <p id="kurmetin"></p>
+    <button id="kurekle" type="button" class="ana" data-t="kurekle" hidden></button>
+    <button id="kurkapat" type="button" data-t="kurkapat"></button>
+  </div>
   <div class="harita">
     <canvas id="harita" role="img" data-ta="haritaad"></canvas>
     <button id="geri" type="button" data-t="tumist" hidden>Tüm İstanbul</button>

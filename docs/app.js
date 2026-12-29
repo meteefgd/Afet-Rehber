@@ -23,7 +23,7 @@ function sabitMetin() {
 }
 $('dil').onclick = () => {
   dil = dil === 'tr' ? 'en' : 'tr'; yaz('ar-dil', dil);
-  sabitMetin(); gorunum(); agDurumu(); cantaCiz(); yardimCiz(); $('mesaj').textContent = $('inmesaj').textContent = '';
+  sabitMetin(); gorunum(); agDurumu(); kurCiz(); cantaCiz(); yardimCiz(); $('mesaj').textContent = $('inmesaj').textContent = '';
   $('ilce').options[0].textContent = t('ilcesec'); $('mahalle').options[0].textContent = t('tummah');
   basliklar(); listele(); ciz();
 };
@@ -270,5 +270,34 @@ sabitMetin(); gorunum(); basliklar(); cantaCiz(); yardimCiz(); bolumAc();
       : t('yuklenemedi');
   }
 })();
-if ('serviceWorker' in navigator && location.protocol !== 'file:') navigator.serviceWorker.register('sw.js').catch(() => {});
+
+/* ---------- Ana ekrana ekleme uyarısı (yalnızca telefonda, eklenmemişse) ---------- */
+const iosMu = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+const androidMi = /Android/.test(navigator.userAgent);
+const ekliMi = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
+let kurSorusu = null;
+function kurCiz() {
+  $('kurmetin').textContent = t(iosMu ? 'kurios' : 'kurandroid');
+  $('kurekle').hidden = !kurSorusu;
+  $('kur').hidden = !(iosMu || androidMi) || ekliMi || oku('ar-kur', false);
+}
+const kurKapat = () => { yaz('ar-kur', true); $('kur').hidden = true; };
+addEventListener('beforeinstallprompt', e => { if (!androidMi) return; e.preventDefault(); kurSorusu = e; kurCiz(); });
+addEventListener('appinstalled', kurKapat);
+$('kurekle').onclick = () => { kurSorusu.prompt(); kurSorusu = null; $('kurekle').hidden = true; };
+$('kurkapat').onclick = kurKapat;
+kurCiz();
+
+/* ---------- Güncelleme: yeni sürüm inince sayfa bir kez yenilenir ---------- */
+if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  let kullanildi = false, ilk = !navigator.serviceWorker.controller;
+  ['click', 'input'].forEach(o => addEventListener(o, () => { kullanildi = true; }, { capture: true }));
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (ilk) { ilk = false; return; }
+    // Kullanıcı bir şey yapmaya başladıysa yazdıkları silinmesin; karar ona kalır.
+    if (kullanildi) $('yeni').hidden = false; else location.reload();
+  });
+  $('yenile').onclick = () => location.reload();
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
 }

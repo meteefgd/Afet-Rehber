@@ -1,5 +1,5 @@
 // Çevrimdışı çalışma. Dosyalar değişince SURUM'u artırın.
-const SURUM = 'v11';
+const SURUM = 'v13';
 const KABUK = 'kabuk-' + SURUM;
 // Bu adı değiştirmeyin: değişirse kullanıcıların indirdiği ilçeler silinir.
 const VERI = 'veri-v8';
@@ -7,7 +7,7 @@ const DOSYALAR = ['./', 'index.html', 'stil.css', 'metin.js', 'app.js', 'manifes
   'veri/istanbul/index.json', 'veri/istanbul/noktalar.json'];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(KABUK).then(c => c.addAll(DOSYALAR)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(KABUK).then(c => c.addAll(DOSYALAR.map(d => new Request(d, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {

@@ -80,6 +80,9 @@ nav i{font-style:normal;font-size:.8rem}
 .kutu{background:var(--yuz);border:1px solid var(--cizgi);border-radius:10px;padding:16px;margin:32px 0}
 .kutu p{margin:0 0 12px}
 
+.serit{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:var(--yuz);border-bottom:1px solid var(--cizgi);padding:12px max(16px,calc(50vw - 544px))}
+.serit p{flex:1 1 260px;margin:0}
+
 .cubuk{height:18px;border-radius:9px;background:var(--yuz);border:1px solid var(--cizgi);overflow:hidden}
 #dolu{height:100%;background:var(--yesil)}
 .iki{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));margin:20px 0}
@@ -130,7 +133,7 @@ dialog button[aria-pressed=true]{outline:3px solid var(--eylem);outline-offset:-
   @page{size:A4;margin:15mm}
   html.buyuk{font-size:100%}
   body{padding:0}
-  header,nav,footer,form,#s-alanlar,#s-canta,#s-ilkyardim{display:none!important}
+  header,nav,footer,form,.serit,#s-alanlar,#s-canta,#s-ilkyardim{display:none!important}
   #s-kart{display:block!important}
   .kartduzen{display:block;padding:0;margin:0}
   #onizleme{margin:0;break-inside:avoid;filter:none!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
