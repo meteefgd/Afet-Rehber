@@ -7,66 +7,72 @@ Bütün testler Faz 5'te yapılacaktır. Sonuçları ölçtüğünüz gibi yazı
 
 | Telefon ve tarayıcı | Alanlar | Çanta | İlk yardım | Kart | Tarih |
 |---|---|---|---|---|---|
-| | | | | | |
-| | | | | | |
+| iPhone, tarayıcı | Sarıyer açıldı | Kullanılabildi | Kullanılabildi | Kullanılabildi | 29 Aralık 2026 |
+| Android, tarayıcı | Bakırköy açıldı | Kullanılabildi | Kullanılabildi | Kullanılabildi | 29 Aralık 2026 |
+
+**Sonuç:** Dört bölüm iki telefonda da uçak modunda açıldı.
 
 ## 2. e-Devlet karşılaştırması
 Listeden rastgele 50 alan seçin, e-Devlet'te arayın. **Hedef:** en az 45'i bulunur.
 
 Aşağıdaki 50 alan 5.599 alan arasından rastgele seçildi.
 
+**Tarih:** 29 Aralık 2026. **Yöntem:** Her alanın kayıtlı koordinatı e-Devlet haritasında sorgulandı; e-Devlet bir noktaya en yakın üç alanı gösterir. İlk sorguda çıkmayan alanlar için yaklaşık 250 metre çevredeki noktalara da bakıldı.
+
+**Sonuç:** 50 alanın 39'u bulundu (%78), 11'i bulunamadı. Hedef sağlanmadı. “Bulunamadı”, alanın bu noktalarda listelenmediğini gösterir; adı veya yeri değişmiş ya da alan listeden çıkmış olabilir.
+
 | No | İlçe | Mahalle | Alan adı | e-Devlet'te var mı? | Not |
 |---|---|---|---|---|---|
-| 1 | Adalar | Nizam | Aydoğdu Çocuk Parkı | | |
-| 2 | Arnavutköy | Mareşal Fevzi Çakmak | Akçay Parkı | | |
-| 3 | Ataşehir | Barbaros | Bülent Ecevit Parkı | | |
-| 4 | Bahçelievler | Bahçelievler | Bahçelievler Kumport Ortaokulu Bahçesi | | |
-| 5 | Bahçelievler | Kocasinan Merkez | Mehmet Akif Ersoy Çok Programlı Anadolu Lisesi Bahçesi | | |
-| 6 | Bahçelievler | Yenibosna Merkez | Kadir Has Parkı | | |
-| 7 | Bakırköy | Ataköy 3-4-11. Kısım | Sanatçılar Parkı | | |
-| 8 | Bakırköy | Yeşilköy | Çobançeşme Orman Fidanlığı | | |
-| 9 | Bağcılar | Kemalpaşa | Kemal Paşa Muhtarlık Yanı Park | | |
-| 10 | Bağcılar | Mahmutbey | Soğuksu Parkı | | |
-| 11 | Beşiktaş | Ortaköy | Havacılar Parkı | | |
-| 12 | Esenler | Birlik | Taşcami Önü Meydan ve Park Alanı | | |
-| 13 | Esenyurt | Akşemseddin | Çiğdem Parkı | | |
-| 14 | Fatih | Hırka-İ Şerif | Akşemsettin İlkokulu | | |
-| 15 | Fatih | Hırka-İ Şerif | Hırka-i Şerif Ortaokulu | | |
-| 16 | Fatih | Molla Fenari | Cağaloğlu Anadolu Lisesi | | |
-| 17 | Gaziosmanpaşa | Karayolları | 651 Sokak Parkı | | |
-| 18 | Gaziosmanpaşa | Mevlana | Mevlana Parkı | | |
-| 19 | Güngören | Gençosman | Cumhuriyet İlkokulu Bahçesi | | |
-| 20 | Kadıköy | Feneryolu | Mustafa Aykın İlkokulu Bahçesi | | |
-| 21 | Kadıköy | Rasimpaşa | Gazi Mustafa Kemal Paşa Ortaokulu Bahçesi | | |
-| 22 | Kartal | Cumhuriyet | Yaşar Ekici Parkı | | |
-| 23 | Kartal | Yunus | Kasımpatı Sokak Parkı | | |
-| 24 | Kağıthane | Hürriyet | Ziyapaşa İlkokulu | | |
-| 25 | Kağıthane | Çağlayan | Okul Cad. Sarmaşık Parkı Karşısı Yeşil Alan | | |
-| 26 | Küçükçekmece | Yeni Mahalle | Şehit Şenol Ergün Parkı | | |
-| 27 | Maltepe | Girne | Emine-İbrahim Pekin Ortaokulu Bahçesi | | |
-| 28 | Maltepe | İdealtepe | Hasan Şadoğlu Mesleki Teknik Anadolu Lisesi Bahçesi | | |
-| 29 | Pendik | Fatih | 10369 Ada 6 Parsel Kamuya Ait Hisseli Arazi Ulaş Sokak Karşısı | | |
-| 30 | Sancaktepe | Kemal Türkler | Ahmet Yesevi Parkı | | |
-| 31 | Sancaktepe | Kemal Türkler | Osmangazi Parkı | | |
-| 32 | Sarıyer | Ayazağa | Dereboyu Sokak Parkı | | |
-| 33 | Sarıyer | Kireçburnu | Şeyh Edebali Parkı | | |
-| 34 | Sarıyer | Maden | Boğaziçi Çamlık Parkı | | |
-| 35 | Silivri | Cumhuriyet | Pınar Yunus Can Toprakkaya Çocuk Parkı | | |
-| 36 | Silivri | Yeni | Harmanlık Mevki Çocuk Parkı | | |
-| 37 | Sultanbeyli | Mecidiye | Yavuz Sultan Selim Parkı | | |
-| 38 | Sultanbeyli | Necip Fazıl | Yahya Kemalbeyatlı Mesleki ve Teknik Anadolu Lisesi Bahçesi | | |
-| 39 | Sultangazi | Cumhuriyet | Ertuğrul Gazi Parkı Toplanma Alanı | | |
-| 40 | Tuzla | Aydınlı | Gürpınar Caddesi Parkı | | |
-| 41 | Çatalca | Ferhatpaşa | 658 Ada 1 Parsel | | |
-| 42 | Çekmeköy | Hamidiye | Eski Ulus Pazarı | | |
-| 43 | Ümraniye | Adem Yavuz | Adem Yavuz Asm | | |
-| 44 | Ümraniye | Aşağı Dudullu | Saraybosna Parkı | | |
-| 45 | Ümraniye | Tantavi | Yıldırım Beyazıt Parkı | | |
-| 46 | Ümraniye | Çamlık | İkbal 2 Parkı | | |
-| 47 | Ümraniye | İstiklal | İstiklal 3 | | |
-| 48 | Üsküdar | İcadiye | İmam Galip Parkı | | |
-| 49 | Şişli | Harbiye | Divan Otel-Hyat Otel Arası Yeşil Alan | | |
-| 50 | Şişli | Kaptanpaşa | Eski Halide Edip | | |
+| 1 | Adalar | Nizam | Aydoğdu Çocuk Parkı | Var |  |
+| 2 | Arnavutköy | Mareşal Fevzi Çakmak | Akçay Parkı | Var |  |
+| 3 | Ataşehir | Barbaros | Bülent Ecevit Parkı | Var |  |
+| 4 | Bahçelievler | Bahçelievler | Bahçelievler Kumport Ortaokulu Bahçesi | Var |  |
+| 5 | Bahçelievler | Kocasinan Merkez | Mehmet Akif Ersoy Çok Programlı Anadolu Lisesi Bahçesi | Var |  |
+| 6 | Bahçelievler | Yenibosna Merkez | Kadir Has Parkı | Var |  |
+| 7 | Bakırköy | Ataköy 3-4-11. Kısım | Sanatçılar Parkı | Var |  |
+| 8 | Bakırköy | Yeşilköy | Çobançeşme Orman Fidanlığı | Var |  |
+| 9 | Bağcılar | Kemalpaşa | Kemal Paşa Muhtarlık Yanı Park | Var |  |
+| 10 | Bağcılar | Mahmutbey | Soğuksu Parkı | Var |  |
+| 11 | Beşiktaş | Ortaköy | Havacılar Parkı | Bulunamadı | En yakını: Hayrettin Karaca Parkı |
+| 12 | Esenler | Birlik | Taşcami Önü Meydan ve Park Alanı | Var | e-Devlet'te “Taş Camii Önü Meydan ve Park Alanı” |
+| 13 | Esenyurt | Akşemseddin | Çiğdem Parkı | Var |  |
+| 14 | Fatih | Hırka-İ Şerif | Akşemsettin İlkokulu | Var | “Akşemsettin İlkokulu Bahçesi” |
+| 15 | Fatih | Hırka-İ Şerif | Hırka-i Şerif Ortaokulu | Bulunamadı | En yakını: Koyunbaba Parkı |
+| 16 | Fatih | Molla Fenari | Cağaloğlu Anadolu Lisesi | Var | “Cağaloğlu Anadolu Lisesi Bahçesi” |
+| 17 | Gaziosmanpaşa | Karayolları | 651 Sokak Parkı | Var |  |
+| 18 | Gaziosmanpaşa | Mevlana | Mevlana Parkı | Var |  |
+| 19 | Güngören | Gençosman | Cumhuriyet İlkokulu Bahçesi | Var |  |
+| 20 | Kadıköy | Feneryolu | Mustafa Aykın İlkokulu Bahçesi | Var |  |
+| 21 | Kadıköy | Rasimpaşa | Gazi Mustafa Kemal Paşa Ortaokulu Bahçesi | Var | Osmanağa Mahallesi'nde, kayıtlı konumdan uzakta |
+| 22 | Kartal | Cumhuriyet | Yaşar Ekici Parkı | Var |  |
+| 23 | Kartal | Yunus | Kasımpatı Sokak Parkı | Bulunamadı | En yakını: Kıbrıs Şehitleri Cami Bahçesi |
+| 24 | Kağıthane | Hürriyet | Ziyapaşa İlkokulu | Var | “Ziyapaşa İlkokulu Bahçesi” |
+| 25 | Kağıthane | Çağlayan | Okul Cad. Sarmaşık Parkı Karşısı Yeşil Alan | Bulunamadı | En yakını: Fevzi Çakmak Parkı |
+| 26 | Küçükçekmece | Yeni Mahalle | Şehit Şenol Ergün Parkı | Var |  |
+| 27 | Maltepe | Girne | Emine-İbrahim Pekin Ortaokulu Bahçesi | Var |  |
+| 28 | Maltepe | İdealtepe | Hasan Şadoğlu Mesleki Teknik Anadolu Lisesi Bahçesi | Var |  |
+| 29 | Pendik | Fatih | 10369 Ada 6 Parsel Kamuya Ait Hisseli Arazi Ulaş Sokak Karşısı | Bulunamadı | Yakınında benzer kayıt var: 10372 Ada 1 Parsel |
+| 30 | Sancaktepe | Kemal Türkler | Ahmet Yesevi Parkı | Var |  |
+| 31 | Sancaktepe | Kemal Türkler | Osmangazi Parkı | Var |  |
+| 32 | Sarıyer | Ayazağa | Dereboyu Sokak Parkı | Var |  |
+| 33 | Sarıyer | Kireçburnu | Şeyh Edebali Parkı | Var |  |
+| 34 | Sarıyer | Maden | Boğaziçi Çamlık Parkı | Bulunamadı | En yakını: İbrahim Cevher Parkı |
+| 35 | Silivri | Cumhuriyet | Pınar Yunus Can Toprakkaya Çocuk Parkı | Var |  |
+| 36 | Silivri | Yeni | Harmanlık Mevki Çocuk Parkı | Bulunamadı | En yakını: 7019 Sokak Park Alanı |
+| 37 | Sultanbeyli | Mecidiye | Yavuz Sultan Selim Parkı | Var |  |
+| 38 | Sultanbeyli | Necip Fazıl | Yahya Kemalbeyatlı Mesleki ve Teknik Anadolu Lisesi Bahçesi | Var | “Yahya Kemal Beyatlı” olarak yazılıyor |
+| 39 | Sultangazi | Cumhuriyet | Ertuğrul Gazi Parkı Toplanma Alanı | Var | “Ertuğrul Gazi Parkı”; kayıtlı konumdan uzakta |
+| 40 | Tuzla | Aydınlı | Gürpınar Caddesi Parkı | Bulunamadı | En yakını: Şehit Piyade Çavuş Ömer Önder Parkı |
+| 41 | Çatalca | Ferhatpaşa | 658 Ada 1 Parsel | Var | “Yeşil Alan (658 Ada 1 Parsel)” |
+| 42 | Çekmeköy | Hamidiye | Eski Ulus Pazarı | Bulunamadı | En yakını: Lale Parkı |
+| 43 | Ümraniye | Adem Yavuz | Adem Yavuz Asm | Var | “Adem Yavuz Aile Sağlığı Merkezi Bahçesi” |
+| 44 | Ümraniye | Aşağı Dudullu | Saraybosna Parkı | Var |  |
+| 45 | Ümraniye | Tantavi | Yıldırım Beyazıt Parkı | Var |  |
+| 46 | Ümraniye | Çamlık | İkbal 2 Parkı | Bulunamadı | Yakınında benzer kayıt var: İkbal Parkı |
+| 47 | Ümraniye | İstiklal | İstiklal 3 | Bulunamadı | En yakını: Muhtar Seyfi Semiz Parkı |
+| 48 | Üsküdar | İcadiye | İmam Galip Parkı | Var |  |
+| 49 | Şişli | Harbiye | Divan Otel-Hyat Otel Arası Yeşil Alan | Var |  |
+| 50 | Şişli | Kaptanpaşa | Eski Halide Edip | Var | “Eski Halide Edip Yeşil Alan” |
 
 ## 3. Kullanıcı testi
 En az 20 kişi, 5'i ileri yaşta. Katılım gönüllüdür, ad yazılmaz.
