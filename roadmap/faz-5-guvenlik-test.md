@@ -11,7 +11,7 @@ Faz 4 tamam.
 ## Mete görevleri (3 saat)
 
 ### 5.1 e-Devlet karşılaştırması (1 saat, H4)
-- [ ] Rastgele 50 alanı e-Devlet’te ara.
+- [x] Rastgele 50 alanı e-Devlet’te ara (39’u bulundu, 45 hedefi sağlanmadı).
 - **Bitti sayılır:** En az 45’i bulundu
 
 ### 5.2 Kullanıcı testi (Mete grubu) (2 saat, H4)
@@ -27,7 +27,7 @@ Faz 4 tamam.
 
 ### 5.4 Telefon ve yazıcı testi (0,5 saat, H4)
 - [x] Bir yazıcıda aile kartı.
-- [ ] İki telefonda uçak modu.
+- [x] İki telefonda uçak modu.
 - **Bitti sayılır:** Tablo dolu
 
 ### 5.5 Kullanıcı testi (Hamza grubu) (2 saat, H4)
@@ -46,6 +46,8 @@ Faz 4 tamam.
 | Alan bulma süresi | 18 kişi en çok 15 saniye | 40-80 saniye, hedef sağlanmadı |
 | Çanta ve kart görevleri | - | 20 kişinin 20'si tamamladı |
 | İlk yardım metinleri | Kaynaklı ve doğru | Deprem, yanık ve sel kartları düzeltildi |
+| İki telefonda uçak modu | Dört bölüm açılır | iPhone ve Android’de açıldı |
+| e-Devlet ile uyum | 50 alanın en az 45’i | 39’u bulundu, hedef sağlanmadı |
 | Lighthouse erişilebilirlik | En az 90 | 100 (yerel kopya) |
 
 - **Çıkarılan iş:** İlçe ve mahalle seçimini kısaltmak.

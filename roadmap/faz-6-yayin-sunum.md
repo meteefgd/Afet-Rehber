@@ -15,7 +15,7 @@ Faz 5 çıkış kriteri.
 - **Bitti sayılır:** Site herkese açık adreste açılıyor
 
 ### 6.2 Canlı site kontrolü (0,5 saat, H4)
-- [ ] Canlı siteyi telefonda kontrol et.
+- [x] Canlı siteyi telefonda kontrol et.
 - **Bitti sayılır:** Başka cihazdan açılıyor
 
 ### 6.3 Sunum: veri ve mimari (1 saat, H4)
@@ -25,7 +25,7 @@ Faz 5 çıkış kriteri.
 ## Hamza görevleri (2 saat)
 
 ### 6.4 Kapsam onayı (0,5 saat, H4)
-- [ ] Sürüm 1 ve Sürüm 2 ayrımını hocaya onaylat.
+- [x] Sürüm 1 ve Sürüm 2 ayrımını hocaya onaylat (onaylandı).
 - **Bitti sayılır:** Yanıt kaydedildi
 
 ### 6.5 Rapor son hali (0,5 saat, H4)

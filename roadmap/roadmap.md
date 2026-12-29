@@ -45,10 +45,10 @@ flowchart LR
 | Birlikte | Kullanıcı testi, rapor, sunum |
 
 ## Gelecek hafta yapılacaklar
-- [ ] İki telefonda uçak modu testi (5.4)
-- [ ] 50 alanın e-Devlet karşılaştırması (5.1)
+- [x] İki telefonda uçak modu testi (5.4)
+- [x] 50 alanın e-Devlet karşılaştırması (5.1)
 - [ ] İleri yaşta en az 5 kişiyle test (5.2, 5.5)
-- [ ] Canlı sitenin telefonda kontrolü (6.2)
+- [x] Canlı sitenin telefonda kontrolü (6.2)
 - [ ] Kalan test sonuçlarının rapora işlenmesi (6.5)
 - [ ] Sunum ve prova (6.3, 6.6)
 
