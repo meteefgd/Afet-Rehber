@@ -1,6 +1,6 @@
 # Faz 5: Güvenlik ve Kullanıcı Testi
 
-**Hafta:** H3-H4 | **Ortalama süre:** 6 saat (Mete 3, Hamza 3) | **Durum:** Sürüyor
+**Hafta:** H3-H4 | **Ortalama süre:** 6 saat (Mete 4, Hamza 2) | **Durum:** Sürüyor
 
 ## Amaç
 Siteyi gerçek kişiler ve gerçek telefonlarla denemek.
@@ -8,7 +8,7 @@ Siteyi gerçek kişiler ve gerçek telefonlarla denemek.
 ## Ön koşul
 Faz 4 tamam.
 
-## Mete görevleri (3 saat)
+## Mete görevleri (4 saat)
 
 ### 5.1 e-Devlet karşılaştırması (1 saat, H4)
 - [x] Rastgele 50 alanı e-Devlet’te ara (39’u bulundu, 45 hedefi sağlanmadı).
@@ -19,8 +19,6 @@ Faz 4 tamam.
 - [ ] 2’si ileri yaşta.
 - **Bitti sayılır:** 10 form dolu
 
-## Hamza görevleri (3 saat)
-
 ### 5.3 İlk yardım kaynak kontrolü (0,5 saat, H4)
 - [x] Metinleri resmî kılavuz ve eğitim belgeleriyle karşılaştır.
 - **Bitti sayılır:** Her kartın kaynağı yazıldı
@@ -29,6 +27,8 @@ Faz 4 tamam.
 - [x] Bir yazıcıda aile kartı.
 - [x] İki telefonda uçak modu.
 - **Bitti sayılır:** Tablo dolu
+
+## Hamza görevleri (2 saat)
 
 ### 5.5 Kullanıcı testi (Hamza grubu) (2 saat, H4)
 - [x] En az 10 kişi (iki grupta toplam 20 kişi test edildi).

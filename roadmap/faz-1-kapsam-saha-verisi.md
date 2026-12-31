@@ -1,6 +1,6 @@
 # Faz 1: Kapsam ve Veri Araştırması
 
-**Hafta:** H1 | **Ortalama süre:** 5 saat (Mete 2,5, Hamza 2,5) | **Durum:** Tamamlandı
+**Hafta:** H1 | **Ortalama süre:** 5 saat (Mete 5) | **Durum:** Tamamlandı
 
 ## Amaç
 Ne yapılacağını kilitlemek ve güvenle kullanılabilecek alan verisini bulmak.
@@ -8,7 +8,7 @@ Ne yapılacağını kilitlemek ve güvenle kullanılabilecek alan verisini bulma
 ## Ön koşul
 Yok.
 
-## Mete görevleri (2,5 saat)
+## Mete görevleri (5 saat)
 
 ### 1.1 Pilot bölge (0,5 saat, H1)
 - [x] Bartın ve İstanbul’u veri bulunabilirliğine göre karşılaştır, pilot bölgeyi seç.
@@ -17,8 +17,6 @@ Yok.
 ### 1.2 Veri kaynağı (2 saat, H1)
 - [x] Koordinatlı alan listesi bul; kaynağını, tarihini ve eksiklerini yaz.
 - **Bitti sayılır:** Kaynak ve sınırlılıkları README’de
-
-## Hamza görevleri (2,5 saat)
 
 ### 1.3 Kapsam listesi (1 saat, H1)
 - [x] İşlevleri Sürüm 1, Sürüm 2 ve kapsam dışı diye ayır.

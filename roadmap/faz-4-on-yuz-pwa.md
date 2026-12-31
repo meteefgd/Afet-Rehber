@@ -1,6 +1,6 @@
 # Faz 4: Ön Yüz ve Çevrimdışı Çalışma
 
-**Hafta:** H2-H3 | **Ortalama süre:** 8 saat (Mete 4, Hamza 4) | **Durum:** Tamamlandı
+**Hafta:** H2-H3 | **Ortalama süre:** 8 saat (Mete 8) | **Durum:** Tamamlandı
 
 ## Amaç
 Vatandaşın kullandığı her şeyi internet kesikken de çalışır hale getirmek.
@@ -8,7 +8,7 @@ Vatandaşın kullandığı her şeyi internet kesikken de çalışır hale getir
 ## Ön koşul
 Faz 3 ilçe dosyaları.
 
-## Mete görevleri (4 saat)
+## Mete görevleri (8 saat)
 
 ### 4.1 Arama ve en yakın alan (1,5 saat, H2)
 - [x] İlçe, mahalle, ad araması ve kuş uçuşu uzaklık hesabı.
@@ -22,8 +22,6 @@ Faz 3 ilçe dosyaları.
 - [x] Site dosyalarını ve açılan ilçeleri sakla.
 - **Bitti sayılır:** Tarayıcıda bağlantı kesikken açılıyor
 
-## Hamza görevleri (4 saat)
-
 ### 4.4 Çanta ve ilk yardım (1 saat, H3)
 - [x] 18 madde, yüzde göstergesi, 6 kart.
 - **Bitti sayılır:** Yenileyince işaretler duruyor
@@ -35,6 +33,12 @@ Faz 3 ilçe dosyaları.
 ### 4.6 Dil ve görünüm (2 saat, H3)
 - [x] İngilizce, gece modu, büyük yazı, kontrast, yasal bölüm.
 - **Bitti sayılır:** 360 piksel ekranda taşma yok
+
+## Hamza görevleri
+
+### 4.7 Konum araması ve iPhone paketleri (süresi planda ayrılmadı, H4)
+- [x] İstanbul dışında çalışan konum aramasını ve iPhone simgesini depoya yükle.
+- **Bitti sayılır:** İki özellik canlı sitede
 
 ## Teslimatlar
 - `docs/` (Sürüm 1)
