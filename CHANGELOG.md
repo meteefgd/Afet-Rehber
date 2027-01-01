@@ -2,6 +2,7 @@
 
 ## Yayımlanmadı
 ### Eklendi
+- Mahalle veya ilçe adını yazarak hızlı arama
 - iPhone ana ekran simgesi; sayfanın üstünde iPhone ve Android için ana ekrana ekleme uyarısı
 - İki telefonda uçak modu testi ve 50 alanın e-Devlet karşılaştırması
 - 20 kişilik kullanıcı testi sonuçları ve ilk yardım kartlarının kaynak listesi
@@ -10,6 +11,7 @@
 - Otomatik testler, atıf dosyası, katkı rehberi ve hata bildirim formları
 
 ### Düzeltildi
+- Veri dosyalarındaki kaynak notu e-Devlet kontrolünün sonucuna göre güncellendi
 - Yeni sürüm inince site kendini bir kez yeniliyor; kullanıcı işlem yapıyorsa önce soruyor
 - Konumla arama İstanbul dışında da çalışıyor; en yakın alan ve uzaklığı gösteriliyor
 - Site güncellenince indirilen ilçeler artık silinmiyor
