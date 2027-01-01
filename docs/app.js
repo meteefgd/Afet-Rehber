@@ -25,7 +25,7 @@ $('dil').onclick = () => {
   dil = dil === 'tr' ? 'en' : 'tr'; yaz('ar-dil', dil);
   sabitMetin(); gorunum(); agDurumu(); kurCiz(); cantaCiz(); yardimCiz(); $('mesaj').textContent = $('inmesaj').textContent = '';
   $('ilce').options[0].textContent = t('ilcesec'); $('mahalle').options[0].textContent = t('tummah');
-  basliklar(); listele(); ciz();
+  basliklar(); listele(); ciz(); oner();
 };
 
 /* ---------- Bölümler ---------- */
@@ -129,6 +129,35 @@ async function ilceSec(ad, alanId) {
   listele(); ciz();
   if (alanId) $('a' + alanId)?.scrollIntoView({ block: 'center' });
 }
+
+/* Hızlı arama: mahalle ya da ilçe adı. Türkçe harf ve büyük-küçük ayrımı yapmaz (sisli = Şişli). */
+let adlar = [];
+const sade = s => kucuk(s).replace(/ı/g, 'i').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+function adlariKur(m) {
+  adlar = Object.entries(m).flatMap(([i, L]) => [{ i, m: '', n: dizin.find(x => x.county_name === i).count, s: sade(i), t: sade(i) },
+    ...Object.entries(L).map(([a, n]) => ({ i, m: a, n, s: sade(a), t: sade(a + ' ' + i) }))]);
+  $('hizli').disabled = false;
+}
+function oner() {
+  const q = sade($('hizli').value), k = q.split(' ');
+  const puan = x => (x.s === q ? 0 : x.s.startsWith(q) ? 2 : x.s.includes(' ' + q) ? 4 : 6) + (x.m ? 1 : 0);
+  const hepsi = q.length < 2 ? [] : adlar.filter(x => k.every(p => (' ' + x.t).includes(' ' + p))).sort((x, y) => puan(x) - puan(y) || x.s.localeCompare(y.s) || x.i.localeCompare(y.i, 'tr')), s = hepsi.slice(0, 8);
+  $('oneri').innerHTML = s.map(x => `<li><button type="button" data-i="${esc(x.i)}" data-m="${esc(x.m)}">${esc(x.m || x.i)} <span>${x.m ? t('onerimah', esc(x.i), x.n) : t('oneriilce', x.n)}</span></button></li>`).join('') + (hepsi.length > 8 ? `<li>${t('hizlicok')}</li>` : '')
+    || (q.length < 2 ? '' : `<li>${t('hizliyok')}</li>`);
+  $('oneri').hidden = q.length < 2;
+  $('hizlisay').textContent = s.length ? t('hizlisay', s.length) : '';
+}
+$('hizli').oninput = oner;
+$('hizli').onkeydown = e => { if (e.key === 'Enter') $('oneri').querySelector('button')?.click(); };
+$('oneri').onclick = async e => {
+  const b = e.target.closest('button'); if (!b) return;
+  const { i, m } = b.dataset;
+  await ilceSec(i);
+  if (ilce !== i) return;
+  $('hizli').value = ''; oner(); $('hizli').blur();
+  if (m) { $('mahalle').value = m; listele(); ciz(); }
+  $('mesaj').scrollIntoView({ block: 'start' });
+};
 
 $('ilce').onchange = e => ilceSec(e.target.value);
 $('geri').onclick = () => ilceSec('');
@@ -258,8 +287,9 @@ $('yazdir').onclick = () => print();
 sabitMetin(); gorunum(); basliklar(); cantaCiz(); yardimCiz(); bolumAc();
 (async () => {
   try {
-    const [i, n] = await Promise.all([getir('index.json'), getir('noktalar.json')]);
+    const [i, n, m] = await Promise.all([getir('index.json'), getir('noktalar.json'), getir('mahalleler.json')]);
     dizin = i.counties.sort((a, b) => a.county_name.localeCompare(b.county_name, 'tr')); noktalar = n;
+    adlariKur(m);
     $('ilce').options[0].textContent = t('ilcesec');
     $('ilce').innerHTML += dizin.map(x => `<option>${esc(x.county_name)}</option>`).join('');
     const son = oku('ar-ilce', '');
