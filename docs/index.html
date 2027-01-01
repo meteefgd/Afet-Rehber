@@ -51,6 +51,12 @@
   <div class="ic">
     <h1 id="baslik">Toplanma alanını bul</h1>
     <p id="alt">İlçeni seç, haritaya dokun ya da konumunu kullan.</p>
+    <div class="hizli">
+      <label for="hizli" data-t="hizli">Mahalleni ya da ilçeni yaz</label>
+      <input id="hizli" type="search" data-tp="hizliornek" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-describedby="hizlisay" disabled>
+      <p id="hizlisay" class="gizli" role="status"></p>
+      <ul id="oneri" hidden></ul>
+    </div>
     <div class="secim">
       <label><span data-t="ilce">İlçe</span><select id="ilce"><option value="">İlçe seçin</option></select></label>
       <label><span data-t="mahalle">Mahalle</span><select id="mahalle" disabled><option value="">Tüm mahalleler</option></select></label>
