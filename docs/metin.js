@@ -9,6 +9,7 @@ const METIN = {
     haritaad: 'Toplanma alanlarının nokta haritası', tumist: 'Tüm İstanbul', olcek: '{0} km · her nokta bir toplanma alanı',
     bul: 'Toplanma alanını bul', bulalt: 'İlçeni seç, haritaya dokun ya da konumunu kullan.',
     ilcebas: '{0} toplanma alanları', ilcealt: '{0} mahallede {1} alan. Kapasite, su ve engelli erişimi bilgisi henüz yok.',
+    hizli: 'Mahalleni ya da ilçeni yaz', hizliornek: 'Örnek: Caferağa, Fatih, Yeşilköy', hizlisay: '{0} öneri var.', hizlicok: 'Aynı adda başka mahalleler de var. İlçeyi de yaz, örneğin: cumhuriyet sarıyer', hizliyok: 'Bu adda mahalle ya da ilçe yok. Yazımı kontrol et veya aşağıdan ilçeni seç.', oneriilce: 'İlçenin tamamı, {0} alan', onerimah: '{0}, {1} alan',
     ilce: 'İlçe', mahalle: 'Mahalle', adara: 'Ada göre ara', araornek: 'Park, okul, meydan',
     ilcesec: 'İlçe seçin', tummah: 'Tüm mahalleler', yakin: 'Konumuma en yakın',
     listeleniyor: '{0} alan listeleniyor.', bulunamadi: 'Bu aramaya uyan alan yok. Aramayı ya da mahalleyi değiştir.',
@@ -50,6 +51,7 @@ const METIN = {
     haritaad: 'Dot map of assembly areas', tumist: 'All Istanbul', olcek: '{0} km · each dot is an assembly area',
     bul: 'Find your assembly area', bulalt: 'Choose your district, tap the map or use your location.',
     ilcebas: 'Assembly areas in {0}', ilcealt: '{1} areas in {0} neighbourhoods. Capacity, water and wheelchair access are not known yet.',
+    hizli: 'Type your neighbourhood or district', hizliornek: 'Example: Caferağa, Fatih, Yeşilköy', hizlisay: '{0} suggestions.', hizlicok: 'There are more matches. Add the district, for example: cumhuriyet sarıyer', hizliyok: 'No neighbourhood or district with this name. Check the spelling or choose your district below.', oneriilce: 'Whole district, {0} areas', onerimah: '{0}, {1} areas',
     ilce: 'District', mahalle: 'Neighbourhood', adara: 'Search by name', araornek: 'park, okul (school), meydan (square)',
     ilcesec: 'Choose a district', tummah: 'All neighbourhoods', yakin: 'Nearest to me',
     listeleniyor: 'Showing {0} areas.', bulunamadi: 'No area matches. Change the search or the neighbourhood.',
@@ -106,7 +108,7 @@ const CANTA_EN = {
   'Yazdırılmış aile acil durum kartı': 'Printed family emergency card'
 };
 
-// Yayından önce Sağlık Bakanlığı ve AFAD sayfalarıyla karşılaştırın.
+// 26 Aralık 2026'da resmî kaynaklarla karşılaştırıldı; ayrıntı testler/test-plani.md içinde.
 const YARDIM = {
   tr: [
     ['Deprem anında: çök, kapan, tutun', ['Sağlam bir eşyanın yanına çök.', 'Başını ve enseni kollarınla koru.', 'Sarsıntı bitene kadar eşyaya tutun.', 'Sarsıntı bitince gazı ve suyu kapat. Gaz kokusu yoksa elektriği de kapat.', 'Gaz kokusu varsa elektrik düğmelerine ve şaltere dokunma, ateş yakma, hemen dışarı çık.', 'Toplanma alanına git.'], 'Sarsıntı sırasında merdivene, asansöre ve balkona koşma.'],
