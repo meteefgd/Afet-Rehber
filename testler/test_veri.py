@@ -46,6 +46,15 @@ class VeriTesti(unittest.TestCase):
             self.assertEqual({n[0] for n in noktalar[ilce]}, {a["area_id"] for a in liste}, ilce)
 
 
+    def test_mahalle_listesi_veriyle_ayni(self):
+        for ilce, liste in oku(VERI / "mahalleler.json").items():
+            sayilar = {}
+            for a in self.ilceler[ilce]:
+                ad = a["district"]["neighborhood_name"]
+                sayilar[ad] = sayilar.get(ad, 0) + 1
+            self.assertEqual(liste, sayilar, ilce)
+
+
 class SiteTesti(unittest.TestCase):
     def test_cevrimdisi_dosyalar_var(self):
         sw = (SITE / "sw.js").read_text(encoding="utf-8")
