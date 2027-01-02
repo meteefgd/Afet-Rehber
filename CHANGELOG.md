@@ -1,5 +1,9 @@
 # Değişiklikler
 
+## Yayımlanmadı
+### Düzeltildi
+- Site güncellenince aynı adresteki başka sitelerin çevrimdışı kayıtları artık silinmiyor
+
 ## 1.0.0 (2 Ocak 2027)
 ### Eklendi
 - Bağlantı paylaşılınca sloganlı büyük görsel
