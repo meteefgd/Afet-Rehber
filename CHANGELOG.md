@@ -2,6 +2,8 @@
 
 ## Yayımlanmadı
 ### Eklendi
+- Enkaz düdüğü: internetsiz, 3 kez çalıp 6 saniye susan yardım sesi; depreme hazırlık listesi
+- Her alan için kroki (OpenStreetMap) ve sokaktan görünüm bağlantısı
 - Mahalle veya ilçe adını yazarak hızlı arama
 - iPhone ana ekran simgesi; sayfanın üstünde iPhone ve Android için ana ekrana ekleme uyarısı
 - İki telefonda uçak modu testi ve 50 alanın e-Devlet karşılaştırması
@@ -22,7 +24,8 @@
 - İlk prototip klasörü (`Afet-Rehber-Faz2/`); commit geçmişinde duruyor
 
 ### Kaldı
-- İleri yaşta katılımcılarla test, sunum
+- Kroki ve düdüğün gerçek telefonda denenmesi, sunum provası
+- İleri yaşta katılımcılarla test Sürüm 2'ye bırakıldı
 
 ## 1.0.0-beta (26 Aralık 2026)
 ### Eklendi

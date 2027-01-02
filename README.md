@@ -50,6 +50,8 @@ Hedef kitle: İstanbul'da yaşayan aileler, ilçeye yeni taşınan öğrenciler,
 
 - **Alan arama:** Mahalle veya ilçe adını yazarak hızlı arama; ilçe, mahalle ve ada göre süzme; konuma kuş uçuşu en yakın 5 alan.
 - **İnternetsiz harita:** Harita sunucusu kullanmayan nokta haritası.
+- **Kroki:** Her alan için sokak adlarını gösteren kuş bakışı harita (OpenStreetMap) ve sokaktan görünüm bağlantısı. İnternet yokken en yakın diğer alanlara göre yön ve uzaklık.
+- **Enkaz düdüğü:** İnternetsiz çalışır, 3 kez çalıp 6 saniye susar, ekranı yakıp söndürür. Yanında enkaz altı ve depreme hazırlık önerileri vardır.
 - **Afet çantası:** 18 malzeme, işaretler cihazda saklanır.
 - **İlk yardım ve afet anı:** Deprem, yangın, kanama, yanık, kırık ve sel için 6 kart.
 - **Aile kartı:** En çok 3 toplanma alanı, tek A4 sayfa çıktı.
@@ -90,7 +92,7 @@ Bir ilçe ilk açıldığında verisi cihaza kaydedilir; "Bütün İstanbul'u ka
 |---|---|---|---|
 | Veri kapsamı | 39 ilçe | 39 ilçe, 5.599 alan | Sağlandı |
 | Konum tutarlılığı | En az %95 | %96,2 | Sağlandı |
-| İlk açılış ve bir ilçe | En çok 500 KB | Yaklaşık 311 KB | Sağlandı |
+| İlk açılış ve bir ilçe | En çok 500 KB | Yaklaşık 341 KB | Sağlandı |
 | Metin kontrastı | En az 4,5:1 (W3C, 2025) | En düşük 5,7:1 | Sağlandı |
 | Lighthouse erişilebilirlik | En az 90 | 100 (canlı site, mobil, 31 Aralık 2026) | Sağlandı |
 | Görevleri tamamlama | - | 20 kişinin 20'si | Tamamlandı |
@@ -106,6 +108,8 @@ Katılımcılar 18-28 yaşındadır ve hepsi memnun olduğunu belirtmiştir. Ala
 - Koordinat denetimi yalnızca konumun tutarlı olduğunu gösterir; alanın bugün resmî toplanma alanı olduğunu kanıtlamaz.
 - 144 alan için karşılaştırılacak mahalle sınırı bulunamadı, 67 alan elle incelenmeyi bekliyor.
 - Kullanıcı testinde ileri yaşta katılımcı yoktur ve süreler kişi bazında kaydedilmemiştir.
+- Kroki internet ister; OpenStreetMap kuralları haritanın toplu indirilip saklanmasına izin vermez.
+- Düdük ve kroki henüz gerçek telefonda denenmemiştir. Düdüğün enkaz altından ne kadar uzağa duyulacağı ölçülmemiştir; gerçek düdüğün yerini tutmaz.
 - İlk yardım kartları genel bilgidir; eğitim veya tıbbi yardım yerine geçmez.
 
 ## Kullanım kılavuzu
@@ -117,7 +121,7 @@ Teknik bilgi, kurulum veya üyelik gerekmez. Telefonda ve bilgisayarda aynı adr
 1. Siteyi aç. **Alanlar** bölümü kendiliğinden gelir.
 2. **Mahalleni ya da ilçeni yaz** kutusuna adı yaz ve çıkan öneriye dokun. Türkçe harf kullanman gerekmez. İstersen ilçeyi listeden de seçebilirsin.
 3. Ya da **Konumuma en yakın** düğmesine bas ve konum iznini ver. Sana en yakın 5 alan listelenir.
-4. Yol tarifi için alanın altındaki **Haritada aç** düğmesine bas.
+4. Yol tarifi için alanın altındaki **Haritada aç** düğmesine bas. Çevresini görmek için **Krokiyi göster**'e dokun.
 
 ### 2. Aile kartını hazırla
 1. Bulduğun alanda **Karta ekle** düğmesine bas. En çok 3 alan ekleyebilirsin.
@@ -138,6 +142,9 @@ Yazdıkların kaydedilmez, sayfayı kapatınca silinir. Bu yüzden kartı kapatm
    - **Bilgisayar (Chrome, Edge):** adres çubuğundaki yükle simgesi
 4. iPhone'da bu adımı atlama: Safari, uzun süre girilmeyen sitelerin kayıtlarını silebilir. Ana ekrana eklenen site bundan ayrı tutulur.
 5. Denemek için uçak modunu açıp siteye yeniden gir.
+
+### 5. Enkaz düdüğü
+**Düdük** bölümünü aç, telefonun sesini sonuna kadar aç ve **Düdüğü çal**'a bas. Susunca sana seslenen var mı dinle. Şarjın bitmemesi için sürekli çalma.
 
 ### Üstteki düğmeler
 
