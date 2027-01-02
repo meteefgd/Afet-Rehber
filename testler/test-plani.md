@@ -127,13 +127,16 @@ Bilgisayarda telefon benzetimiyle, yazılımla yapılmıştır. Gerçek kişiler
 | Büyük yazı, yüksek kontrast, yazım hatası | Yanlış yazımda öneri çıkmadı | Benzer ad önerisi eklendi |
 | Siteyi hiç açmamış kişi, internet yok | Açılmadı | Yok; site önceden bir kez açılmalı |
 
-### Telefonda denenecekler
+### Telefonda denenenler
 | Özellik | Bakılacak | iPhone | Android |
 |---|---|---|---|
 | Düdük | Ses çıkıyor mu? | | Çalıştı (2 Ocak 2027) |
-| Düdük | Uçak modunda ve telefon sessizdeyken ses duyuluyor mu? | | |
+| Düdük | Uçak modunda ve telefon sessizdeyken ses duyuluyor mu? | | Çalıştı (2 Ocak 2027) |
 | Düdük | Kapalı kapının ardından kaç metreden duyuluyor? | | |
-| Kroki | Harita ve sokaktan görünüm açılıyor mu? | | |
+| Kroki | Harita ve sokaktan görünüm açılıyor mu? | | Çalıştı (2 Ocak 2027) |
+| Konum | "Konumuma en yakın" alanları listeliyor mu? | | Çalıştı (2 Ocak 2027) |
+| Acil kart | PDF çıktısı tek sayfa mı? | | Çalıştı (2 Ocak 2027) |
+| Ana ekran simgesi | Sloganlı açılış ekranı geliyor mu? | | Çalıştı (2 Ocak 2027) |
 
 ### İlk yardım kaynakları
 | Kart | Bakılan kaynak | Sonuç |
