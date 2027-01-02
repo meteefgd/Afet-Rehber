@@ -54,7 +54,7 @@ Hedef kitle: İstanbul'da yaşayan aileler, ilçeye yeni taşınan öğrenciler,
 - **Enkaz düdüğü:** İnternetsiz çalışır, 3 kez çalıp 6 saniye susar, ekranı yakıp söndürür. Yanında enkaz altı ve depreme hazırlık önerileri vardır.
 - **Afet çantası:** 18 malzeme, işaretler cihazda saklanır.
 - **İlk yardım ve afet anı:** Deprem, yangın, kanama, yanık, kırık ve sel için 6 kart.
-- **Aile kartı:** En çok 3 toplanma alanı, tek A4 sayfa çıktı.
+- **Aile kartı:** En çok 3 toplanma alanı, tek A4 sayfa çıktı. İsteğe bağlı not sayfası ikinci sayfaya yazdırılır.
 - **Erişilebilirlik:** Türkçe ve İngilizce, gece ve gündüz modu, %125 yazı, yüksek kontrast.
 
 ## Yöntem

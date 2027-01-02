@@ -2,6 +2,8 @@
 
 ## Yayımlanmadı
 ### Eklendi
+- Acil karta isteğe bağlı not sayfası; doldurulursa ikinci sayfaya yazdırılır
+- Kroki düğmesinde harita simgesi
 - Enkaz düdüğü: internetsiz, 3 kez çalıp 6 saniye susan yardım sesi; depreme hazırlık listesi
 - Her alan için kroki (OpenStreetMap) ve sokaktan görünüm bağlantısı
 - Menüde bölüm simgeleri; düdük ortada, kırmızı düğme
