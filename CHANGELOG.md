@@ -2,6 +2,8 @@
 
 ## Yayımlanmadı
 ### Eklendi
+- İlk yardımda "Ne oldu?" düğmeleri: doğru karta tek dokunuş
+- Aramada yazım hatasına öneri (uskudarr → Üsküdar)
 - Acil karta isteğe bağlı not sayfası; doldurulursa ikinci sayfaya yazdırılır
 - Kroki düğmesinde harita simgesi
 - Enkaz düdüğü: internetsiz, 3 kez çalıp 6 saniye susan yardım sesi; depreme hazırlık listesi
@@ -16,6 +18,8 @@
 - Otomatik testler, atıf dosyası, katkı rehberi ve hata bildirim formları
 
 ### Düzeltildi
+- Renk seçenekleri belirginleştirildi; yüksek kontrast açıkken seçilen renk artık uygulanıyor
+- İnternet yokken ana ekrana ekleme uyarısı gizleniyor
 - Acil kart tek forma indirildi, bütün bölümlerin görünümü ortaklaştırıldı
 - Dar ekranda büyük yazı açılınca üst düğmeler artık taşmıyor
 - Veri dosyalarındaki kaynak notu e-Devlet kontrolünün sonucuna göre güncellendi
