@@ -1,7 +1,7 @@
 {
   "name": "AFET-REHBER İstanbul",
   "short_name": "Afet Rehber",
-  "description": "İnternetsiz çalışan toplanma alanı ve afet hazırlık rehberi",
+  "description": "Afetten önce bil, afette bul. İnternetsiz çalışan toplanma alanı ve afet hazırlık rehberi",
   "lang": "tr",
   "start_url": "./index.html",
   "scope": "./",

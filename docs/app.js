@@ -297,7 +297,7 @@ const izleyici = new ResizeObserver(ciz); izleyici.observe($('harita'));
 let isaret = new Set(oku('ar-canta', []));
 function cantaCiz() {
   $('cantaliste').innerHTML = Object.entries(CANTA).map(([g, L]) => `<fieldset><legend>${dil === 'tr' ? g : CANTA_EN[g]}</legend>${L.map(m =>
-    `<label class="madde"><input type="checkbox" value="${esc(m)}"${isaret.has(m) ? ' checked' : ''}><span>${esc(dil === 'tr' ? m : CANTA_EN[m])}</span></label>`).join('')}</fieldset>`).join('');
+    `<label class="madde"><input type="checkbox" value="${esc(m)}"${isaret.has(m) ? ' checked' : ''}><span>${esc(dil === 'tr' ? m.replace('aile acil', 'acil') : CANTA_EN[m])}</span></label>`).join('')}</fieldset>`).join('');
   cantaSay();
 }
 function cantaSay() {
