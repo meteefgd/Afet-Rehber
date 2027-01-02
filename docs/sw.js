@@ -1,5 +1,5 @@
 // Çevrimdışı çalışma. Dosyalar değişince SURUM'u artırın.
-const SURUM = 'v24';
+const SURUM = 'v25';
 const KABUK = 'kabuk-' + SURUM;
 // Bu adı değiştirmeyin: değişirse kullanıcıların indirdiği ilçeler silinir.
 const VERI = 'veri-v8';
@@ -10,9 +10,10 @@ self.addEventListener('install', e => {
   e.waitUntil(caches.open(KABUK).then(c => c.addAll(DOSYALAR.map(d => new Request(d, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
+// Aynı adresteki başka sitelerin kayıtlarına dokunma; yalnızca kendi eski sürümlerini sil.
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys()
-    .then(k => Promise.all(k.filter(x => x !== KABUK && x !== VERI).map(x => caches.delete(x))))
+    .then(k => Promise.all(k.filter(x => /^(kabuk|veri)-/.test(x) && x !== KABUK && x !== VERI).map(x => caches.delete(x))))
     .then(() => self.clients.claim()));
 });
 
