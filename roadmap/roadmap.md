@@ -10,11 +10,11 @@
 | [Faz 2: Tasarım ve Mimari](faz-2-tasarim-mimari.md) | H1 | 1,5 | 1,5 | Ekran akışı, ilk prototip | Tamamlandı |
 | [Faz 3: Veri Hazırlama ve Veritabanı Tasarımı](faz-3-veritabani-api.md) | H2 | 6 | - | 39 ilçe dosyası, şema | Tamamlandı |
 | [Faz 4: Ön Yüz ve Çevrimdışı Çalışma](faz-4-on-yuz-pwa.md) | H2-H3 | 8 | - | Çalışan site | Tamamlandı |
-| [Faz 5: Güvenlik ve Kullanıcı Testi](faz-5-guvenlik-test.md) | H3-H4 | 4 | 2 | Test sonuçları | Sürüyor |
+| [Faz 5: Güvenlik ve Kullanıcı Testi](faz-5-guvenlik-test.md) | H3-H4 | 4 | 2 | Test sonuçları | Tamamlandı |
 | [Faz 6: Yayın ve Sunum](faz-6-yayin-sunum.md) | H4 | 2,5 | 1,5 | Canlı site, rapor, sunum | Sürüyor |
 | **Toplam** | 4 hafta | **27** | **5** | | |
 
-Saatler, planlanan sürelerin görev sorumlusuna göre toplamıdır. Sonradan eklenen işler (3.5, 4.7, 6.7-6.11) toplama dahil değildir.
+Saatler, planlanan sürelerin görev sorumlusuna göre toplamıdır. Sonradan eklenen işler (3.5, 4.7, 6.7-6.13) toplama dahil değildir.
 
 ## Zaman çizelgesi
 
@@ -51,14 +51,15 @@ Tamamlanan işler depo kayıtlarına göre, kalan işler eşit sayıda dağıtı
 - [x] İki telefonda uçak modu testi (5.4)
 - [x] 50 alanın e-Devlet karşılaştırması (5.1)
 - [x] Canlı sitenin telefonda kontrolü (6.2)
+- [x] Hızlı arama (6.7) ve veri notu (6.8)
+- [x] Veritabanı belgesi (6.10) ve ekran görüntüleri (6.11)
+- [x] Kroki (6.12) ve enkaz düdüğü (6.13)
 
 | Mete | Hamza |
 |---|---|
-| İleri yaşta 2 kişiyle test (5.2) | İleri yaşta 3 kişiyle test (5.5) |
 | Sunum: veri ve mimari (6.3) | Sunum: arayüz (6.6) |
-| Alan aramayı hızlandırma (6.7) | Raporun son hali (6.5) |
-| Veri notu (6.8) | Veritabanı belgesi (6.10) |
-| Sürüm yayını (6.9) | Ekran görüntüleri (6.11) |
+| Kroki ve düdüğün telefonda denenmesi (6.12, 6.13) | Raporun son hali (6.5) |
+| Sürüm yayını (6.9) | |
 
 ## Çalışma kuralları
 - Çıkış kriteri sağlanmadan faz "bitti" sayılmaz.
@@ -67,4 +68,4 @@ Tamamlanan işler depo kayıtlarına göre, kalan işler eşit sayıda dağıtı
 - Değişiklik ayrı branch'te yapılır, pull request ile `main`'e alınır.
 
 ## Sürüm 2 (bu 4 haftaya dahil değil)
-Daha hızlı ilçe ve mahalle seçimi, saha bildirimi, gönüllü ve yönetici girişi, API ve veritabanı, engelli erişimi ve su filtreleri, Arapça, yeni iller.
+İleri yaşta katılımcılarla test, Bluetooth ile internetsiz mesajlaşma (ayrı telefon uygulaması), saha bildirimi, gönüllü ve yönetici girişi, API ve veritabanı, engelli erişimi ve su filtreleri, Arapça, yeni iller.

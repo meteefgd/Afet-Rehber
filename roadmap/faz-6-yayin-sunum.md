@@ -27,12 +27,22 @@ Faz 5 çıkış kriteri.
 - **Bitti sayılır:** Yanıt kaydedildi
 
 ### 6.7 Alan aramayı hızlandırma (H4)
-- [ ] Mahalle adı yazarak arama ekle.
+- [x] Mahalle adı yazarak arama ekle.
 - **Bitti sayılır:** Seçim yapmadan sonuç çıkıyor
 
 ### 6.8 Veri notu (H4)
-- [ ] Veri dosyalarındaki eski "Yayından önce" notunu güncelle.
+- [x] Veri dosyalarındaki eski "Yayından önce" notunu güncelle.
 - **Bitti sayılır:** Not güncel durumu anlatıyor
+
+### 6.12 Kroki (H4)
+- [x] Her alan için sokak haritası ve sokaktan görünüm bağlantısı ekle.
+- [ ] Gerçek telefonda dene.
+- **Bitti sayılır:** İki telefonda açılıyor
+
+### 6.13 Enkaz düdüğü (H4)
+- [x] İnternetsiz çalışan düdük ve depreme hazırlık listesi ekle.
+- [ ] Gerçek telefonda dene.
+- **Bitti sayılır:** İki telefonda ses duyuluyor
 
 ### 6.9 Sürüm yayını (H4)
 - [ ] v1.0.0 sürümünü yayımla.
@@ -50,11 +60,11 @@ Faz 5 çıkış kriteri.
 - **Bitti sayılır:** Prova yapıldı
 
 ### 6.10 Veritabanı belgesi (H4)
-- [ ] Veri dosyası ile tablo alanlarının karşılığını yaz.
-- **Bitti sayılır:** `veritabani/README.md` güncel
+- [x] Veri dosyası ile tablo alanlarının karşılığını yaz.
+- **Bitti sayılır:** [Alan karşılıkları](../veritabani/alan-karsiliklari.md) yazıldı
 
 ### 6.11 Ekran görüntüleri (H4)
-- [ ] README görsellerini son sürüme göre yenile.
+- [x] README görsellerini son sürüme göre yenile.
 - **Bitti sayılır:** Görseller canlı siteyle aynı
 
 ## Teslimatlar
@@ -64,7 +74,8 @@ Faz 5 çıkış kriteri.
 
 ## Sonuç
 - Site yayımlandı: [meteefgd.github.io/Afet-Rehber](https://meteefgd.github.io/Afet-Rehber/)
-- [Proje raporu](../rapor/AFET-REHBER_Proje_Raporu.pdf) kullanıcı testi sonuçlarıyla güncellendi. Sunum hazırlanacak.
+- [Proje raporu](../rapor/AFET-REHBER_Proje_Raporu.pdf) test sonuçlarıyla güncellendi.
+- Sunumun iki bölümü hazırlandı, prova yapılmadı.
 
 ## Riskler
 | Risk | Önlem |

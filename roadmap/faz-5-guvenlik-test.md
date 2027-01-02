@@ -1,6 +1,6 @@
 # Faz 5: Güvenlik ve Kullanıcı Testi
 
-**Hafta:** H3-H4 | **Ortalama süre:** 6 saat (Mete 4, Hamza 2) | **Durum:** Sürüyor
+**Hafta:** H3-H4 | **Ortalama süre:** 6 saat (Mete 4, Hamza 2) | **Durum:** Tamamlandı
 
 ## Amaç
 Siteyi gerçek kişiler ve gerçek telefonlarla denemek.
@@ -16,7 +16,7 @@ Faz 4 tamam.
 
 ### 5.2 Kullanıcı testi (Mete grubu) (2 saat, H4)
 - [x] En az 10 kişi (iki grupta toplam 20 kişi test edildi).
-- [ ] 2’si ileri yaşta.
+- 2’si ileri yaşta: yapılmadı, Sürüm 2'ye bırakıldı.
 - **Bitti sayılır:** 10 form dolu
 
 ### 5.3 İlk yardım kaynak kontrolü (0,5 saat, H4)
@@ -32,7 +32,7 @@ Faz 4 tamam.
 
 ### 5.5 Kullanıcı testi (Hamza grubu) (2 saat, H4)
 - [x] En az 10 kişi (iki grupta toplam 20 kişi test edildi).
-- [ ] 3’ü ileri yaşta.
+- 3’ü ileri yaşta: yapılmadı, Sürüm 2'ye bırakıldı.
 - **Bitti sayılır:** 10 form dolu
 
 ## Teslimatlar
@@ -48,9 +48,9 @@ Faz 4 tamam.
 | İlk yardım metinleri | Kaynaklı ve doğru | Deprem, yanık ve sel kartları düzeltildi |
 | İki telefonda uçak modu | Dört bölüm açılır | iPhone ve Android’de açıldı |
 | e-Devlet ile uyum | 50 alanın en az 45’i | 39’u bulundu, hedef sağlanmadı |
-| Lighthouse erişilebilirlik | En az 90 | 100 (yerel kopya) |
+| Lighthouse erişilebilirlik | En az 90 | 100 (canlı site, mobil, 31 Aralık 2026) |
 
-- **Çıkarılan iş:** İlçe ve mahalle seçimini kısaltmak.
+- **Çıkarılan iş:** İlçe ve mahalle seçimini kısaltmak. Hızlı arama ile yapıldı (6.7).
 - **Kanıt:** [Test planı ve sonuçları](../testler/test-plani.md)
 
 ## Riskler
