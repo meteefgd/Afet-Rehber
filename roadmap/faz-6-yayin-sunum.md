@@ -46,6 +46,11 @@ Faz 5 çıkış kriteri.
 - [ ] iPhone'da dene.
 - **Bitti sayılır:** İki telefonda ses duyuluyor
 
+### 6.14 Konumu yakınına SMS ile gönderme (H4)
+- [x] Konumu bulan ve hazır SMS açan düğmeyi ekle.
+- [x] Android telefonda dene.
+- **Bitti sayılır:** SMS doğru konumla açılıyor
+
 ### 6.9 Sürüm yayını (H4)
 - [x] v1.0.0 sürümünü yayımla.
 - **Bitti sayılır:** Sürüm GitHub'da görünüyor

@@ -14,7 +14,7 @@
 | [Faz 6: Yayın ve Sunum](faz-6-yayin-sunum.md) | H4 | 2,5 | 1,5 | Canlı site, rapor, sunum | Sürüyor |
 | **Toplam** | 4 hafta | **27** | **5** | | |
 
-Saatler, planlanan sürelerin görev sorumlusuna göre toplamıdır. Sonradan eklenen işler (3.5, 4.7, 6.7-6.13) toplama dahil değildir.
+Saatler, planlanan sürelerin görev sorumlusuna göre toplamıdır. Sonradan eklenen işler (3.5, 4.7, 6.7-6.14) toplama dahil değildir.
 
 ## Zaman çizelgesi
 
