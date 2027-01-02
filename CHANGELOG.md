@@ -4,6 +4,7 @@
 ### Eklendi
 - Enkaz düdüğü: internetsiz, 3 kez çalıp 6 saniye susan yardım sesi; depreme hazırlık listesi
 - Her alan için kroki (OpenStreetMap) ve sokaktan görünüm bağlantısı
+- Menüde bölüm simgeleri; düdük ortada, kırmızı düğme
 - Mahalle veya ilçe adını yazarak hızlı arama
 - iPhone ana ekran simgesi; sayfanın üstünde iPhone ve Android için ana ekrana ekleme uyarısı
 - İki telefonda uçak modu testi ve 50 alanın e-Devlet karşılaştırması
@@ -13,6 +14,7 @@
 - Otomatik testler, atıf dosyası, katkı rehberi ve hata bildirim formları
 
 ### Düzeltildi
+- Dar ekranda büyük yazı açılınca üst düğmeler artık taşmıyor
 - Veri dosyalarındaki kaynak notu e-Devlet kontrolünün sonucuna göre güncellendi
 - Yeni sürüm inince site kendini bir kez yeniliyor; kullanıcı işlem yapıyorsa önce soruyor
 - Konumla arama İstanbul dışında da çalışıyor; en yakın alan ve uzaklığı gösteriliyor
