@@ -2,9 +2,11 @@
 
 [![Kontrol](https://github.com/meteefgd/Afet-Rehber/actions/workflows/kontrol.yml/badge.svg)](https://github.com/meteefgd/Afet-Rehber/actions/workflows/kontrol.yml) [![Lisans: MIT](https://img.shields.io/badge/lisans-MIT-04724d.svg)](LICENSE)
 
+### Afetten önce bil, afette bul.
+
 **Afet öncesi hazırlık için internetsiz de çalışan toplanma alanı rehberi**
 
-Hamza Uludağ, Mete Gündoğdu · Bartın Üniversitesi, Gönüllülük Çalışmaları dersi · Aralık 2026
+Hamza Uludağ, Mete Gündoğdu · Bartın Üniversitesi, Gönüllülük Çalışmaları dersi · Ocak 2027
 
 **[Siteyi aç](https://meteefgd.github.io/Afet-Rehber/)** · [Proje raporu (PDF)](rapor/AFET-REHBER_Proje_Raporu.pdf) · [Yol haritası](roadmap/roadmap.md) · [Test sonuçları](testler/test-plani.md) · [Veritabanı tasarımı](veritabani/README.md) · [Veri karşılıkları](veritabani/alan-karsiliklari.md) · [Değişiklikler](CHANGELOG.md)
 
@@ -27,7 +29,7 @@ Hamza Uludağ, Mete Gündoğdu · Bartın Üniversitesi, Gönüllülük Çalış
 14. [Kaynakça](#kaynakça)
 
 ## Özet
-AFET-REHBER, İstanbul'daki afet toplanma alanlarını, afet çantası listesini, temel ilk yardım bilgilerini ve yazdırılabilir bir aile kartını tek sitede toplar. Site ilk açılıştan sonra internet olmadan da çalışır, üyelik istemez ve kişisel veri kaydetmez. Pilot bölge olan İstanbul'un 39 ilçesinde 5.599 alan listelenir. Koordinat denetiminde alanların %96,2'si adında geçen mahallenin içinde veya sınırına 300 metreden yakın çıkmıştır. 20 kişilik kullanıcı testinde bütün katılımcılar görevleri tamamlamış, ancak alan bulma süresi (40-80 saniye) hedeflenen 15 saniyenin üzerinde kalmıştır.
+AFET-REHBER, İstanbul'daki afet toplanma alanlarını, afet çantası listesini, temel ilk yardım bilgilerini, yazdırılabilir bir acil durum kartını ve enkaz düdüğünü tek sitede toplar. Site ilk açılıştan sonra internet olmadan da çalışır, üyelik istemez ve kişisel veri kaydetmez. Pilot bölge olan İstanbul'un 39 ilçesinde 5.599 alan listelenir. Koordinat denetiminde alanların %96,2'si adında geçen mahallenin içinde veya sınırına 300 metreden yakın çıkmıştır. 20 kişilik kullanıcı testinde bütün katılımcılar görevleri tamamlamış, ancak alan bulma süresi (40-80 saniye) hedeflenen 15 saniyenin üzerinde kalmıştır.
 
 **Anahtar kelimeler:** afet hazırlığı, toplanma alanı, çevrimdışı web uygulaması, erişilebilirlik, gönüllülük
 
@@ -44,18 +46,18 @@ Hedef kitle: İstanbul'da yaşayan aileler, ilçeye yeni taşınan öğrenciler,
 |---|---|---|
 | ![Kadıköy toplanma alanları](gorseller/alan.png) | ![Afet çantası listesi](gorseller/canta.png) | ![İlk yardım kartları](gorseller/ilk-yardim.png) |
 
-| Aile kartı |
-|---|
-| ![Aile acil durum kartı](gorseller/kart.png) |
+| Acil durum kartı | Enkaz düdüğü | Kroki |
+|---|---|---|
+| ![Acil durum kartı](gorseller/kart.png) | ![Enkaz düdüğü](gorseller/duduk.png) | ![Kroki](gorseller/kroki.png) |
 
-- **Alan arama:** Mahalle veya ilçe adını yazarak hızlı arama; ilçe, mahalle ve ada göre süzme; konuma kuş uçuşu en yakın 5 alan.
+- **Alan arama:** Mahalle veya ilçe adını yazarak hızlı arama; ilçe, mahalle ve ada göre süzme; konuma kuş uçuşu en yakın 5 alan. Yazım hatasında öneri çıkar, Taksim ve Moda gibi semtler de bulunur.
 - **İnternetsiz harita:** Harita sunucusu kullanmayan nokta haritası.
 - **Kroki:** Her alan için sokak adlarını gösteren kuş bakışı harita (OpenStreetMap) ve sokaktan görünüm bağlantısı. İnternet yokken en yakın diğer alanlara göre yön ve uzaklık.
 - **Enkaz düdüğü:** İnternetsiz çalışır, 3 kez çalıp 6 saniye susar, ekranı yakıp söndürür. Yanında enkaz altı ve depreme hazırlık önerileri vardır.
 - **Afet çantası:** 18 malzeme, işaretler cihazda saklanır.
-- **İlk yardım ve afet anı:** Deprem, yangın, kanama, yanık, kırık ve sel için 6 kart.
-- **Aile kartı:** En çok 3 toplanma alanı, tek A4 sayfa çıktı. İsteğe bağlı not sayfası ikinci sayfaya yazdırılır.
-- **Erişilebilirlik:** Türkçe ve İngilizce, gece ve gündüz modu, %125 yazı, yüksek kontrast.
+- **İlk yardım ve afet anı:** Deprem, yangın, kanama, yanık, kırık ve sel için 6 kart; "Ne oldu?" düğmeleriyle doğru karta tek dokunuş.
+- **Acil durum kartı:** En çok 3 toplanma alanı, tek A4 sayfa çıktı. İsteğe bağlı not sayfası ikinci sayfaya yazdırılır.
+- **Erişilebilirlik:** Türkçe ve İngilizce, gece ve gündüz modu, 4 renk, %125 yazı, yüksek kontrast.
 
 ## Yöntem
 1. **Pilot bölge seçimi.** Deprem riski, nüfusu ve bütün ilçeleri kapsayan koordinatlı bir liste bulunması nedeniyle İstanbul seçildi.
@@ -63,7 +65,7 @@ Hedef kitle: İstanbul'da yaşayan aileler, ilçeye yeni taşınan öğrenciler,
 3. **Koordinat denetimi.** Her nokta, OpenStreetMap mahalle sınırlarıyla karşılaştırıldı. Betik: [`araclar/konum_kontrol.py`](araclar/konum_kontrol.py).
 4. **Geliştirme.** Önce telefon ekranı için tasarlandı. Framework ve dış kütüphane kullanılmadı.
 5. **İçerik denetimi.** İlk yardım kartları resmî kılavuz ve eğitim belgeleriyle karşılaştırıldı; deprem, yanık ve sel kartları düzeltildi.
-6. **Kullanıcı testi.** 20 gönüllüye üç görev verildi: alan bulma, çantada malzeme işaretleme, aile kartına alan ekleme.
+6. **Kullanıcı testi.** 20 gönüllüye üç görev verildi: alan bulma, çantada malzeme işaretleme, karta alan ekleme.
 
 ## Sistem mimarisi
 
@@ -92,7 +94,7 @@ Bir ilçe ilk açıldığında verisi cihaza kaydedilir; "Bütün İstanbul'u ka
 |---|---|---|---|
 | Veri kapsamı | 39 ilçe | 39 ilçe, 5.599 alan | Sağlandı |
 | Konum tutarlılığı | En az %95 | %96,2 | Sağlandı |
-| İlk açılış ve bir ilçe | En çok 500 KB | Yaklaşık 341 KB | Sağlandı |
+| İlk açılış ve bir ilçe | En çok 500 KB | Yaklaşık 350 KB | Sağlandı |
 | Metin kontrastı | En az 4,5:1 (W3C, 2025) | En düşük 5,7:1 | Sağlandı |
 | Lighthouse erişilebilirlik | En az 90 | 100 (canlı site, mobil, 31 Aralık 2026) | Sağlandı |
 | Görevleri tamamlama | - | 20 kişinin 20'si | Tamamlandı |
@@ -123,9 +125,9 @@ Teknik bilgi, kurulum veya üyelik gerekmez. Telefonda ve bilgisayarda aynı adr
 3. Ya da **Konumuma en yakın** düğmesine bas ve konum iznini ver. Sana en yakın 5 alan listelenir.
 4. Yol tarifi için alanın altındaki **Haritada aç** düğmesine bas. Çevresini görmek için **Krokiyi göster**'e dokun.
 
-### 2. Aile kartını hazırla
+### 2. Acil durum kartını hazırla
 1. Bulduğun alanda **Karta ekle** düğmesine bas. En çok 3 alan ekleyebilirsin.
-2. **Acil kart** bölümüne geç, aile bilgilerini yaz.
+2. **Acil kart** bölümüne geç, bilgilerini yaz. İstersen not sayfasını da doldur.
 3. **Yazdır / PDF kaydet** düğmesine bas. Kartı cüzdanına ve kapının yanına koy.
 
 Yazdıkların kaydedilmez, sayfayı kapatınca silinir. Bu yüzden kartı kapatmadan önce yazdır.
@@ -224,7 +226,7 @@ Değişiklikler ilgili branch'te yapılır, kontrol edildikten sonra pull reques
 ## Katkı ve atıf
 Katkı yapmadan önce [katkı rehberini](CONTRIBUTING.md) okuyun. Projeyi kullanırsanız şöyle gösterebilirsiniz:
 
-> Uludağ, H. ve Gündoğdu, M. (2026). *AFET-REHBER: Afet Hazırlık ve Çevrimdışı Toplanma Alanı Rehberi* [Yazılım]. Bartın Üniversitesi. https://github.com/meteefgd/Afet-Rehber
+> Uludağ, H. ve Gündoğdu, M. (2027). *AFET-REHBER: Afet Hazırlık ve Çevrimdışı Toplanma Alanı Rehberi* [Yazılım]. Bartın Üniversitesi. https://github.com/meteefgd/Afet-Rehber
 
 ## Lisans
 Kod [MIT lisansı](LICENSE) ile açıktır. `docs/veri` altındaki alan verisi bu lisansın kapsamında değildir; hakları kaynağına aittir.
