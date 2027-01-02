@@ -16,6 +16,7 @@
 - Otomatik testler, atıf dosyası, katkı rehberi ve hata bildirim formları
 
 ### Düzeltildi
+- Acil kart tek forma indirildi, bütün bölümlerin görünümü ortaklaştırıldı
 - Dar ekranda büyük yazı açılınca üst düğmeler artık taşmıyor
 - Veri dosyalarındaki kaynak notu e-Devlet kontrolünün sonucuna göre güncellendi
 - Yeni sürüm inince site kendini bir kez yeniliyor; kullanıcı işlem yapıyorsa önce soruyor
