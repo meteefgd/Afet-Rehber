@@ -23,7 +23,7 @@ function sabitMetin() {
 }
 $('dil').onclick = () => {
   dil = dil === 'tr' ? 'en' : 'tr'; yaz('ar-dil', dil);
-  sabitMetin(); gorunum(); agDurumu(); kurCiz(); cantaCiz(); yardimCiz(); $('mesaj').textContent = $('inmesaj').textContent = '';
+  sabitMetin(); gorunum(); agDurumu(); kurCiz(); cantaCiz(); yardimCiz(); yerCiz(); $('yermesaj').textContent = ''; $('mesaj').textContent = $('inmesaj').textContent = '';
   $('ilce').options[0].textContent = t('ilcesec'); $('mahalle').options[0].textContent = t('tummah');
   basliklar(); listele(); ciz(); oner();
 };
@@ -379,6 +379,28 @@ $('dudukcal').onclick = async () => {
 };
 $('dudukdur').onclick = () => $('calan').close();
 $('calan').onclose = () => { duduk.pause(); try { navigator.audioSession.type = 'auto'; } catch { /* desteklenmiyor */ } };
+
+/* ---------- Konumu yakına SMS ile gönderme: mesajı telefon gönderir, site göndermez ---------- */
+let yer = null;
+function yerCiz() {
+  $('yersonuc').hidden = !yer;
+  if (!yer) return;
+  const [a, b, hata, an] = yer, k = a ? a.toFixed(5) + ',' + b.toFixed(5) : '';
+  const saat = a ? new Date(an).toLocaleTimeString('tr', { hour: '2-digit', minute: '2-digit' }) : '';
+  $('yerkoor').innerHTML = a ? k.replace(',', ', ') + `<small>${t('yerhata', hata, saat)}</small>` : '';
+  $('yersms').href = 'sms:?&body=' + encodeURIComponent(a ? t('yermetin', k, hata, saat) : t('yermetinsiz'));
+}
+$('yerbul').onclick = () => {
+  const oldu = p => { yer = [p.coords.latitude, p.coords.longitude, Math.round(p.coords.accuracy), p.timestamp]; $('yermesaj').textContent = ''; yerCiz(); };
+  const olmadi = () => { yer = [0]; $('yermesaj').textContent = t('yeryok'); yerCiz(); };
+  if (!navigator.geolocation) { olmadi(); return; }
+  $('yermesaj').textContent = t('yerara'); yer = null; yerCiz();
+  // Önce hassas konum; gelmezse telefonun son 10 dakikada bildiği konum.
+  navigator.geolocation.getCurrentPosition(oldu, e => {
+    if (e.code === 1) { olmadi(); return; }
+    navigator.geolocation.getCurrentPosition(oldu, olmadi, { maximumAge: 600000, timeout: 10000 });
+  }, { enableHighAccuracy: true, timeout: 25000, maximumAge: 30000 });
+};
 
 /* ---------- Açılış ekranı: internet yokken ve yenilemede gösterilmez ---------- */
 if (!navigator.onLine || performance.getEntriesByType('navigation')[0]?.type === 'reload') $('acilis').remove();
