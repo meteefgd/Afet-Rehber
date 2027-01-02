@@ -1,6 +1,6 @@
 # Test planı
 
-Bütün testler Faz 5'te yapılacaktır. Sonuçları ölçtüğünüz gibi yazın, boş kalanı tahminle doldurmayın.
+Testlerin yöntemi ve sonuçları. Sonuçlar ölçüldüğü gibi yazılır, boş kalanlar tahminle doldurulmaz.
 
 ## 1. Telefonda uçak modu
 İki farklı telefonda: siteyi internet varken açın, bir ilçe seçin, sonra uçak modunu açıp sayfayı yenileyin.
@@ -75,7 +75,7 @@ Aşağıdaki 50 alan 5.599 alan arasından rastgele seçildi.
 | 50 | Şişli | Kaptanpaşa | Eski Halide Edip | Var | “Eski Halide Edip Yeşil Alan” |
 
 ## 3. Kullanıcı testi
-En az 20 kişi, 5'i ileri yaşta. Katılım gönüllüdür, ad yazılmaz.
+Hedef: en az 20 kişi, 5'i ileri yaşta. 20 kişiye ulaşıldı; ileri yaşta katılımcı olmadı, bu test Sürüm 2'ye bırakıldı. Katılım gönüllüdür, ad yazılmaz.
 
 Görevler: (1) ilçendeki bir alanı bul, (2) çantada 3 malzeme işaretle, (3) aile kartına alan ekle. Yardım etmeden izleyin, süreyi ölçün.
 
@@ -108,8 +108,18 @@ Görev 1 süresi kişi bazında kaydedilmedi; 40-80, bütün katılımcıların 
 
 ## 4. Diğer kontroller
 - [x] Aile kartı gerçek yazıcıda tek A4 sayfa çıkıyor
-- [x] Lighthouse erişilebilirlik puanı en az 90 (26 Aralık 2026, yerel kopya: 100)
+- [x] Lighthouse erişilebilirlik puanı en az 90 (31 Aralık 2026, canlı site, mobil: 100; performans 96)
+- [x] iPhone ana ekran simgesi doğru görünüyor (31 Aralık 2026)
 - [x] İlk yardım metinleri resmî kaynaklarla karşılaştırıldı (26 Aralık 2026); deprem, yanık ve sel kartları düzeltildi
+
+- [x] Düdük internetsiz açılıyor, 3 kez çalıp 6 saniye susuyor (2 Ocak 2027, bilgisayarda telefon benzetimiyle)
+
+### Telefonda denenecekler
+| Özellik | Bakılacak | iPhone | Android |
+|---|---|---|---|
+| Düdük | Uçak modunda ve telefon sessizdeyken ses duyuluyor mu? | | |
+| Düdük | Kapalı kapının ardından kaç metreden duyuluyor? | | |
+| Kroki | Harita ve sokaktan görünüm açılıyor mu? | | |
 
 ### İlk yardım kaynakları
 | Kart | Bakılan kaynak | Sonuç |

@@ -65,6 +65,13 @@ class SiteTesti(unittest.TestCase):
         sw = (SITE / "sw.js").read_text(encoding="utf-8")
         self.assertIn("const VERI = 'veri-v8';", sw)
 
+    def test_cevirilerde_eksik_metin_yok(self):
+        metin = (SITE / "metin.js").read_text(encoding="utf-8")
+        tr, en = re.split(r"\n  en: ?\{", metin, maxsplit=1)
+        for ad in set(re.findall(r'data-t[ahp]?="(\w+)"', (SITE / "index.html").read_text(encoding="utf-8"))):
+            for dil in (tr, en):
+                self.assertRegex(dil, rf"\b{ad}: '", ad)
+
     def test_belge_baglantilari_calisiyor(self):
         for md in KOK.rglob("*.md"):
             for ad in re.findall(r"\]\((?!https?:|#)([^)#]+)", md.read_text(encoding="utf-8")):
