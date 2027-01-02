@@ -95,28 +95,47 @@
 </section>
 
 <section id="s-kart" hidden>
-  <div class="ic kartduzen">
-    <form id="form" autocomplete="off">
-      <h1 data-t="kartbas">Aile acil durum kartı</h1>
+  <div class="ic">
+    <div class="kartust">
+      <h1 data-t="kartbas">Acil durum kartı</h1>
       <p data-t="kartalt">Yazdıkların kaydedilmez ve hiçbir yere gönderilmez. Sayfayı kapatınca silinir.</p>
-      <label><span data-t="kad">Aile / ad soyad</span><input id="k-ad"></label>
-      <label><span data-t="kkan">Kan grubu</span><select id="k-kan"><option value="" data-t="secin">Seçin</option><option>A Rh+</option><option>A Rh-</option><option>B Rh+</option><option>B Rh-</option><option>AB Rh+</option><option>AB Rh-</option><option>0 Rh+</option><option>0 Rh-</option></select></label>
-      <label><span data-t="kilac">Hastalık / düzenli ilaç</span><input id="k-ilac"></label>
-      <label><span data-t="kirtibat">Şehir dışı irtibat kişisi ve telefonu</span><input id="k-irtibat"></label>
-      <label><span data-t="kalan1">1. toplanma alanı</span><input id="k-alan1" data-tp="kalanornek"></label>
-      <label><span data-t="kalan2">2. toplanma alanı</span><input id="k-alan2"></label>
-      <label><span data-t="kalan3">3. toplanma alanı</span><input id="k-alan3"></label>
-      <details class="notlar">
-        <summary data-t="notbas">Not sayfası</summary>
-        <p data-t="notalt"></p>
-        <label><span data-t="nevrak"></span><input id="n-evrak" maxlength="120"></label>
-        <label><span data-t="nbakim"></span><input id="n-bakim" maxlength="120"></label>
-        <label><span data-t="nhaber"></span><input id="n-haber" maxlength="120"></label>
-        <label><span data-t="nnot"></span><textarea id="n-not" rows="4" maxlength="500"></textarea></label>
-      </details>
-      <button id="yazdir" class="ana" type="button" data-t="yazdir">Yazdır / PDF kaydet</button>
+    </div>
+    <form id="form" autocomplete="off">
+      <div class="kartduzen">
+        <div class="kutucuk">
+          <h2><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-4 3.7-6 7.5-6s6.7 2 7.5 6"/></svg><span data-t="kkisi"></span></h2>
+          <div class="alanlar2">
+            <label><span data-t="kad"></span><input id="k-ad"></label>
+            <label><span data-t="kkan"></span><select id="k-kan"><option value="" data-t="secin">Seçin</option><option>A Rh+</option><option>A Rh-</option><option>B Rh+</option><option>B Rh-</option><option>AB Rh+</option><option>AB Rh-</option><option>0 Rh+</option><option>0 Rh-</option></select></label>
+            <label class="genis"><span data-t="kilac"></span><input id="k-ilac"></label>
+            <label class="genis"><span data-t="kirtibat"></span><input id="k-irtibat"></label>
+          </div>
+        </div>
+        <div class="kutucuk">
+          <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-t="kalanbas"></span></h2>
+          <div class="alanlar2">
+            <label class="genis"><span data-t="kalan1"></span><input id="k-alan1" data-tp="kalanornek"></label>
+            <label class="genis"><span data-t="kalan2"></span><input id="k-alan2"></label>
+            <label class="genis"><span data-t="kalan3"></span><input id="k-alan3"></label>
+          </div>
+        </div>
+        <div class="kutucuk tam">
+          <h2><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-4L16.5 4.5a2.1 2.1 0 0 1 3 3L8 19z"/><path d="M14.5 6.5l3 3"/></svg><span data-t="notbas"></span></h2>
+          <div class="alanlar2">
+            <p class="genis" data-t="notalt"></p>
+            <label><span data-t="nevrak"></span><input id="n-evrak" maxlength="120"></label>
+            <label><span data-t="nbakim"></span><input id="n-bakim" maxlength="120"></label>
+            <label><span data-t="nhaber"></span><input id="n-haber" maxlength="120"></label>
+            <label><span data-t="nnot"></span><textarea id="n-not" rows="1" maxlength="500"></textarea></label>
+          </div>
+        </div>
+      </div>
+      <div class="bas">
+        <button id="yazdir" class="ana" type="button" data-t="yazdir">Yazdır / PDF kaydet</button>
+        <p data-t="basnot"></p>
+      </div>
     </form>
-    <div>
+    <div class="baski">
     <div id="onizleme" role="region" data-ta="onizleme">
       <div class="kbas"><b data-t="kartbas">Aile acil durum kartı</b><strong>112</strong></div>
       <dl>
