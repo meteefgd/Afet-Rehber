@@ -26,7 +26,7 @@ Faz 3 ilçe dosyaları.
 - [x] 18 madde, yüzde göstergesi, 6 kart.
 - **Bitti sayılır:** Yenileyince işaretler duruyor
 
-### 4.5 Aile kartı (1 saat, H3)
+### 4.5 Acil durum kartı (1 saat, H3)
 - [x] 3 alan, değiştirme paneli, yazdırma düzeni.
 - **Bitti sayılır:** PDF çıktısı tek A4
 
