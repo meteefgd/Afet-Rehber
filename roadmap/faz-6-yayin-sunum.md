@@ -37,18 +37,19 @@ Faz 5 çıkış kriteri.
 ### 6.12 Kroki (H4)
 - [x] Her alan için sokak haritası ve sokaktan görünüm bağlantısı ekle.
 - [x] Android telefonda dene.
-- [ ] iPhone'da dene.
+- [x] iPhone'da dene.
 - **Bitti sayılır:** İki telefonda açılıyor
 
 ### 6.13 Enkaz düdüğü (H4)
 - [x] İnternetsiz çalışan düdük ve depreme hazırlık listesi ekle.
 - [x] Android telefonda dene.
-- [ ] iPhone'da dene.
+- [x] iPhone'da dene.
 - **Bitti sayılır:** İki telefonda ses duyuluyor
 
 ### 6.14 Konumu yakınına SMS ile gönderme (H4)
 - [x] Konumu bulan ve hazır SMS açan düğmeyi ekle.
 - [x] Android telefonda dene.
+- [x] iPhone'da dene.
 - **Bitti sayılır:** SMS doğru konumla açılıyor
 
 ### 6.9 Sürüm yayını (H4)
@@ -59,7 +60,7 @@ Faz 5 çıkış kriteri.
 
 ### 6.5 Rapor son hali (0,5 saat, H4)
 - [x] 20 kişilik kullanıcı testinin sonuçlarını rapora işle.
-- [ ] Kalan test sonuçlarını ekle.
+- [x] Kalan test sonuçlarını ekle.
 - **Bitti sayılır:** “Yapılacak” yazan ölçütler güncel
 
 ### 6.6 Sunum: arayüz (1 saat, H4)

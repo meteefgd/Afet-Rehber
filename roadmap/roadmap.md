@@ -53,13 +53,14 @@ Tamamlanan işler depo kayıtlarına göre, kalan işler eşit sayıda dağıtı
 - [x] Canlı sitenin telefonda kontrolü (6.2)
 - [x] Hızlı arama (6.7) ve veri notu (6.8)
 - [x] Veritabanı belgesi (6.10) ve ekran görüntüleri (6.11)
-- [x] Kroki (6.12) ve enkaz düdüğü (6.13), Android telefonda denendi
+- [x] Kroki (6.12) ve enkaz düdüğü (6.13), Android ve iPhone'da denendi
+- [x] Konumu yakınına SMS ile gönderme (6.14)
+- [x] Raporun son hali (6.5)
 - [x] Sürüm yayını (6.9)
 
 | Mete | Hamza |
 |---|---|
 | Sunum: veri ve mimari (6.3) | Sunum: arayüz (6.6) |
-| Kroki ve düdüğün iPhone'da denenmesi (6.12, 6.13) | Raporun son hali (6.5) |
 
 ## Çalışma kuralları
 - Çıkış kriteri sağlanmadan faz "bitti" sayılmaz.
