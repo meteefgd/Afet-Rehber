@@ -9,8 +9,8 @@ authors:
   - family-names: "Gündoğdu"
     given-names: "Mete"
     affiliation: "Bartın Üniversitesi"
-date-released: "2026-12-26"
-version: "1.0.0-beta"
+date-released: "2027-01-02"
+version: "1.0.0"
 license: MIT
 repository-code: "https://github.com/meteefgd/Afet-Rehber"
 url: "https://meteefgd.github.io/Afet-Rehber/"

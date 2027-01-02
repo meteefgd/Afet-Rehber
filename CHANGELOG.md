@@ -1,6 +1,6 @@
 # Değişiklikler
 
-## Yayımlanmadı
+## 1.0.0 (2 Ocak 2027)
 ### Eklendi
 - Bağlantı paylaşılınca sloganlı büyük görsel
 - Ana ekrandan açılınca sloganlı açılış ekranı; internet yokken gösterilmez
@@ -14,6 +14,7 @@
 - Menüde bölüm simgeleri; düdük ortada, kırmızı düğme
 - Mahalle veya ilçe adını yazarak hızlı arama
 - iPhone ana ekran simgesi; sayfanın üstünde iPhone ve Android için ana ekrana ekleme uyarısı
+- Düdük, kroki, konum, açılış ekranı ve kart çıktısının Android telefonda denenmesi
 - İki telefonda uçak modu testi ve 50 alanın e-Devlet karşılaştırması
 - 20 kişilik kullanıcı testi sonuçları ve ilk yardım kartlarının kaynak listesi
 - Kullanım kılavuzu ve makale düzeninde README, kaynakça ve branch düzeni
@@ -38,7 +39,7 @@
 - İlk prototip klasörü (`Afet-Rehber-Faz2/`); commit geçmişinde duruyor
 
 ### Kaldı
-- Düdüğün uçak modunda ve sessizde, krokinin gerçek telefonda denenmesi; sunum provası
+- Düdük ve krokinin iPhone'da denenmesi; sunum provası
 - İleri yaşta katılımcılarla test Sürüm 2'ye bırakıldı
 
 ## 1.0.0-beta (26 Aralık 2026)

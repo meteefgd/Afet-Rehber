@@ -122,7 +122,7 @@ Katılımcılar 18-28 yaşındadır ve hepsi memnun olduğunu belirtmiştir. Ala
 - 144 alan için karşılaştırılacak mahalle sınırı bulunamadı, 67 alan elle incelenmeyi bekliyor.
 - Kullanıcı testinde ileri yaşta katılımcı yoktur ve süreler kişi bazında kaydedilmemiştir.
 - Kroki internet ister; OpenStreetMap kuralları haritanın toplu indirilip saklanmasına izin vermez.
-- Düdük bir Android telefonda çalışmıştır; uçak modunda, telefon sessizdeyken ve iPhone'da henüz denenmemiştir. Kroki de gerçek telefonda denenmemiştir. Düdüğün enkaz altından ne kadar uzağa duyulacağı ölçülmemiştir; gerçek düdüğün yerini tutmaz.
+- Düdük (uçak modunda ve telefon sessizdeyken), kroki, konumla arama ve kartın PDF çıktısı bir Android telefonda çalışmıştır; düdük ve kroki iPhone'da henüz denenmemiştir. Düdüğün enkaz altından ne kadar uzağa duyulacağı ölçülmemiştir; gerçek düdüğün yerini tutmaz.
 - İlk yardım kartları genel bilgidir; eğitim veya tıbbi yardım yerine geçmez.
 
 ## Kullanım kılavuzu
