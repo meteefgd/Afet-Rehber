@@ -1,5 +1,9 @@
 # Değişiklikler
 
+## Yayımlanmadı
+- Düdük, kroki ve konum SMS'i iPhone'da denendi; rapor, test planı ve yol haritası güncellendi
+- Sunum dosyaları depodan kaldırıldı
+
 ## 1.1.0 (2 Ocak 2027)
 ### Eklendi
 - Düdük bölümünde konumu hazır SMS ile yakınına gönderme; internet gerekmez

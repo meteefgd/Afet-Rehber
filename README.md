@@ -117,14 +117,14 @@ Bir ilçe ilk açıldığında verisi cihaza kaydedilir; "Bütün İstanbul'u ka
 Katılımcılar 18-28 yaşındadır ve hepsi memnun olduğunu belirtmiştir. Alan bulma süresinin hedefi aşması, ilçe ve mahalle seçiminin kısaltılması gerektiğini gösterir. Bu nedenle testten sonra mahalle adıyla hızlı arama eklenmiştir; yeni sürümün süresi henüz ölçülmemiştir. Ayrıntılar: [test planı ve sonuçları](testler/test-plani.md).
 
 ## Sınırlılıklar
-- Konum SMS'i kullanıcının kendi telefonundan gider; 112'ye iletilmez. Kapalı yerde veya enkaz altında konum sapabilir ya da bulunamayabilir. Özellik bir Android telefonda çalışmıştır.
+- Konum SMS'i kullanıcının kendi telefonundan gider; 112'ye iletilmez. Kapalı yerde veya enkaz altında konum sapabilir ya da bulunamayabilir. Özellik Android telefonda ve iPhone'da çalışmıştır.
 - Kaynak liste, verinin alındığı resmî kurumu ve lisansı belirtmez. Bu nedenle bütün alanlar "doğrulanmadı" durumundadır.
 - Rastgele seçilen 50 alanın 11'i e-Devlet'te bulunamadı; listedeki bazı alanların adı veya yeri değişmiş olabilir. Kesin bilgi için e-Devlet kullanılmalıdır.
 - Koordinat denetimi yalnızca konumun tutarlı olduğunu gösterir; alanın bugün resmî toplanma alanı olduğunu kanıtlamaz.
 - 144 alan için karşılaştırılacak mahalle sınırı bulunamadı, 67 alan elle incelenmeyi bekliyor.
 - Kullanıcı testinde ileri yaşta katılımcı yoktur ve süreler kişi bazında kaydedilmemiştir.
 - Kroki internet ister; OpenStreetMap kuralları haritanın toplu indirilip saklanmasına izin vermez.
-- Düdük (uçak modunda ve telefon sessizdeyken), kroki, konumla arama ve kartın PDF çıktısı bir Android telefonda çalışmıştır; düdük ve kroki iPhone'da henüz denenmemiştir. Düdüğün enkaz altından ne kadar uzağa duyulacağı ölçülmemiştir; gerçek düdüğün yerini tutmaz.
+- Düdük (uçak modunda ve telefon sessizdeyken), kroki, konumla arama ve kartın PDF çıktısı bir Android telefonda çalışmıştır. Düdük, kroki ve konum SMS'i iPhone'da da çalışmıştır. Düdüğün enkaz altından ne kadar uzağa duyulacağı ölçülmemiştir; gerçek düdüğün yerini tutmaz.
 - İlk yardım kartları genel bilgidir; eğitim veya tıbbi yardım yerine geçmez.
 
 ## Kullanım kılavuzu
