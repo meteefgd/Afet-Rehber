@@ -114,6 +114,19 @@ Görev 1 süresi kişi bazında kaydedilmedi; 40-80, bütün katılımcıların 
 
 - [x] Düdük internetsiz açılıyor, 3 kez çalıp 6 saniye susuyor (2 Ocak 2027, bilgisayarda telefon benzetimiyle)
 
+### Senaryo simülasyonu (2 Ocak 2027)
+Bilgisayarda telefon benzetimiyle, yazılımla yapılmıştır. Gerçek kişiler katılmamıştır; kullanıcı testi yerine geçmez.
+
+| Senaryo | Sonuç | Çıkan düzeltme |
+|---|---|---|
+| Depremden önce hazırlık: alan bul, karta ekle, çanta, yazdır | Tamamlandı | - |
+| Deprem sonrası internet yok, site önceden açılmış | Kayıtlı ilçe ve ilk yardım açıldı; kayıtsız ilçe açılmadı | İnternet yokken ana ekran uyarısı gizlendi |
+| Enkaz altında düdük | 2 dokunuşla çaldı | - |
+| Yangın ve sel | Kart bulundu, sel kartı sayfanın altındaydı | "Ne oldu?" düğmeleri eklendi |
+| İngilizce ve konumla arama | En yakın alan 2 dokunuşla çıktı | - |
+| Büyük yazı, yüksek kontrast, yazım hatası | Yanlış yazımda öneri çıkmadı | Benzer ad önerisi eklendi |
+| Siteyi hiç açmamış kişi, internet yok | Açılmadı | Yok; site önceden bir kez açılmalı |
+
 ### Telefonda denenecekler
 | Özellik | Bakılacak | iPhone | Android |
 |---|---|---|---|
