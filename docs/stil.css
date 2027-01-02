@@ -23,7 +23,7 @@ body{margin:0;background:var(--zemin);color:var(--ink);font:1rem/1.5 system-ui,-
 .ic{max-width:1120px;margin:auto;padding:0 16px}
 h1{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.1;margin:24px 0 8px}
 h2{font-size:1.15rem;margin:0 0 6px}
-.slogan{margin:20px 0 -14px;font-weight:700;color:var(--yesil)}
+.slogan{margin:0;padding:16px 0 12px;background:var(--koyu);color:#fff;font-size:clamp(1.35rem,6vw,2.5rem);font-weight:800;line-height:1.15;text-wrap:balance}.slogan .ic{display:block}.slogan b{display:inline-block;color:var(--nokta)}
 a{color:inherit}
 button,select,input,textarea,.dugme{font:inherit;min-height:44px;border-radius:8px;border:1px solid var(--cizgi);background:var(--bg);color:var(--ink);padding:8px 14px}
 button,.dugme{cursor:pointer;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
