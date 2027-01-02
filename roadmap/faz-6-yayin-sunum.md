@@ -36,16 +36,18 @@ Faz 5 çıkış kriteri.
 
 ### 6.12 Kroki (H4)
 - [x] Her alan için sokak haritası ve sokaktan görünüm bağlantısı ekle.
-- [ ] Gerçek telefonda dene.
+- [x] Android telefonda dene.
+- [ ] iPhone'da dene.
 - **Bitti sayılır:** İki telefonda açılıyor
 
 ### 6.13 Enkaz düdüğü (H4)
 - [x] İnternetsiz çalışan düdük ve depreme hazırlık listesi ekle.
-- [ ] Gerçek telefonda dene.
+- [x] Android telefonda dene.
+- [ ] iPhone'da dene.
 - **Bitti sayılır:** İki telefonda ses duyuluyor
 
 ### 6.9 Sürüm yayını (H4)
-- [ ] v1.0.0 sürümünü yayımla.
+- [x] v1.0.0 sürümünü yayımla.
 - **Bitti sayılır:** Sürüm GitHub'da görünüyor
 
 ## Hamza görevleri (1,5 saat)
