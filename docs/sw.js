@@ -1,5 +1,5 @@
 // Çevrimdışı çalışma. Dosyalar değişince SURUM'u artırın.
-const SURUM = 'v20';
+const SURUM = 'v21';
 const KABUK = 'kabuk-' + SURUM;
 // Bu adı değiştirmeyin: değişirse kullanıcıların indirdiği ilçeler silinir.
 const VERI = 'veri-v8';

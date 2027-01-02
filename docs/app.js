@@ -162,7 +162,8 @@ let adlar = [];
 const sade = s => kucuk(s).replace(/ı/g, 'i').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
 function adlariKur(m) {
   adlar = Object.entries(m).flatMap(([i, L]) => [{ i, m: '', n: dizin.find(x => x.county_name === i).count, s: sade(i), t: sade(i) },
-    ...Object.entries(L).map(([a, n]) => ({ i, m: a, n, s: sade(a), t: sade(a + ' ' + i) }))]);
+    ...Object.entries(L).map(([a, n]) => ({ i, m: a, n, s: sade(a), t: sade(a + ' ' + i) }))])
+    .concat(Object.entries(SEMT).map(([g, i]) => ({ i, m: '', g, n: dizin.find(x => x.county_name === i).count, s: sade(g), t: sade(g + ' ' + i) })));
   $('hizli').disabled = false;
 }
 /* İki ad arasındaki harf farkı: tek harf hatasında (uskudarr) yine öneri çıksın diye. */
@@ -173,9 +174,9 @@ function harfFarki(a, b) {
 }
 function oner() {
   const q = sade($('hizli').value), k = q.split(' ');
-  const puan = x => (x.s === q ? 0 : x.s.startsWith(q) ? 2 : x.s.includes(' ' + q) ? 4 : 6) + (x.m ? 1 : 0);
+  const puan = x => (x.s === q ? 0 : x.s.startsWith(q) ? 2 : x.s.includes(' ' + q) ? 4 : 6) + (x.m || x.g ? 1 : 0);
   const hepsi = q.length < 2 ? [] : adlar.filter(x => k.every(p => (' ' + x.t).includes(' ' + p))).sort((x, y) => puan(x) - puan(y) || x.s.localeCompare(y.s) || x.i.localeCompare(y.i, 'tr')), yakin = hepsi.length || q.length < 4 ? [] : adlar.filter(x => Math.abs(x.s.length - q.length) < 3 && harfFarki(x.s, q) <= (q.length > 6 ? 2 : 1)).sort((x, y) => harfFarki(x.s, q) - harfFarki(y.s, q) || !!x.m - !!y.m).slice(0, 4), s = hepsi.length ? hepsi.slice(0, 8) : yakin;
-  $('oneri').innerHTML = (yakin.length ? `<li>${t('hizlibenzer')}</li>` : '') + s.map(x => `<li><button type="button" data-i="${esc(x.i)}" data-m="${esc(x.m)}">${esc(x.m || x.i)} <span>${x.m ? t('onerimah', esc(x.i), x.n) : t('oneriilce', x.n)}</span></button></li>`).join('') + (hepsi.length > 8 ? `<li>${t('hizlicok')}</li>` : '')
+  $('oneri').innerHTML = (yakin.length ? `<li>${t('hizlibenzer')}</li>` : '') + s.map(x => `<li><button type="button" data-i="${esc(x.i)}" data-m="${esc(x.m)}">${esc(x.g || x.m || x.i)} <span>${x.g ? t('onerisemt', esc(x.i), x.n) : x.m ? t('onerimah', esc(x.i), x.n) : t('oneriilce', x.n)}</span></button></li>`).join('') + (hepsi.length > 8 ? `<li>${t('hizlicok')}</li>` : '')
     || (q.length < 2 ? '' : `<li>${t('hizliyok')}</li>`);
   $('oneri').hidden = q.length < 2;
   $('hizlisay').textContent = s.length ? t('hizlisay', s.length) : '';
