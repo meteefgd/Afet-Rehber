@@ -92,7 +92,7 @@ const kart = (a, m) => `<article class="alan${a.area_id === secili ? ' secili' :
   <p>${t('koordinat')}: ${+a.latitude}, ${+a.longitude}</p>
   <div><a class="dugme" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${+a.latitude},${+a.longitude}">${t('haritadaac')}</a>
   <button type="button" data-kart="${+a.area_id}">${t('kartaekle')}</button>
-  <button type="button" data-kroki="${+a.area_id}" aria-expanded="false">${t('kroki')}</button></div></article>`;
+  <button type="button" data-kroki="${+a.area_id}" aria-expanded="false" class="krokid">${t('kroki')}</button></div></article>`;
 
 /* ---------- Kroki: sokak haritası yalnızca istenince OpenStreetMap'ten gelir ---------- */
 const KAROLAR = (z, x, y) => `https://tile.openstreetmap.org/${z}/${x}/${y}.png`;
@@ -311,7 +311,10 @@ function yardimCiz() {
 }
 
 /* ---------- Acil kart ---------- */
-function onizle() { document.querySelectorAll('[data-k]').forEach(d => { d.textContent = $(d.dataset.k).value; }); }
+function onizle() {
+  document.querySelectorAll('[data-k]').forEach(d => { d.textContent = $(d.dataset.k).value; });
+  $('notsayfa').hidden = !['n-evrak', 'n-bakim', 'n-haber', 'n-not'].some(x => $(x).value.trim());
+}
 $('form').oninput = onizle;
 $('form').onsubmit = e => e.preventDefault();
 $('yazdir').onclick = () => print();

@@ -23,14 +23,14 @@ body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 system-ui,-app
 h1{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.1;margin:24px 0 8px}
 h2{font-size:1.15rem;margin:0 0 6px}
 a{color:inherit}
-button,select,input,.dugme{font:inherit;min-height:44px;border-radius:8px;border:1px solid var(--cizgi);background:var(--bg);color:var(--ink);padding:8px 14px}
+button,select,input,textarea,.dugme{font:inherit;min-height:44px;border-radius:8px;border:1px solid var(--cizgi);background:var(--bg);color:var(--ink);padding:8px 14px}
 button,.dugme{cursor:pointer;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
-select,input{width:100%;font-weight:400;font-size:max(1rem,16px)}
+select,input,textarea{width:100%;font-weight:400;font-size:max(1rem,16px)}
 :focus-visible{outline:3px solid #2f7bff;outline-offset:2px}
 .ana{background:var(--dugme);border-color:var(--dugme);color:var(--dugmeyazi)}
 #mod{gap:6px}#mod svg{width:18px;height:18px;flex:none}
 label{display:block;font-weight:600;font-size:.92rem}
-label input,label select{margin-top:4px}
+label input,label select,label textarea{margin-top:4px}
 
 header{background:var(--koyu);color:#fff}
 header .ic{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding-block:8px}
@@ -93,6 +93,8 @@ nav .dd[aria-current]{border-color:var(--uyari)}
 #liste h2{scroll-margin-top:16px}
 .alan div{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:6px}
 .alan .dugme,.alan button{flex:1 1 auto;padding-inline:10px;font-size:.92rem}
+.alan .krokid{flex-basis:100%;gap:8px;border-color:var(--eylem);color:var(--eylem)}
+.krokid::before{content:"";width:20px;height:20px;background:currentColor;mask:var(--harita) center/contain no-repeat;-webkit-mask:var(--harita) center/contain no-repeat;--harita:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15M15 6v15'/%3E%3C/svg%3E")}
 .alan .dugme{background:var(--koyu);color:#fff;border-color:var(--koyu)}
 .kutu{background:var(--yuz);border:1px solid var(--cizgi);border-radius:10px;padding:16px;margin:32px 0}
 .kutu p{margin:0 0 12px}
@@ -140,6 +142,12 @@ legend{font-weight:700;padding:0 6px}
 form{display:grid;gap:12px}form p,form h1{margin-bottom:0}
 @media(min-width:860px){.kartduzen{grid-template-columns:2fr 3fr}#onizleme{margin-top:24px}}
 #onizleme{border:3px solid var(--kirmizi);border-radius:12px;overflow:hidden;background:#fff;color:#000}
+.notlar{border:1px solid var(--cizgi);border-radius:10px;padding:0 14px}
+.notlar[open]{padding-bottom:14px}.notlar summary{min-height:48px;display:flex;align-items:center;font-weight:700;cursor:pointer}
+.notlar summary::before{content:"+";width:1.4em;font-size:1.2em}.notlar[open] summary::before{content:"–"}
+.notlar p{margin:0 0 10px;color:var(--soluk)}.notlar label+label{margin-top:12px}textarea{resize:vertical}
+#notsayfa{border:2px solid #444;border-radius:12px;background:#fff;color:#000;margin-top:20px;padding:16px 0 4px}
+#notsayfa h2,#notsayfa p{margin:0;padding:0 18px 8px}#notsayfa dd{white-space:pre-wrap}[data-mod=gece] #notsayfa{filter:brightness(.82)}
 .kbas{background:var(--kirmizi);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:12px 18px;font-size:1.3rem}
 .kbas strong{font-size:2rem;line-height:1}
 dl{margin:0;padding:8px 18px}
@@ -174,6 +182,7 @@ dialog button[aria-pressed=true]{outline:3px solid var(--eylem);outline-offset:-
   #s-kart{display:block!important}
   .kartduzen{display:block;padding:0;margin:0}
   #onizleme{margin:0;break-inside:avoid;filter:none!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  #notsayfa{break-before:page;margin:0;filter:none!important}
   dd{font-size:1.4rem}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}

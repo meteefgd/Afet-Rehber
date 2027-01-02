@@ -106,8 +106,17 @@
       <label><span data-t="kalan1">1. toplanma alanı</span><input id="k-alan1" data-tp="kalanornek"></label>
       <label><span data-t="kalan2">2. toplanma alanı</span><input id="k-alan2"></label>
       <label><span data-t="kalan3">3. toplanma alanı</span><input id="k-alan3"></label>
+      <details class="notlar">
+        <summary data-t="notbas">Not sayfası</summary>
+        <p data-t="notalt"></p>
+        <label><span data-t="nevrak"></span><input id="n-evrak" maxlength="120"></label>
+        <label><span data-t="nbakim"></span><input id="n-bakim" maxlength="120"></label>
+        <label><span data-t="nhaber"></span><input id="n-haber" maxlength="120"></label>
+        <label><span data-t="nnot"></span><textarea id="n-not" rows="4" maxlength="500"></textarea></label>
+      </details>
       <button id="yazdir" class="ana" type="button" data-t="yazdir">Yazdır / PDF kaydet</button>
     </form>
+    <div>
     <div id="onizleme" role="region" data-ta="onizleme">
       <div class="kbas"><b data-t="kartbas">Aile acil durum kartı</b><strong>112</strong></div>
       <dl>
@@ -120,6 +129,18 @@
         <dt data-t="kirtibat">Şehir dışı irtibat</dt><dd data-k="k-irtibat"></dd>
       </dl>
       <p data-th="kartnot">Acil çağrı: <b>112</b> · Doğal gaz acil: <b>187</b><br>Hatları meşgul etmemek için arama yerine SMS kullanın.</p>
+    </div>
+    <div id="notsayfa" role="region" aria-labelledby="notbaslik" hidden>
+      <h2 id="notbaslik" data-t="notbas"></h2>
+      <p><b data-t="notuyari"></b></p>
+        <dl>
+          <dt data-t="nevrak"></dt><dd data-k="n-evrak"></dd>
+          <dt data-t="nbakim"></dt><dd data-k="n-bakim"></dd>
+          <dt data-t="nhaber"></dt><dd data-k="n-haber"></dd>
+          <dt data-t="nnot"></dt><dd data-k="n-not"></dd>
+        </dl>
+      <p data-t="notvasiyet"></p>
+    </div>
     </div>
   </div>
 </section>
