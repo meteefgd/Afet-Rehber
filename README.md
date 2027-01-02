@@ -6,7 +6,7 @@
 
 Hamza Uludağ, Mete Gündoğdu · Bartın Üniversitesi, Gönüllülük Çalışmaları dersi · Aralık 2026
 
-**[Siteyi aç](https://meteefgd.github.io/Afet-Rehber/)** · [Proje raporu (PDF)](rapor/AFET-REHBER_Proje_Raporu.pdf) · [Yol haritası](roadmap/roadmap.md) · [Test sonuçları](testler/test-plani.md) · [Veritabanı tasarımı](veritabani/README.md) · [Değişiklikler](CHANGELOG.md)
+**[Siteyi aç](https://meteefgd.github.io/Afet-Rehber/)** · [Proje raporu (PDF)](rapor/AFET-REHBER_Proje_Raporu.pdf) · [Yol haritası](roadmap/roadmap.md) · [Test sonuçları](testler/test-plani.md) · [Veritabanı tasarımı](veritabani/README.md) · [Veri karşılıkları](veritabani/alan-karsiliklari.md) · [Değişiklikler](CHANGELOG.md)
 
 > Bu bir öğrenci projesidir; AFAD'ın, belediyenin veya başka bir kurumun resmî sitesi değildir. Acil durumda 112'yi arayın. Güncel toplanma alanınızı [e-Devlet'ten](https://www.turkiye.gov.tr/afet-ve-acil-durum-yonetimi-acil-toplanma-alani-sorgulama) kontrol edin.
 
@@ -40,11 +40,15 @@ Hedef kitle: İstanbul'da yaşayan aileler, ilçeye yeni taşınan öğrenciler,
 
 ## Özellikler
 
-| Toplanma alanları | Afet çantası | Aile kartı |
+| Toplanma alanları | Afet çantası | İlk yardım |
 |---|---|---|
-| ![Kadıköy toplanma alanları](gorseller/alan.png) | ![Afet çantası listesi](gorseller/canta.png) | ![Aile acil durum kartı](gorseller/kart.png) |
+| ![Kadıköy toplanma alanları](gorseller/alan.png) | ![Afet çantası listesi](gorseller/canta.png) | ![İlk yardım kartları](gorseller/ilk-yardim.png) |
 
-- **Alan arama:** İlçe, mahalle ve ada göre arama; konuma kuş uçuşu en yakın 5 alan.
+| Aile kartı |
+|---|
+| ![Aile acil durum kartı](gorseller/kart.png) |
+
+- **Alan arama:** Mahalle veya ilçe adını yazarak hızlı arama; ilçe, mahalle ve ada göre süzme; konuma kuş uçuşu en yakın 5 alan.
 - **İnternetsiz harita:** Harita sunucusu kullanmayan nokta haritası.
 - **Afet çantası:** 18 malzeme, işaretler cihazda saklanır.
 - **İlk yardım ve afet anı:** Deprem, yangın, kanama, yanık, kırık ve sel için 6 kart.
@@ -88,13 +92,13 @@ Bir ilçe ilk açıldığında verisi cihaza kaydedilir; "Bütün İstanbul'u ka
 | Konum tutarlılığı | En az %95 | %96,2 | Sağlandı |
 | İlk açılış ve bir ilçe | En çok 500 KB | Yaklaşık 311 KB | Sağlandı |
 | Metin kontrastı | En az 4,5:1 (W3C, 2025) | En düşük 5,7:1 | Sağlandı |
-| Lighthouse erişilebilirlik | En az 90 | 100 (yerel kopya) | Sağlandı |
+| Lighthouse erişilebilirlik | En az 90 | 100 (canlı site, mobil, 31 Aralık 2026) | Sağlandı |
 | Görevleri tamamlama | - | 20 kişinin 20'si | Tamamlandı |
 | Alan bulma süresi | 20 kişinin 18'i en çok 15 saniye | 40-80 saniye | **Sağlanmadı** |
 | İki telefonda uçak modu | Dört bölüm açılır | iPhone ve Android'de açıldı | Sağlandı |
 | e-Devlet ile uyum | 50 alanın en az 45'i | 39'u bulundu (%78) | **Sağlanmadı** |
 
-Katılımcılar 18-28 yaşındadır ve hepsi memnun olduğunu belirtmiştir. Alan bulma süresinin hedefi aşması, ilçe ve mahalle seçiminin kısaltılması gerektiğini gösterir; bu iş Sürüm 2 listesine eklenmiştir. Ayrıntılar: [test planı ve sonuçları](testler/test-plani.md).
+Katılımcılar 18-28 yaşındadır ve hepsi memnun olduğunu belirtmiştir. Alan bulma süresinin hedefi aşması, ilçe ve mahalle seçiminin kısaltılması gerektiğini gösterir. Bu nedenle testten sonra mahalle adıyla hızlı arama eklenmiştir; yeni sürümün süresi henüz ölçülmemiştir. Ayrıntılar: [test planı ve sonuçları](testler/test-plani.md).
 
 ## Sınırlılıklar
 - Kaynak liste, verinin alındığı resmî kurumu ve lisansı belirtmez. Bu nedenle bütün alanlar "doğrulanmadı" durumundadır.
@@ -111,7 +115,7 @@ Teknik bilgi, kurulum veya üyelik gerekmez. Telefonda ve bilgisayarda aynı adr
 
 ### 1. Toplanma alanını bul
 1. Siteyi aç. **Alanlar** bölümü kendiliğinden gelir.
-2. **İlçe** listesinden ilçeni seç. İstersen mahalleni de seç.
+2. **Mahalleni ya da ilçeni yaz** kutusuna adı yaz ve çıkan öneriye dokun. Türkçe harf kullanman gerekmez. İstersen ilçeyi listeden de seçebilirsin.
 3. Ya da **Konumuma en yakın** düğmesine bas ve konum iznini ver. Sana en yakın 5 alan listelenir.
 4. Yol tarifi için alanın altındaki **Haritada aç** düğmesine bas.
 
