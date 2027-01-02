@@ -2,8 +2,9 @@
 
 ## Yayımlanmadı
 ### Eklendi
+- Slogan: "Afetten önce bil, afette bul." Bağlantı paylaşılınca başlık ve açıklama görünüyor
 - İlk yardımda "Ne oldu?" düğmeleri: doğru karta tek dokunuş
-- Aramada yazım hatasına öneri (uskudarr → Üsküdar)
+- Aramada yazım hatasına öneri (uskudarr → Üsküdar) ve bilinen semtler (Taksim, Moda, Sultanahmet)
 - Acil karta isteğe bağlı not sayfası; doldurulursa ikinci sayfaya yazdırılır
 - Kroki düğmesinde harita simgesi
 - Enkaz düdüğü: internetsiz, 3 kez çalıp 6 saniye susan yardım sesi; depreme hazırlık listesi
