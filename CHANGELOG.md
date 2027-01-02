@@ -1,6 +1,9 @@
 # Değişiklikler
 
 ## Yayımlanmadı
+### Eklendi
+- Düdük bölümünde konumu hazır SMS ile yakınına gönderme; internet gerekmez
+
 ### Düzeltildi
 - Site güncellenince aynı adresteki başka sitelerin çevrimdışı kayıtları artık silinmiyor
 

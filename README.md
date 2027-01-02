@@ -55,6 +55,7 @@ Hedef kitle: İstanbul'da yaşayan aileler, ilçeye yeni taşınan öğrenciler,
 - **İnternetsiz harita:** Harita sunucusu kullanmayan nokta haritası.
 - **Kroki:** Her alan için sokak adlarını gösteren kuş bakışı harita (OpenStreetMap) ve sokaktan görünüm bağlantısı. İnternet yokken en yakın diğer alanlara göre yön ve uzaklık.
 - **Enkaz düdüğü:** İnternetsiz çalışır, 3 kez çalıp 6 saniye susar, ekranı yakıp söndürür. Yanında enkaz altı ve depreme hazırlık önerileri vardır.
+- **Konumu yakınına gönderme:** Konumu bulur, yazılı hazır bir SMS açar; kişiyi kullanıcı seçip gönderir. İnternet gerekmez, telefonun çekmesi yeter. Koordinat ekranda da yazar, 112 aranınca okunabilir.
 - **Afet çantası:** 18 malzeme, işaretler cihazda saklanır.
 - **İlk yardım ve afet anı:** Deprem, yangın, kanama, yanık, kırık ve sel için 6 kart; "Ne oldu?" düğmeleriyle doğru karta tek dokunuş.
 - **Acil durum kartı:** En çok 3 toplanma alanı, tek A4 sayfa çıktı. İsteğe bağlı not sayfası ikinci sayfaya yazdırılır.
@@ -116,6 +117,7 @@ Bir ilçe ilk açıldığında verisi cihaza kaydedilir; "Bütün İstanbul'u ka
 Katılımcılar 18-28 yaşındadır ve hepsi memnun olduğunu belirtmiştir. Alan bulma süresinin hedefi aşması, ilçe ve mahalle seçiminin kısaltılması gerektiğini gösterir. Bu nedenle testten sonra mahalle adıyla hızlı arama eklenmiştir; yeni sürümün süresi henüz ölçülmemiştir. Ayrıntılar: [test planı ve sonuçları](testler/test-plani.md).
 
 ## Sınırlılıklar
+- Konum SMS'i kullanıcının kendi telefonundan gider; 112'ye iletilmez. Kapalı yerde veya enkaz altında konum sapabilir ya da bulunamayabilir. Özellik bir Android telefonda çalışmıştır.
 - Kaynak liste, verinin alındığı resmî kurumu ve lisansı belirtmez. Bu nedenle bütün alanlar "doğrulanmadı" durumundadır.
 - Rastgele seçilen 50 alanın 11'i e-Devlet'te bulunamadı; listedeki bazı alanların adı veya yeri değişmiş olabilir. Kesin bilgi için e-Devlet kullanılmalıdır.
 - Koordinat denetimi yalnızca konumun tutarlı olduğunu gösterir; alanın bugün resmî toplanma alanı olduğunu kanıtlamaz.
@@ -158,6 +160,8 @@ Yazdıkların kaydedilmez, sayfayı kapatınca silinir. Bu yüzden kartı kapatm
 
 ### 5. Enkaz düdüğü
 **Düdük** bölümünü aç, telefonun sesini sonuna kadar aç ve **Düdüğü çal**'a bas. Susunca sana seslenen var mı dinle. Şarjın bitmemesi için sürekli çalma.
+
+Telefonun çekiyorsa aynı bölümde **Konumumu bul**'a, sonra **SMS'i aç**'a bas; kişiyi seçip gönder. Bu mesaj 112'ye gitmez, hayati tehlikede önce 112'yi ara.
 
 ### Üstteki düğmeler
 
