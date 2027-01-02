@@ -5,15 +5,16 @@
 --dugme:light-dark(#04724d,#1f5c47);--dugmeyazi:light-dark(#fff,#e1eee8);--koyu:light-dark(#101c33,#0b0f17);--eylem:light-dark(#04724d,#7fc4a8);--eylemyazi:light-dark(#fff,#2b1212);--nokta:#3ddc97;
 --kirmizi:light-dark(#c81e1e,#a02d2d);--uyari:light-dark(#c81e1e,#eba9a5);--yesil:light-dark(#04724d,#8cc7b0)}
 :root{--zemin:light-dark(var(--yuz),var(--bg));--panel:light-dark(var(--bg),var(--yuz));--kenar:light-dark(#dbe1e8,#303949);--golge:0 1px 2px #0b122012,0 4px 14px #0b12200a;--uyarizemin:light-dark(#fdeeee,#3a2326)}
-:root[data-renk=mavi]{--dugme:light-dark(#2a678f,#2b5b7a);--dugmeyazi:light-dark(#fff,#e2edf4);--koyu:light-dark(#2c5672,#12222d);--eylem:light-dark(#2a678f,#93c1de);--eylemyazi:light-dark(#fff,#0d2230)}
-:root[data-renk=yesil]{--dugme:light-dark(#3b6b5a,#335c4c);--dugmeyazi:light-dark(#fff,#e1eee8);--bg:light-dark(#fff,#131916);--yuz:light-dark(#eef2ee,#1c2420);--cizgi:light-dark(#87958c,#4a5a52);--koyu:light-dark(#38594d,#14211c);--eylem:light-dark(#3b6b5a,#a2ccbb);--eylemyazi:light-dark(#fff,#10241c)}
-:root[data-renk=gri]{--dugme:light-dark(#4b535c,#474e57);--dugmeyazi:light-dark(#fff,#e6e8eb);--bg:light-dark(#fff,#151618);--yuz:light-dark(#f0f0f1,#1f2123);--ink:light-dark(#141517,#cfd1d4);--soluk:light-dark(#43464b,#a3a6ab);--cizgi:light-dark(#8e9196,#54575c);--koyu:light-dark(#3d4146,#141516);--eylem:light-dark(#4b535c,#c5cbd2);--eylemyazi:light-dark(#fff,#1b1e21)}
+:root[data-renk=mavi]{--dugme:light-dark(#1b6597,#2b5b7a);--dugmeyazi:light-dark(#fff,#e2edf4);--bg:light-dark(#fff,#0d1821);--yuz:light-dark(#e2eef7,#152735);--cizgi:light-dark(#7d93a5,#47607a);--koyu:light-dark(#16557f,#102a3d);--eylem:light-dark(#1b6597,#93c1de);--eylemyazi:light-dark(#fff,#0d2230)}
+:root[data-renk=yesil]{--dugme:light-dark(#22704c,#335c4c);--dugmeyazi:light-dark(#fff,#e1eee8);--bg:light-dark(#fff,#0f1a14);--yuz:light-dark(#e2f1e7,#192b21);--cizgi:light-dark(#7c9486,#48624f);--koyu:light-dark(#1f5f41,#123324);--eylem:light-dark(#22704c,#a2ccbb);--eylemyazi:light-dark(#fff,#10241c)}
+:root[data-renk=gri]{--dugme:light-dark(#4b535c,#474e57);--dugmeyazi:light-dark(#fff,#e6e8eb);--bg:light-dark(#fff,#151618);--yuz:light-dark(#e9e9ea,#222427);--ink:light-dark(#141517,#cfd1d4);--soluk:light-dark(#43464b,#a3a6ab);--cizgi:light-dark(#8e9196,#54575c);--koyu:light-dark(#3d4146,#141516);--eylem:light-dark(#4b535c,#c5cbd2);--eylemyazi:light-dark(#fff,#1b1e21)}
 :root[data-mod=gece]{color-scheme:dark;--nokta:#5fb892}
 [data-mod=gece] header,[data-mod=gece] footer,[data-mod=gece] .harita,[data-mod=gece] .alan .dugme{color:#d5dae2}
 [data-mod=gece] .alan .dugme{background:var(--yuz);border-color:var(--cizgi)}
 [data-mod=gece] .ayar button:not([aria-pressed=true]){color:#d5dae2}
 ::placeholder{color:var(--soluk);opacity:1}
-:root.hc{--kenar:var(--cizgi);--golge:none;--uyarizemin:var(--bg);--bg:light-dark(#fff,#000);--yuz:light-dark(#fff,#000);--ink:light-dark(#000,#fff);--soluk:light-dark(#000,#fff);--cizgi:light-dark(#000,#fff);--koyu:light-dark(#0b1526,#000);--uyari:light-dark(#8a0000,#ffb8b0)}
+:root:root.hc{--kenar:var(--cizgi);--golge:none;--uyarizemin:var(--bg);--bg:light-dark(#fff,#000);--yuz:light-dark(#fff,#000);--ink:light-dark(#000,#fff);--soluk:light-dark(#000,#fff);--cizgi:light-dark(#000,#fff);--koyu:#000;--dugme:light-dark(#000,#ffe600);--dugmeyazi:light-dark(#fff,#000);--eylem:light-dark(#000,#ffe600);--eylemyazi:light-dark(#fff,#000);--yesil:light-dark(#000,#ffe600);--nokta:#ffe600;--kirmizi:light-dark(#9b0000,#b30000);--uyari:light-dark(#8a0000,#ffb8b0)}
+.hc body{font-weight:500}.hc :is(button,select,input,textarea,.dugme,.alan,.kutu,.yk,.kutucuk,.duduk,fieldset){border-width:2px}
 html{font-size:100%;scroll-padding-top:120px}
 html.buyuk{font-size:125%}
 *{box-sizing:border-box;min-width:0}
@@ -170,6 +171,9 @@ footer [open] summary::before{content:"–"}
 footer details p,footer details ul{margin:0 0 12px 1.6em;max-width:72ch}footer li{margin:4px 0}
 dialog{border:0;border-radius:14px;padding:20px;width:min(480px,calc(100vw - 32px));background:var(--bg);color:var(--ink)}
 dialog::backdrop{background:#000a}
+/* Renk penceresi altta durur, arkası kararmaz: seçilen renk hemen görünür. */
+#gorunum{margin:auto auto 16px;border:1px solid var(--cizgi);box-shadow:0 8px 40px #0006}#gorunum::backdrop{background:transparent}
+#gorunum p{margin:0 0 12px;color:var(--soluk)}
 dialog h2{font-size:1.3rem}dialog p{margin:0 0 12px}
 dialog button{width:100%;margin-top:8px}
 .renkler{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
@@ -191,3 +195,7 @@ dialog button[aria-pressed=true]{outline:3px solid var(--eylem);outline-offset:-
   dd{font-size:1.4rem}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+.hizlisec{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}.hizlisec button{flex:1 1 28%;background:var(--panel)}
+@media(min-width:760px){.hizlisec button{flex:1 1 0}}
+.yk{scroll-margin-top:80px}.yk:focus{outline:3px solid var(--eylem)}@media(max-width:759px){.yk{scroll-margin-top:12px}}
+.renkler button{padding-inline:10px}html.buyuk .renkler{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}

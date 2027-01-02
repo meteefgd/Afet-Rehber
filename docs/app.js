@@ -44,26 +44,26 @@ addEventListener('hashchange', bolumAc);
 [['buyuk', 'buyuk'], ['kontrast', 'hc']].forEach(([id, sinif]) => {
   const uygula = v => { document.documentElement.classList.toggle(sinif, v); $(id).setAttribute('aria-pressed', v); };
   uygula(oku('ar2-' + id, false));
-  $(id).onclick = () => { const v = $(id).getAttribute('aria-pressed') !== 'true'; uygula(v); yaz('ar2-' + id, v); ciz(); };
+  $(id).onclick = () => { const v = $(id).getAttribute('aria-pressed') !== 'true'; uygula(v); yaz('ar2-' + id, v); gorunum(); };
 });
-const RENK = { lacivert: '#101c33', mavi: '#2c5672', yesil: '#38594d', gri: '#3d4146' };
+const RENK = { lacivert: '#101c33', mavi: '#16557f', yesil: '#1f5f41', gri: '#3d4146' };
 let mod = oku('ar2-mod', 'gunduz') === 'gece' ? 'gece' : 'gunduz', renk = oku('ar2-renk', 'lacivert');
 if (!(renk in RENK)) renk = 'lacivert';
 function gorunum() {
-  const k = document.documentElement;
+  const k = document.documentElement, hc = k.classList.contains('hc');
   k.dataset.mod = mod; k.dataset.renk = renk;
   const gece = mod === 'gece';
   $('mod').innerHTML = (gece
     ? '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6 19 19M19 5l-1.4 1.4M6.4 17.6 5 19"/></svg>'
     : '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>') + t(gece ? 'gunduz' : 'gece');
   $('mod').setAttribute('aria-label', t(gece ? 'gunduzegec' : 'geceyegec'));
-  document.querySelector('meta[name=theme-color]').content = RENK[renk];
-  $('renkler').innerHTML = Object.entries(RENK).map(([a, r]) => `<button type="button" data-r="${a}" aria-pressed="${a === renk}"><i style="background:${r}"></i>${t(a)}</button>`).join('');
+  document.querySelector('meta[name=theme-color]').content = hc ? '#000000' : RENK[renk];
+  $('renkler').innerHTML = Object.entries(RENK).map(([a, r]) => `<button type="button" data-r="${a}" aria-pressed="${a === renk && !hc}"><i style="background:${r}"></i>${t(a)}</button>`).join('');
   ciz();
 }
 $('mod').onclick = () => { mod = mod === 'gece' ? 'gunduz' : 'gece'; yaz('ar2-mod', mod); gorunum(); };
 $('renk').onclick = () => $('gorunum').showModal();
-$('renkler').onclick = e => { const b = e.target.closest('button'); if (b) { renk = b.dataset.r; yaz('ar2-renk', renk); gorunum(); $('renkler').querySelector(`[data-r=${renk}]`).focus(); } };
+$('renkler').onclick = e => { const b = e.target.closest('button'); if (b) { if (document.documentElement.classList.contains('hc')) $('kontrast').click(); renk = b.dataset.r; yaz('ar2-renk', renk); gorunum(); $('renkler').querySelector(`[data-r=${renk}]`).focus(); } };
 $('gorkapat').onclick = () => $('gorunum').close();
 $('gorunum').onclick = e => { if (e.target === e.currentTarget) e.currentTarget.close(); };
 function agDurumu() {
@@ -165,11 +165,17 @@ function adlariKur(m) {
     ...Object.entries(L).map(([a, n]) => ({ i, m: a, n, s: sade(a), t: sade(a + ' ' + i) }))]);
   $('hizli').disabled = false;
 }
+/* İki ad arasındaki harf farkı: tek harf hatasında (uskudarr) yine öneri çıksın diye. */
+function harfFarki(a, b) {
+  let o = [...Array(b.length + 1).keys()];
+  for (let i = 1; i <= a.length; i++) { const s = [i]; for (let j = 1; j <= b.length; j++) s[j] = Math.min(o[j] + 1, s[j - 1] + 1, o[j - 1] + (a[i - 1] !== b[j - 1])); o = s; }
+  return o[b.length];
+}
 function oner() {
   const q = sade($('hizli').value), k = q.split(' ');
   const puan = x => (x.s === q ? 0 : x.s.startsWith(q) ? 2 : x.s.includes(' ' + q) ? 4 : 6) + (x.m ? 1 : 0);
-  const hepsi = q.length < 2 ? [] : adlar.filter(x => k.every(p => (' ' + x.t).includes(' ' + p))).sort((x, y) => puan(x) - puan(y) || x.s.localeCompare(y.s) || x.i.localeCompare(y.i, 'tr')), s = hepsi.slice(0, 8);
-  $('oneri').innerHTML = s.map(x => `<li><button type="button" data-i="${esc(x.i)}" data-m="${esc(x.m)}">${esc(x.m || x.i)} <span>${x.m ? t('onerimah', esc(x.i), x.n) : t('oneriilce', x.n)}</span></button></li>`).join('') + (hepsi.length > 8 ? `<li>${t('hizlicok')}</li>` : '')
+  const hepsi = q.length < 2 ? [] : adlar.filter(x => k.every(p => (' ' + x.t).includes(' ' + p))).sort((x, y) => puan(x) - puan(y) || x.s.localeCompare(y.s) || x.i.localeCompare(y.i, 'tr')), yakin = hepsi.length || q.length < 4 ? [] : adlar.filter(x => Math.abs(x.s.length - q.length) < 3 && harfFarki(x.s, q) <= (q.length > 6 ? 2 : 1)).sort((x, y) => harfFarki(x.s, q) - harfFarki(y.s, q) || !!x.m - !!y.m).slice(0, 4), s = hepsi.length ? hepsi.slice(0, 8) : yakin;
+  $('oneri').innerHTML = (yakin.length ? `<li>${t('hizlibenzer')}</li>` : '') + s.map(x => `<li><button type="button" data-i="${esc(x.i)}" data-m="${esc(x.m)}">${esc(x.m || x.i)} <span>${x.m ? t('onerimah', esc(x.i), x.n) : t('oneriilce', x.n)}</span></button></li>`).join('') + (hepsi.length > 8 ? `<li>${t('hizlicok')}</li>` : '')
     || (q.length < 2 ? '' : `<li>${t('hizliyok')}</li>`);
   $('oneri').hidden = q.length < 2;
   $('hizlisay').textContent = s.length ? t('hizlisay', s.length) : '';
@@ -307,8 +313,10 @@ $('sifirla').onclick = e => {
 
 /* ---------- İlk yardım (metinler metin.js içinde) ---------- */
 function yardimCiz() {
-  $('yardim').innerHTML = YARDIM[dil].map(([b, L, u]) => `<article class="yk"><h2>${esc(b)}</h2><ol>${L.map(m => `<li>${esc(m)}</li>`).join('')}</ol><p>${esc(u)}</p></article>`).join('');
+  $('yardim').innerHTML = YARDIM[dil].map(([b, L, u], i) => `<article class="yk" id="y${i}" tabindex="-1"><h2>${esc(b)}</h2><ol>${L.map(m => `<li>${esc(m)}</li>`).join('')}</ol><p>${esc(u)}</p></article>`).join('');
+  $('yardimsec').innerHTML = YARDIM_KISA[dil].map((a, i) => `<button type="button" data-y="${i}">${a}</button>`).join('');
 }
+$('yardimsec').onclick = e => { const b = e.target.closest('button'); if (b) { const k = $('y' + b.dataset.y); k.focus({ preventScroll: true }); k.scrollIntoView({ block: 'start' }); } };
 
 /* ---------- Acil kart ---------- */
 function onizle() {
@@ -379,8 +387,9 @@ let kurSorusu = null;
 function kurCiz() {
   $('kurmetin').textContent = t(iosMu ? 'kurios' : 'kurandroid');
   $('kurekle').hidden = !kurSorusu;
-  $('kur').hidden = !(iosMu || androidMi) || ekliMi || oku('ar-kur', false);
+  $('kur').hidden = !(iosMu || androidMi) || ekliMi || !navigator.onLine || oku('ar-kur', false);
 }
+addEventListener('online', kurCiz); addEventListener('offline', kurCiz);
 const kurKapat = () => { yaz('ar-kur', true); $('kur').hidden = true; };
 addEventListener('beforeinstallprompt', e => { if (!androidMi) return; e.preventDefault(); kurSorusu = e; kurCiz(); });
 addEventListener('appinstalled', kurKapat);

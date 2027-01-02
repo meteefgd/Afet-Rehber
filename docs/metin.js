@@ -2,7 +2,7 @@
 // Sitedeki bütün yazılar. {0}, {1}: sayı ve adların geleceği yerler.
 const METIN = {
   tr: {
-    buyuk: 'Büyük yazı modu', kontrast: 'Yüksek kontrast', renk: 'Renk', gece: 'Gece', gunduz: 'Gündüz', geceyegec: 'Gece moduna geç', gunduzegec: 'Gündüz moduna geç', gorbas: 'Site rengi', kapat: 'Tamam',
+    buyuk: 'Büyük yazı modu', kontrast: 'Yüksek kontrast', renk: 'Renk', gece: 'Gece', gunduz: 'Gündüz', geceyegec: 'Gece moduna geç', gunduzegec: 'Gündüz moduna geç', gorbas: 'Site rengi', gornot: 'Renk zevkine göre. Yazıları seçmekte zorlanıyorsan yüksek kontrastı aç.', kapat: 'Tamam',
     lacivert: 'Lacivert', mavi: 'Mavi', yesil: 'Yeşil', gri: 'Gri', ara112: '112 Ara', bolumler: 'Bölümler',
     alanlar: 'Alanlar', canta: 'Çanta', ilkyardim: 'İlk yardım', kart: 'Acil kart',
     cevrimici: 'Çevrimiçi', cevrimdisi: 'İnternet yok, kayıtlı veri',
@@ -13,7 +13,7 @@ const METIN = {
     enkazbas: 'Enkaz altındaysan', enkaz1: 'Telefon çekiyorsa 112\'yi ara, nerede olduğunu söyle.', enkaz2: 'Ağzını ve burnunu bezle kapat, tozdan korun.', enkaz3: 'Rastgele bağırma; gücünü ve nefesini sakla.', enkaz4: 'Dışarısı sessizleşince ekipler dinliyor olabilir. Düdüğü o zaman çal ya da boruya, duvara vur.', enkaz5: 'Düdüğü sürekli çalma, şarjın biter. Ateş yakma.',
     hazirbas: 'Depremden önce hazırlan', hazir1: 'AFAD\'ın acil çağrı uygulamasını kur, bilgilerini şimdiden gir.', hazir2: 'İnternetsiz mesaj için Bluetooth\'la çalışan bir uygulama kur, örneğin Bitchat. Mesaj telefondan telefona geçer; bu yüzden ailende ve komşularında da kurulu olmalı.', hazir3: 'Şehir dışından ortak bir irtibat kişisi seçin. Depremden sonra arama yerine SMS atın.', hazir4: 'Yatağının yanında gerçek bir düdük ve dolu bir powerbank bulundur. Gerçek düdük şarj istemez.', hazir5: 'Bu siteyi ana ekranına ekle ve ilçeni kaydet. Düdük de internetsiz açılır.',
     kroki: 'Krokiyi göster', krokigizle: 'Krokiyi gizle', krokiad: '{0} çevresinin kuş bakışı haritası', krokiyok: 'İnternet yok, sokak haritası açılamadı. Aşağıda en yakın diğer alanlara göre yeri var.', krokikatki: 'katkıcıları', sokak: 'Sokaktan gör', kuzey: 'K', yonler: 'kuzeyinde,kuzeydoğusunda,doğusunda,güneydoğusunda,güneyinde,güneybatısında,batısında,kuzeybatısında', krokitarif: '{0}, bu alanın {1} {2}.',
-    hizli: 'Mahalleni ya da ilçeni yaz', hizliornek: 'Örnek: Caferağa, Fatih, Yeşilköy', hizlisay: '{0} öneri var.', hizlicok: 'Aynı adda başka mahalleler de var. İlçeyi de yaz, örneğin: cumhuriyet sarıyer', hizliyok: 'Bu adda mahalle ya da ilçe yok. Yazımı kontrol et veya aşağıdan ilçeni seç.', oneriilce: 'İlçenin tamamı, {0} alan', onerimah: '{0}, {1} alan',
+    hizlibenzer: 'Bunu mu demek istedin?', yardimsec: 'Ne oldu?', hizli: 'Mahalleni ya da ilçeni yaz', hizliornek: 'Örnek: Caferağa, Fatih, Yeşilköy', hizlisay: '{0} öneri var.', hizlicok: 'Aynı adda başka mahalleler de var. İlçeyi de yaz, örneğin: cumhuriyet sarıyer', hizliyok: 'Bu adda mahalle ya da ilçe yok. Yazımı kontrol et veya aşağıdan ilçeni seç.', oneriilce: 'İlçenin tamamı, {0} alan', onerimah: '{0}, {1} alan',
     ilce: 'İlçe', mahalle: 'Mahalle', adara: 'Ada göre ara', araornek: 'Park, okul, meydan',
     ilcesec: 'İlçe seçin', tummah: 'Tüm mahalleler', yakin: 'Konumuma en yakın',
     listeleniyor: '{0} alan listeleniyor.', bulunamadi: 'Bu aramaya uyan alan yok. Aramayı ya da mahalleyi değiştir.',
@@ -49,7 +49,7 @@ const METIN = {
     kunye: 'Gönüllülük Çalışmaları dersi · Hamza Uludağ, Mete Gündoğdu'
   },
   en: {
-    buyuk: 'Large text mode', kontrast: 'High contrast', renk: 'Colour', gece: 'Night', gunduz: 'Day', geceyegec: 'Switch to night mode', gunduzegec: 'Switch to day mode', gorbas: 'Site colour', kapat: 'Done',
+    buyuk: 'Large text mode', kontrast: 'High contrast', renk: 'Colour', gece: 'Night', gunduz: 'Day', geceyegec: 'Switch to night mode', gunduzegec: 'Switch to day mode', gorbas: 'Site colour', gornot: 'Choose the colour you like. If text is hard to see, turn on high contrast.', kapat: 'Done',
     lacivert: 'Navy', mavi: 'Blue', yesil: 'Green', gri: 'Grey', ara112: 'Call 112', bolumler: 'Sections',
     alanlar: 'Areas', canta: 'Kit', ilkyardim: 'First aid', kart: 'Card',
     cevrimici: 'Online', cevrimdisi: 'Offline, saved data',
@@ -60,7 +60,7 @@ const METIN = {
     enkazbas: 'If you are trapped', enkaz1: 'If your phone has signal, call 112 and say where you are.', enkaz2: 'Cover your mouth and nose with cloth against dust.', enkaz3: 'Do not shout at random; save your strength and breath.', enkaz4: 'When it goes quiet outside, rescuers may be listening. Sound the whistle then, or tap on a pipe or wall.', enkaz5: 'Do not run the whistle non-stop, it drains the battery. Do not light a flame.',
     hazirbas: 'Prepare before an earthquake', hazir1: 'Install AFAD\'s emergency call app and enter your details now.', hazir2: 'Install an app that sends messages over Bluetooth without internet, such as Bitchat. Messages pass from phone to phone, so your family and neighbours need it too.', hazir3: 'Choose one contact person outside the city. After an earthquake, send texts instead of calling.', hazir4: 'Keep a real whistle and a charged power bank by your bed. A real whistle needs no battery.', hazir5: 'Add this site to your home screen and save your district. The whistle also works offline.',
     kroki: 'Show map sketch', krokigizle: 'Hide map sketch', krokiad: 'Bird\'s-eye map around {0}', krokiyok: 'No internet, the street map could not open. Below is its position relative to the nearest other areas.', krokikatki: 'contributors', sokak: 'Street view', kuzey: 'N', yonler: 'north,north-east,east,south-east,south,south-west,west,north-west', krokitarif: '{0} is {1} to the {2} of this area.',
-    hizli: 'Type your neighbourhood or district', hizliornek: 'Example: Caferağa, Fatih, Yeşilköy', hizlisay: '{0} suggestions.', hizlicok: 'There are more matches. Add the district, for example: cumhuriyet sarıyer', hizliyok: 'No neighbourhood or district with this name. Check the spelling or choose your district below.', oneriilce: 'Whole district, {0} areas', onerimah: '{0}, {1} areas',
+    hizlibenzer: 'Did you mean?', yardimsec: 'What happened?', hizli: 'Type your neighbourhood or district', hizliornek: 'Example: Caferağa, Fatih, Yeşilköy', hizlisay: '{0} suggestions.', hizlicok: 'There are more matches. Add the district, for example: cumhuriyet sarıyer', hizliyok: 'No neighbourhood or district with this name. Check the spelling or choose your district below.', oneriilce: 'Whole district, {0} areas', onerimah: '{0}, {1} areas',
     ilce: 'District', mahalle: 'Neighbourhood', adara: 'Search by name', araornek: 'park, okul (school), meydan (square)',
     ilcesec: 'Choose a district', tummah: 'All neighbourhoods', yakin: 'Nearest to me',
     listeleniyor: 'Showing {0} areas.', bulunamadi: 'No area matches. Change the search or the neighbourhood.',
@@ -119,6 +119,7 @@ const CANTA_EN = {
 };
 
 // 26 Aralık 2026'da resmî kaynaklarla karşılaştırıldı; ayrıntı testler/test-plani.md içinde.
+const YARDIM_KISA = { tr: ['Deprem', 'Yangın', 'Kanama', 'Yanık', 'Kırık', 'Sel'], en: ['Earthquake', 'Fire', 'Bleeding', 'Burn', 'Broken bone', 'Flood'] };
 const YARDIM = {
   tr: [
     ['Deprem anında: çök, kapan, tutun', ['Sağlam bir eşyanın yanına çök.', 'Başını ve enseni kollarınla koru.', 'Sarsıntı bitene kadar eşyaya tutun.', 'Sarsıntı bitince gazı ve suyu kapat. Gaz kokusu yoksa elektriği de kapat.', 'Gaz kokusu varsa elektrik düğmelerine ve şaltere dokunma, ateş yakma, hemen dışarı çık.', 'Toplanma alanına git.'], 'Sarsıntı sırasında merdivene, asansöre ve balkona koşma.'],
