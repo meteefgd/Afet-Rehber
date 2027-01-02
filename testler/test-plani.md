@@ -130,6 +130,7 @@ Bilgisayarda telefon benzetimiyle, yazılımla yapılmıştır. Gerçek kişiler
 ### Telefonda denenecekler
 | Özellik | Bakılacak | iPhone | Android |
 |---|---|---|---|
+| Düdük | Ses çıkıyor mu? | | Çalıştı (2 Ocak 2027) |
 | Düdük | Uçak modunda ve telefon sessizdeyken ses duyuluyor mu? | | |
 | Düdük | Kapalı kapının ardından kaç metreden duyuluyor? | | |
 | Kroki | Harita ve sokaktan görünüm açılıyor mu? | | |
