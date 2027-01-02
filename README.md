@@ -16,17 +16,18 @@ Hamza Uludağ, Mete Gündoğdu · Bartın Üniversitesi, Gönüllülük Çalış
 1. [Özet](#özet)
 2. [Problem ve amaç](#problem-ve-amaç)
 3. [Özellikler](#özellikler)
-4. [Yöntem](#yöntem)
-5. [Sistem mimarisi](#sistem-mimarisi)
-6. [Bulgular](#bulgular)
-7. [Sınırlılıklar](#sınırlılıklar)
-8. [Kullanım kılavuzu](#kullanım-kılavuzu)
-9. [Geliştiriciler için kurulum](#geliştiriciler-için-kurulum)
-10. [Depo yapısı](#depo-yapısı)
-11. [Çalışma düzeni ve yol haritası](#çalışma-düzeni-ve-yol-haritası)
-12. [Katkı ve atıf](#katkı-ve-atıf)
-13. [Lisans](#lisans)
-14. [Kaynakça](#kaynakça)
+4. [Benzer çözümlerden farkı](#benzer-çözümlerden-farkı)
+5. [Yöntem](#yöntem)
+6. [Sistem mimarisi](#sistem-mimarisi)
+7. [Bulgular](#bulgular)
+8. [Sınırlılıklar](#sınırlılıklar)
+9. [Kullanım kılavuzu](#kullanım-kılavuzu)
+10. [Geliştiriciler için kurulum](#geliştiriciler-için-kurulum)
+11. [Depo yapısı](#depo-yapısı)
+12. [Çalışma düzeni ve yol haritası](#çalışma-düzeni-ve-yol-haritası)
+13. [Katkı ve atıf](#katkı-ve-atıf)
+14. [Lisans](#lisans)
+15. [Kaynakça](#kaynakça)
 
 ## Özet
 AFET-REHBER, İstanbul'daki afet toplanma alanlarını, afet çantası listesini, temel ilk yardım bilgilerini, yazdırılabilir bir acil durum kartını ve enkaz düdüğünü tek sitede toplar. Site ilk açılıştan sonra internet olmadan da çalışır, üyelik istemez ve kişisel veri kaydetmez. Pilot bölge olan İstanbul'un 39 ilçesinde 5.599 alan listelenir. Koordinat denetiminde alanların %96,2'si adında geçen mahallenin içinde veya sınırına 300 metreden yakın çıkmıştır. 20 kişilik kullanıcı testinde bütün katılımcılar görevleri tamamlamış, ancak alan bulma süresi (40-80 saniye) hedeflenen 15 saniyenin üzerinde kalmıştır.
@@ -58,6 +59,16 @@ Hedef kitle: İstanbul'da yaşayan aileler, ilçeye yeni taşınan öğrenciler,
 - **İlk yardım ve afet anı:** Deprem, yangın, kanama, yanık, kırık ve sel için 6 kart; "Ne oldu?" düğmeleriyle doğru karta tek dokunuş.
 - **Acil durum kartı:** En çok 3 toplanma alanı, tek A4 sayfa çıktı. İsteğe bağlı not sayfası ikinci sayfaya yazdırılır.
 - **Erişilebilirlik:** Türkçe ve İngilizce, gece ve gündüz modu, 4 renk, %125 yazı, yüksek kontrast.
+
+## Benzer çözümlerden farkı
+
+| Çözüm | Ne sağlar? | AFET-REHBER'in farkı |
+|---|---|---|
+| e-Devlet sorgulaması | Resmî ve güncel toplanma alanı | İnternetsiz açılır; çanta, ilk yardım ve kart içerir |
+| [AFAD Acil](https://apps.apple.com/app/id1579326930) | Acil çağrı, toplanma alanı, eğitim videoları | Kurulum ve üyelik istemez, evde asılacak kart basar |
+| [Düdüğüm](https://www.tamindir.com/indir/dudugum/amp/) | Telefondan düdük sesi | Düdüğü alan, çanta ve ilk yardımla aynı yerde sunar |
+
+Bu özelliklerin her biri başka çözümlerde de vardır. Projenin özgün yanı, hepsini kurulum istemeyen tek bağlantıda toplaması, 39 ilçenin listesini internetsiz kullanıma kaydetmesi ve bilgiyi kâğıda da aktarmasıdır. Site, e-Devlet'in ve acil çağrının yerine geçmez.
 
 ## Yöntem
 1. **Pilot bölge seçimi.** Deprem riski, nüfusu ve bütün ilçeleri kapsayan koordinatlı bir liste bulunması nedeniyle İstanbul seçildi.
@@ -111,7 +122,7 @@ Katılımcılar 18-28 yaşındadır ve hepsi memnun olduğunu belirtmiştir. Ala
 - 144 alan için karşılaştırılacak mahalle sınırı bulunamadı, 67 alan elle incelenmeyi bekliyor.
 - Kullanıcı testinde ileri yaşta katılımcı yoktur ve süreler kişi bazında kaydedilmemiştir.
 - Kroki internet ister; OpenStreetMap kuralları haritanın toplu indirilip saklanmasına izin vermez.
-- Düdük ve kroki henüz gerçek telefonda denenmemiştir. Düdüğün enkaz altından ne kadar uzağa duyulacağı ölçülmemiştir; gerçek düdüğün yerini tutmaz.
+- Düdük bir Android telefonda çalışmıştır; uçak modunda, telefon sessizdeyken ve iPhone'da henüz denenmemiştir. Kroki de gerçek telefonda denenmemiştir. Düdüğün enkaz altından ne kadar uzağa duyulacağı ölçülmemiştir; gerçek düdüğün yerini tutmaz.
 - İlk yardım kartları genel bilgidir; eğitim veya tıbbi yardım yerine geçmez.
 
 ## Kullanım kılavuzu

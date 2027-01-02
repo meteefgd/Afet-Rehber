@@ -2,6 +2,8 @@
 
 ## Yayımlanmadı
 ### Eklendi
+- Bağlantı paylaşılınca sloganlı büyük görsel
+- Ana ekrandan açılınca sloganlı açılış ekranı; internet yokken gösterilmez
 - Slogan: "Afetten önce bil, afette bul." Bağlantı paylaşılınca başlık ve açıklama görünüyor
 - İlk yardımda "Ne oldu?" düğmeleri: doğru karta tek dokunuş
 - Aramada yazım hatasına öneri (uskudarr → Üsküdar) ve bilinen semtler (Taksim, Moda, Sultanahmet)
@@ -19,6 +21,8 @@
 - Otomatik testler, atıf dosyası, katkı rehberi ve hata bildirim formları
 
 ### Düzeltildi
+- Telefonda nokta haritasındaki düğme ve ölçek yazısı artık noktaların üstüne binmiyor; noktalar küçüldü
+- Açılış ekranının beyaz arka planı koyu yapıldı, simge tam dolduruldu
 - Renk seçenekleri belirginleştirildi; yüksek kontrast açıkken seçilen renk artık uygulanıyor
 - İnternet yokken ana ekrana ekleme uyarısı gizleniyor
 - Acil kart tek forma indirildi, bütün bölümlerin görünümü ortaklaştırıldı
@@ -34,7 +38,7 @@
 - İlk prototip klasörü (`Afet-Rehber-Faz2/`); commit geçmişinde duruyor
 
 ### Kaldı
-- Kroki ve düdüğün gerçek telefonda denenmesi, sunum provası
+- Düdüğün uçak modunda ve sessizde, krokinin gerçek telefonda denenmesi; sunum provası
 - İleri yaşta katılımcılarla test Sürüm 2'ye bırakıldı
 
 ## 1.0.0-beta (26 Aralık 2026)
