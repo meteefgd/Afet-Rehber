@@ -17,6 +17,10 @@
 <link rel="stylesheet" href="stil.css">
 </head>
 <body>
+<div id="acilis" aria-hidden="true">
+  <p><span data-t="slogan">Afetten önce bil,</span><br><b data-t="slogan2">afette bul.</b></p>
+  <img src="icon.svg" alt="" width="128" height="128">
+</div>
 <header>
   <div class="ic">
     <b class="logo">AFET-REHBER <span>İstanbul</span></b>
@@ -52,8 +56,10 @@
   <p class="slogan"><span class="ic"><span data-t="slogan">Afetten önce bil,</span> <b data-t="slogan2">afette bul.</b></span></p>
   <div class="harita">
     <canvas id="harita" role="img" data-ta="haritaad"></canvas>
-    <button id="geri" type="button" data-t="tumist" hidden>Tüm İstanbul</button>
-    <p id="olcek"></p>
+    <div class="haritaalt">
+      <button id="geri" type="button" data-t="tumist" hidden>Tüm İstanbul</button>
+      <p id="olcek"></p>
+    </div>
   </div>
   <div class="ic">
     <h1 id="baslik">Toplanma alanını bul</h1>

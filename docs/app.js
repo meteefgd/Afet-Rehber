@@ -266,20 +266,20 @@ function ciz() {
   const s = ilce ? noktalar[ilce] : Object.values(noktalar).flat();
   let a1 = 90, a2 = -90, b1 = 180, b2 = -180;
   s.forEach(([, a, b]) => { a1 = Math.min(a1, a); a2 = Math.max(a2, a); b1 = Math.min(b1, b); b2 = Math.max(b2, b); });
-  const k = Math.cos(41.05 * Math.PI / 180), p = 28;
+  const k = Math.cos(41.05 * Math.PI / 180), dar = W < 500, p = dar ? 16 : 28;
   const o = Math.min((W - 2 * p) / ((b2 - b1) * k), (H - 2 * p) / (a2 - a1)), ma = (a1 + a2) / 2, mb = (b1 + b2) / 2;
   izd = (a, b) => [W / 2 + (b - mb) * k * o, H / 2 - (a - ma) * o];
   const nokta = (a, b, r, renk) => { const [u, v] = izd(a, b); if (u < -9 || v < -9 || u > W + 9 || v > H + 9) return; x.fillStyle = renk; x.beginPath(); x.arc(u, v, r, 0, 7); x.fill(); };
   const vurgu = getComputedStyle(document.documentElement).getPropertyValue('--nokta').trim();
-  const kr = W < 500 ? .9 : 1.5;
-  for (const [i, L] of Object.entries(noktalar)) if (i !== ilce) L.forEach(n => nokta(n[1], n[2], ilce ? 2 : kr, ilce ? '#ffffff44' : mod === 'gece' ? '#aeb8c8' : '#ffffff'));
+  const kr = dar ? .9 : 1.5;
+  for (const [i, L] of Object.entries(noktalar)) if (i !== ilce) L.forEach(n => nokta(n[1], n[2], ilce ? (dar ? 1.2 : 2) : kr, ilce ? '#ffffff44' : mod === 'gece' ? '#aeb8c8' : '#ffffff'));
   const mh = $('mahalle').value, ids = mh && new Set(alanlar.filter(a => a.district.neighborhood_name === mh).map(a => a.area_id));
-  if (ilce) noktalar[ilce].forEach(n => nokta(n[1], n[2], ids && !ids.has(n[0]) ? 3 : 5, ids && !ids.has(n[0]) ? '#ffffff8c' : vurgu));
+  if (ilce) noktalar[ilce].forEach(n => nokta(n[1], n[2], (ids && !ids.has(n[0]) ? 3 : 5) * (dar ? .7 : 1), ids && !ids.has(n[0]) ? '#ffffff8c' : vurgu));
   if (konum) { nokta(...konum, 9, '#fff'); nokta(...konum, 6, '#2f7bff'); }
   const sn = ilce && noktalar[ilce].find(n => n[0] === secili);
   if (sn) { nokta(sn[1], sn[2], 10, '#fff'); nokta(sn[1], sn[2], 7, '#04724d'); }
   const km = [20, 10, 5, 2, 1, .5].find(q => q / 111.2 * o < W * .3) ?? .5, cw = km / 111.2 * o;
-  x.strokeStyle = '#fff'; x.lineWidth = 2; x.beginPath(); x.moveTo(W - 16 - cw, H - 36); x.lineTo(W - 16, H - 36); x.stroke();
+  $('olcek').style.setProperty('--cubuk', Math.round(cw) + 'px');
   $('olcek').textContent = t('olcek', km.toLocaleString(dil));
 }
 $('harita').onclick = e => {
@@ -379,6 +379,9 @@ $('dudukcal').onclick = async () => {
 };
 $('dudukdur').onclick = () => $('calan').close();
 $('calan').onclose = () => { duduk.pause(); try { navigator.audioSession.type = 'auto'; } catch { /* desteklenmiyor */ } };
+
+/* ---------- Açılış ekranı: internet yokken ve yenilemede gösterilmez ---------- */
+if (!navigator.onLine || performance.getEntriesByType('navigation')[0]?.type === 'reload') $('acilis').remove();
 
 /* ---------- Ana ekrana ekleme uyarısı (yalnızca telefonda, eklenmemişse) ---------- */
 const iosMu = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
