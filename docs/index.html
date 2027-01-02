@@ -30,6 +30,7 @@
   <a href="#canta"><span data-t="canta">Çanta</span> <i id="yuzde"></i></a>
   <a href="#ilkyardim" data-t="ilkyardim">İlk yardım</a>
   <a href="#kart" data-t="kart">Acil kart</a>
+  <a href="#duduk" data-t="duduk">Düdük</a>
 </nav>
 <div id="yeni" class="serit" role="status" hidden>
   <p data-t="yenivar"></p>
@@ -122,6 +123,40 @@
     </div>
   </div>
 </section>
+
+<section id="s-duduk" hidden>
+  <div class="ic">
+    <h1 data-t="dudukbas">Enkaz düdüğü</h1>
+    <p data-t="dudukalt"></p>
+    <div class="duduk">
+      <button id="dudukcal" type="button" data-t="dudukcal">Düdüğü çal</button>
+      <p data-t="dudukac"></p>
+      <p id="dudukhata" role="alert"></p>
+    </div>
+    <div class="iki">
+      <div class="yk">
+        <h2 data-t="enkazbas"></h2>
+        <ul>
+          <li data-t="enkaz1"></li>
+          <li data-t="enkaz2"></li>
+          <li data-t="enkaz3"></li>
+          <li data-t="enkaz4"></li>
+          <li data-t="enkaz5"></li>
+        </ul>
+      </div>
+      <div class="yk">
+        <h2 data-t="hazirbas"></h2>
+        <ul>
+          <li data-t="hazir1"></li>
+          <li data-t="hazir2"></li>
+          <li data-t="hazir3"></li>
+          <li data-t="hazir4"></li>
+          <li data-t="hazir5"></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 
 <footer>
@@ -143,6 +178,10 @@
   <div id="renkler" class="renkler"></div>
   <button id="kontrast" type="button" aria-pressed="false" data-t="kontrast"></button>
   <button id="gorkapat" type="button" class="ana" data-t="kapat"></button>
+</dialog>
+<dialog id="calan" aria-labelledby="calanbas">
+  <h2 id="calanbas" data-t="dudukcaliyor"></h2>
+  <button id="dudukdur" type="button" data-t="dudukdur"></button>
 </dialog>
 <script src="metin.js"></script>
 <script src="app.js"></script>

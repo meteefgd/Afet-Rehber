@@ -29,7 +29,7 @@ $('dil').onclick = () => {
 };
 
 /* ---------- Bölümler ---------- */
-const BOLUM = ['alanlar', 'canta', 'ilkyardim', 'kart'];
+const BOLUM = ['alanlar', 'canta', 'ilkyardim', 'kart', 'duduk'];
 function bolumAc() {
   const h = location.hash.slice(1), b = BOLUM.includes(h) ? h : 'alanlar';
   BOLUM.forEach(x => { $('s-' + x).hidden = x !== b; });
@@ -91,7 +91,34 @@ const kart = (a, m) => `<article class="alan${a.area_id === secili ? ' secili' :
   ${m == null ? '' : `<p class="uz">${t('kus', uzaklik(m))}</p>`}
   <p>${t('koordinat')}: ${+a.latitude}, ${+a.longitude}</p>
   <div><a class="dugme" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${+a.latitude},${+a.longitude}">${t('haritadaac')}</a>
-  <button type="button" data-kart="${+a.area_id}">${t('kartaekle')}</button></div></article>`;
+  <button type="button" data-kart="${+a.area_id}">${t('kartaekle')}</button>
+  <button type="button" data-kroki="${+a.area_id}" aria-expanded="false">${t('kroki')}</button></div></article>`;
+
+/* ---------- Kroki: sokak haritası yalnızca istenince OpenStreetMap'ten gelir ---------- */
+const KAROLAR = (z, x, y) => `https://tile.openstreetmap.org/${z}/${x}/${y}.png`;
+const YON = (a, b) => { const k = Math.cos(a.latitude * Math.PI / 180); return (Math.round(Math.atan2((b[2] - a.longitude) * k, b[1] - a.latitude) / (Math.PI / 4)) + 8) % 8; };
+function krokiYerel(f, a) {
+  const y = Object.entries(noktalar).flatMap(([i, L]) => L.map(n => [metre(a.latitude, a.longitude, n[1], n[2]), i, n])).filter(x => x[2][0] !== a.area_id).sort((p, q) => p[0] - q[0]).slice(0, 4);
+  f.innerHTML = `<p>${t('krokiyok')}</p><ul></ul>`;
+  Promise.all(y.map(async ([m, i, n]) => { try { const o = (await ilceVerisi(i)).find(x => x.area_id === n[0]); return `<li>${esc(t('krokitarif', o.name, uzaklik(m), t('yonler').split(',')[YON(a, n)]))}</li>`; } catch { return ''; } }))
+    .then(s => { f.querySelector('ul').innerHTML = s.join(''); });
+}
+function kroki(kart, a) {
+  const f = document.createElement('figure'); f.className = 'kroki'; kart.append(f);
+  if (!navigator.onLine) { krokiYerel(f, a); return; }
+  const z = 17, G = f.clientWidth, Y = 240, N = 2 ** z, r = a.latitude * Math.PI / 180;
+  const X = (a.longitude + 180) / 360 * N * 256, T = (1 - Math.asinh(Math.tan(r)) / Math.PI) / 2 * N * 256, sol = X - G / 2, ust = T - Y / 2;
+  let s = '';
+  for (let x = Math.floor(sol / 256); x * 256 < sol + G; x++) for (let y = Math.floor(ust / 256); y * 256 < ust + Y; y++) s += `<img alt="" src="${KAROLAR(z, x, y)}" width="256" height="256" style="left:${Math.round(x * 256 - sol)}px;top:${Math.round(y * 256 - ust)}px">`;
+  const px = 50 / (156543.034 * Math.cos(r) / N);
+  f.innerHTML = `<div class="karo" role="img" aria-label="${esc(t('krokiad', a.name))}" style="height:${Y}px">${s}
+    <svg class="igne" viewBox="0 0 24 32" aria-hidden="true"><path d="M12 1a11 11 0 0 0-11 11c0 8 11 19 11 19s11-11 11-19A11 11 0 0 0 12 1z" fill="#c81e1e" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="#fff"/></svg>
+    <span class="kolcek" style="width:${Math.round(px)}px">50 m</span><span class="kkuzey" aria-hidden="true">↑ ${t('kuzey')}</span>
+    <small>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> ${t('krokikatki')}</small></div>
+    <a class="dugme" target="_blank" rel="noopener" href="https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${+a.latitude},${+a.longitude}">${t('sokak')}</a>`;
+  let hata = 0;
+  f.querySelectorAll('img').forEach((g, i, L) => { g.onerror = () => { g.remove(); if (++hata === L.length) krokiYerel(f, a); }; });
+}
 
 function listele() {
   const L = $('liste');
@@ -166,8 +193,14 @@ $('ara').oninput = () => { yakinlar = null; listele(); };
 $('liste').onclick = e => {
   const b = e.target.closest('button'); if (!b) return;
   if (b.dataset.ilce) { ilceSec(b.dataset.ilce); scrollTo(0, 0); return; }
-  const id = +b.dataset.kart;
+  const id = +(b.dataset.kart || b.dataset.kroki);
   const a = alanlar.find(x => x.area_id === id) || yakinlar?.map(x => x[1]).find(x => x.area_id === id);
+  if (b.dataset.kroki) {
+    const k = b.closest('.alan'), f = k.querySelector('.kroki');
+    f ? f.remove() : kroki(k, a);
+    b.textContent = t(f ? 'kroki' : 'krokigizle'); b.setAttribute('aria-expanded', !f);
+    return;
+  }
   kartaEkle(`${a.name}, ${a.district.neighborhood_name} (${a.latitude}, ${a.longitude})`, b);
 };
 
@@ -300,6 +333,40 @@ sabitMetin(); gorunum(); basliklar(); cantaCiz(); yardimCiz(); bolumAc();
       : t('yuklenemedi');
   }
 })();
+
+/* ---------- Enkaz düdüğü: 3 kez çalar, 6 saniye susar ---------- */
+const CALMA = [0, 1.4, 2.8], TUR = 9.8;
+let duduk;
+function dudukSesi() {
+  const H = 22050, n = Math.round(H * TUR), v = new DataView(new ArrayBuffer(44 + n * 2));
+  const yazi = (i, s) => [...s].forEach((c, k) => v.setUint8(i + k, c.charCodeAt(0)));
+  yazi(0, 'RIFF'); v.setUint32(4, 36 + n * 2, true); yazi(8, 'WAVEfmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+  v.setUint32(24, H, true); v.setUint32(28, H * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true); yazi(36, 'data'); v.setUint32(40, n * 2, true);
+  let faz = 0;
+  for (let i = 0; i < n; i++) {
+    const s = i / H, b = CALMA.find(x => s >= x && s < x + 1);
+    if (b == null) continue;
+    faz += 2 * Math.PI * (3150 + 200 * Math.sin(2 * Math.PI * 22 * s)) / H;
+    v.setInt16(44 + i * 2, 32000 * Math.tanh(3 * Math.sin(faz)) * Math.min(1, (s - b) / .01, (b + 1 - s) / .01), true);
+  }
+  const a = new Audio(URL.createObjectURL(new Blob([v], { type: 'audio/wav' }))); a.loop = true;
+  return a;
+}
+function isik() {
+  if (!$('calan').open) return;
+  const s = duduk.currentTime;
+  $('calan').classList.toggle('yanik', CALMA.some(x => s >= x && s < x + 1));
+  requestAnimationFrame(isik);
+}
+$('dudukcal').onclick = async () => {
+  $('dudukhata').textContent = '';
+  // iPhone sessizdeyken de duyulması için (Safari 16.4 ve sonrası)
+  try { navigator.audioSession.type = 'playback'; } catch { /* desteklenmiyor */ }
+  duduk ||= dudukSesi(); duduk.currentTime = 0;
+  try { await duduk.play(); $('calan').showModal(); isik(); } catch { $('dudukhata').textContent = t('dudukhata'); }
+};
+$('dudukdur').onclick = () => $('calan').close();
+$('calan').onclose = () => { duduk.pause(); try { navigator.audioSession.type = 'auto'; } catch { /* desteklenmiyor */ } };
 
 /* ---------- Ana ekrana ekleme uyarısı (yalnızca telefonda, eklenmemişse) ---------- */
 const iosMu = /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Mac/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
